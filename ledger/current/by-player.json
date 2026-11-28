@@ -560,6 +560,7 @@
         "news:0df68077a187b39b87d7278e",
         "news:167e4084e2ee9adca6ab8874",
         "news:23b438c84374010e1a201958",
+        "news:370bb2854d0e824af06b66ab",
         "news:3c5c5ca6dec173b19a326007",
         "news:41e1cbd63bc9fc2a7fe15bf1",
         "news:50eef1803a2c7aa9f656122c",
@@ -586,6 +587,7 @@
         "news:0df68077a187b39b87d7278e",
         "news:167e4084e2ee9adca6ab8874",
         "news:23b438c84374010e1a201958",
+        "news:370bb2854d0e824af06b66ab",
         "news:41e1cbd63bc9fc2a7fe15bf1",
         "news:511abae8e8c3ec8722a3a477",
         "news:6ae5270ff8537e3c031e27b9",
@@ -945,6 +947,7 @@
         "news:2f06543a95c101a1c0928478",
         "news:30712850611f1ae1035deb38",
         "news:315b528ea9301a8c529ab7b5",
+        "news:370bb2854d0e824af06b66ab",
         "news:39429ed7142b5384d324f3e6",
         "news:3981fee372f153ad1b1595f8",
         "news:416e1969150511473e7b22c3",
@@ -995,6 +998,7 @@
         "news:2f06543a95c101a1c0928478",
         "news:30712850611f1ae1035deb38",
         "news:315b528ea9301a8c529ab7b5",
+        "news:370bb2854d0e824af06b66ab",
         "news:39429ed7142b5384d324f3e6",
         "news:3981fee372f153ad1b1595f8",
         "news:416e1969150511473e7b22c3",
@@ -6946,6 +6950,18 @@
         "news:1f5c8e663230131bcd2fdc93",
         "news:474f5bda26e65732d7e7dc0e",
         "news:937393f6a6cde6f381f264b0"
+      ]
+    },
+    "00-0038783": {
+      "event_ids": [
+        "news:370bb2854d0e824af06b66ab"
+      ],
+      "name": "Nate Adkins",
+      "nfl_team": "DEN",
+      "nflverse_id": "00-0038783",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:370bb2854d0e824af06b66ab"
       ]
     },
     "00-0038794": {
