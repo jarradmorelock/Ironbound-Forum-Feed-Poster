@@ -832,14 +832,16 @@
     },
     "00-0032580": {
       "event_ids": [
-        "news:239837ab85a1ad6d0d3b3a3b"
+        "news:239837ab85a1ad6d0d3b3a3b",
+        "news:fa66d7018f7e5e3cc842e913"
       ],
       "name": "Jonathan Jones",
       "nfl_team": "PHI",
       "nflverse_id": "00-0032580",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:239837ab85a1ad6d0d3b3a3b"
+        "news:239837ab85a1ad6d0d3b3a3b",
+        "news:fa66d7018f7e5e3cc842e913"
       ]
     },
     "00-0032764": {
@@ -3396,13 +3398,15 @@
     },
     "00-0036212": {
       "event_ids": [
-        "news:6d62f574c57f8fafe7ab3f14"
+        "news:6d62f574c57f8fafe7ab3f14",
+        "news:fa66d7018f7e5e3cc842e913"
       ],
       "name": "Tua Tagovailoa",
       "nfl_team": "ATL",
       "nflverse_id": "00-0036212",
       "primary_event_ids": [
-        "news:6d62f574c57f8fafe7ab3f14"
+        "news:6d62f574c57f8fafe7ab3f14",
+        "news:fa66d7018f7e5e3cc842e913"
       ],
       "related_event_ids": []
     },
@@ -5330,6 +5334,7 @@
         "news:d3f0286d1b18bdd6fcadb4c5",
         "news:e090dd3e374a879595578cf3",
         "news:e8b20af7ca1f9bd7dc0337f0",
+        "news:fa66d7018f7e5e3cc842e913",
         "news:fa95078996a27bb7adbb40fb"
       ],
       "name": "Kingsley Jonathan",
@@ -5347,6 +5352,7 @@
         "news:d3f0286d1b18bdd6fcadb4c5",
         "news:e090dd3e374a879595578cf3",
         "news:e8b20af7ca1f9bd7dc0337f0",
+        "news:fa66d7018f7e5e3cc842e913",
         "news:fa95078996a27bb7adbb40fb"
       ]
     },
