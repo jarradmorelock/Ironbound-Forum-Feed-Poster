@@ -3253,6 +3253,7 @@
     "00-0036139": {
       "event_ids": [
         "news:07b2ae52e4dcb7db56ff0c9d",
+        "news:178c80378b3c6be04874a67f",
         "news:2b7970e30991857e47244702",
         "news:3e066f2fe2bcfa0a28991012",
         "news:602be39b2e760488ea053500",
@@ -3283,6 +3284,7 @@
         "news:e914929871226c57f7f548db"
       ],
       "related_event_ids": [
+        "news:178c80378b3c6be04874a67f",
         "news:3e066f2fe2bcfa0a28991012",
         "news:602be39b2e760488ea053500",
         "news:d0e485be2e5f2afde4e36c7f",
@@ -4901,6 +4903,7 @@
     },
     "00-0037228": {
       "event_ids": [
+        "news:178c80378b3c6be04874a67f",
         "news:1cb1a2d6934b8cf5e30322a2",
         "news:2d668c1456eb8dc966e39cb4",
         "news:2d75de68f889d955b6b23f9d",
@@ -4922,6 +4925,7 @@
       "nfl_team": "PIT",
       "nflverse_id": "00-0037228",
       "primary_event_ids": [
+        "news:178c80378b3c6be04874a67f",
         "news:1cb1a2d6934b8cf5e30322a2",
         "news:2d668c1456eb8dc966e39cb4",
         "news:2d75de68f889d955b6b23f9d",
