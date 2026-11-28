@@ -1151,6 +1151,7 @@
     },
     "00-0033110": {
       "event_ids": [
+        "news:31e356d7e48fd1d7586bc4d2",
         "news:4fd9cf01a31cff8269afbc22",
         "news:783727359ecbac555c2eeda9",
         "news:7ef7384bcf22f435ad66a75f",
@@ -1164,6 +1165,7 @@
       "nfl_team": "LAR",
       "nflverse_id": "00-0033110",
       "primary_event_ids": [
+        "news:31e356d7e48fd1d7586bc4d2",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
         "news:9cac0a331c5160bf028e48ee"
@@ -12082,6 +12084,7 @@
     },
     "00-0041046": {
       "event_ids": [
+        "news:31e356d7e48fd1d7586bc4d2",
         "news:3f916341a0f8954e886dcfbf",
         "news:422095401f0568abd0f833ec",
         "news:6afb8db4391cf69830588672",
@@ -12093,6 +12096,7 @@
       "nflverse_id": "00-0041046",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:31e356d7e48fd1d7586bc4d2",
         "news:3f916341a0f8954e886dcfbf",
         "news:422095401f0568abd0f833ec",
         "news:6afb8db4391cf69830588672",
