@@ -5101,6 +5101,7 @@
     "00-0037239": {
       "event_ids": [
         "news:0547b66729af0d9d59a7ec08",
+        "news:10aab704f47d19b9a9b6cb0d",
         "news:7fb79d0937595d689f73f002",
         "news:82154c9961e22d5bcc4fa0dc",
         "news:9691b7425963b33722597723",
@@ -5114,6 +5115,7 @@
       "nfl_team": "NO",
       "nflverse_id": "00-0037239",
       "primary_event_ids": [
+        "news:10aab704f47d19b9a9b6cb0d",
         "news:7fb79d0937595d689f73f002",
         "news:82154c9961e22d5bcc4fa0dc",
         "news:9691b7425963b33722597723",
