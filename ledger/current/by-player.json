@@ -7266,13 +7266,15 @@
     "00-0038935": {
       "event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
+        "news:e3e09f5746391c626364aec3",
         "news:f7a7a0560699369fc20355ce"
       ],
       "name": "Brenton Strange",
       "nfl_team": "JAX",
       "nflverse_id": "00-0038935",
       "primary_event_ids": [
-        "news:01fb3efbe2d716cbdfe959ac"
+        "news:01fb3efbe2d716cbdfe959ac",
+        "news:e3e09f5746391c626364aec3"
       ],
       "related_event_ids": [
         "news:f7a7a0560699369fc20355ce"
@@ -9151,6 +9153,7 @@
         "news:e17be22e451e6584c5be8b26",
         "news:e1ecdc72fed6c505d72218ed",
         "news:e2a38d7e3da2993c4b934d6c",
+        "news:e3e09f5746391c626364aec3",
         "news:e41309749591b36db148513d",
         "news:e4937fe20d6150579bcafd69",
         "news:e5ee4ff4bc4f3f283ad1a29a",
@@ -9342,6 +9345,7 @@
         "news:e17be22e451e6584c5be8b26",
         "news:e1ecdc72fed6c505d72218ed",
         "news:e2a38d7e3da2993c4b934d6c",
+        "news:e3e09f5746391c626364aec3",
         "news:e41309749591b36db148513d",
         "news:e4937fe20d6150579bcafd69",
         "news:e5ee4ff4bc4f3f283ad1a29a",
