@@ -2193,6 +2193,7 @@
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:54daca9eb3e9fb1a45d33e61",
         "news:7244e21428ec5b98fee2f9b7",
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:7659114061a2f09aa42d9f99",
         "news:8ba90222d7e9282a16fc36aa",
         "news:98054b2e4f8d13b9c2096ff2",
@@ -2221,6 +2222,7 @@
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:54daca9eb3e9fb1a45d33e61",
         "news:7244e21428ec5b98fee2f9b7",
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:7659114061a2f09aa42d9f99",
         "news:8ba90222d7e9282a16fc36aa",
         "news:98054b2e4f8d13b9c2096ff2",
@@ -6489,6 +6491,7 @@
       "event_ids": [
         "news:3ef07368afb10c3e787cfbaa",
         "news:6694d21e8c9ec5386edb48a5",
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
         "news:e70bac08437671eb546d2cba"
       ],
@@ -6499,6 +6502,7 @@
       "related_event_ids": [
         "news:3ef07368afb10c3e787cfbaa",
         "news:6694d21e8c9ec5386edb48a5",
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
         "news:e70bac08437671eb546d2cba"
       ]
@@ -7774,6 +7778,18 @@
       ],
       "related_event_ids": []
     },
+    "00-0039147": {
+      "event_ids": [
+        "news:727ddfd86b4cb2dceff1fd3d"
+      ],
+      "name": "Christian Gonzalez",
+      "nfl_team": "NE",
+      "nflverse_id": "00-0039147",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:727ddfd86b4cb2dceff1fd3d"
+      ]
+    },
     "00-0039150": {
       "event_ids": [
         "news:64a9db3cf72a661bbe094001",
@@ -8505,13 +8521,16 @@
     "00-0039391": {
       "event_ids": [
         "news:3ef07368afb10c3e787cfbaa",
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
         "news:e70bac08437671eb546d2cba"
       ],
       "name": "Kimani Vidal",
       "nfl_team": "LAC",
       "nflverse_id": "00-0039391",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:727ddfd86b4cb2dceff1fd3d"
+      ],
       "related_event_ids": [
         "news:3ef07368afb10c3e787cfbaa",
         "news:927f4d2cdb6a1ee11ac2c476",
@@ -11234,6 +11253,7 @@
         "news:170473bf87be9ac40afc28e0",
         "news:3ef07368afb10c3e787cfbaa",
         "news:4ecff04141773b985126e391",
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:759dac8b62bec249b282836e",
         "news:927f4d2cdb6a1ee11ac2c476",
         "news:9934b5c51a21952540c582b7",
@@ -11255,6 +11275,7 @@
         "news:e70bac08437671eb546d2cba"
       ],
       "related_event_ids": [
+        "news:727ddfd86b4cb2dceff1fd3d",
         "news:759dac8b62bec249b282836e"
       ]
     },
