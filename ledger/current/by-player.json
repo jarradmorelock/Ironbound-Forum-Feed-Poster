@@ -8099,6 +8099,7 @@
         "news:8eef59dca729ea5c5092c935",
         "news:93ed49c887b1d6a91bc51f12",
         "news:94fa663aa3ef96665fdeb7d3",
+        "news:962c78eda050db4604b7c34f",
         "news:97aa607eb16de384c08de908",
         "news:98c192f9dbb987714372799e",
         "news:99525e52a7d1dd2754a23228",
@@ -8185,6 +8186,7 @@
         "news:8eef59dca729ea5c5092c935",
         "news:93ed49c887b1d6a91bc51f12",
         "news:94fa663aa3ef96665fdeb7d3",
+        "news:962c78eda050db4604b7c34f",
         "news:97aa607eb16de384c08de908",
         "news:98c192f9dbb987714372799e",
         "news:99525e52a7d1dd2754a23228",
@@ -8396,6 +8398,18 @@
         "news:32a290545f5b14bb06086c2b",
         "news:f155a70f6a8be534de3d5cb6"
       ]
+    },
+    "00-0039409": {
+      "event_ids": [
+        "news:962c78eda050db4604b7c34f"
+      ],
+      "name": "Cam Little",
+      "nfl_team": "JAX",
+      "nflverse_id": "00-0039409",
+      "primary_event_ids": [
+        "news:962c78eda050db4604b7c34f"
+      ],
+      "related_event_ids": []
     },
     "00-0039410": {
       "event_ids": [
