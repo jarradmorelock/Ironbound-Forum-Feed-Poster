@@ -1359,6 +1359,18 @@
         "news:83d617efa24a34fc6e66221d"
       ]
     },
+    "00-0033336": {
+      "event_ids": [
+        "news:d2e36a547f55ad080dea8909"
+      ],
+      "name": "Eric Wilson",
+      "nfl_team": "MIN",
+      "nflverse_id": "00-0033336",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:d2e36a547f55ad080dea8909"
+      ]
+    },
     "00-0033439": {
       "event_ids": [
         "news:2ae86ca2f1bec9de3f2c08df"
@@ -2696,6 +2708,18 @@
         "news:bc2254515540c0a643296201",
         "news:ffd5d01a9aa25669f6b14fea"
       ]
+    },
+    "00-0035276": {
+      "event_ids": [
+        "news:d2e36a547f55ad080dea8909"
+      ],
+      "name": "Blake Cashman",
+      "nfl_team": "MIN",
+      "nflverse_id": "00-0035276",
+      "primary_event_ids": [
+        "news:d2e36a547f55ad080dea8909"
+      ],
+      "related_event_ids": []
     },
     "00-0035282": {
       "event_ids": [
@@ -7065,7 +7089,8 @@
         "news:265b96a6d5b429b2598e9c2f",
         "news:83586dff7605fb2327e60d6d",
         "news:ab924f02731aaab57f566449",
-        "news:c8c1ab82e4d9145e7bba2d07"
+        "news:c8c1ab82e4d9145e7bba2d07",
+        "news:d2e36a547f55ad080dea8909"
       ],
       "name": "Ivan Pace Jr.",
       "nfl_team": "MIN",
@@ -7075,7 +7100,8 @@
         "news:265b96a6d5b429b2598e9c2f",
         "news:83586dff7605fb2327e60d6d",
         "news:ab924f02731aaab57f566449",
-        "news:c8c1ab82e4d9145e7bba2d07"
+        "news:c8c1ab82e4d9145e7bba2d07",
+        "news:d2e36a547f55ad080dea8909"
       ]
     },
     "00-0038839": {
@@ -8145,6 +8171,7 @@
         "news:ceb52b707132734d5d90f661",
         "news:cf60a0a4c3fd8f564108f112",
         "news:d23c6c68650a00383c4d67dc",
+        "news:d2e36a547f55ad080dea8909",
         "news:d47dbb2dfb6968575fcfe2d4",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d8b6331c93cfd902c116075b",
@@ -8232,6 +8259,7 @@
         "news:ceb52b707132734d5d90f661",
         "news:cf60a0a4c3fd8f564108f112",
         "news:d23c6c68650a00383c4d67dc",
+        "news:d2e36a547f55ad080dea8909",
         "news:d47dbb2dfb6968575fcfe2d4",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d8b6331c93cfd902c116075b",
