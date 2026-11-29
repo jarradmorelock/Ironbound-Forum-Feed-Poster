@@ -2221,7 +2221,8 @@
     },
     "00-0034829": {
       "event_ids": [
-        "news:6278d89b7685101e81091510"
+        "news:6278d89b7685101e81091510",
+        "news:65261ebb894254ff8454eed0"
       ],
       "name": "Mike Gesicki",
       "nfl_team": "CIN",
@@ -2229,7 +2230,9 @@
       "primary_event_ids": [
         "news:6278d89b7685101e81091510"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:65261ebb894254ff8454eed0"
+      ]
     },
     "00-0034837": {
       "event_ids": [
@@ -3852,6 +3855,7 @@
         "news:36ffdac61cfa16847987926b",
         "news:4e60e154cb058f66604af186",
         "news:5b82fa1c13b614ddb03541cd",
+        "news:65261ebb894254ff8454eed0",
         "news:850f97df40c6dfc9410b1b92",
         "news:98c9bbc38ee46da4c5d7c65c",
         "news:dd8b1dee6a5be7a7289c9cb7",
@@ -3870,6 +3874,7 @@
         "news:36ffdac61cfa16847987926b",
         "news:4e60e154cb058f66604af186",
         "news:5b82fa1c13b614ddb03541cd",
+        "news:65261ebb894254ff8454eed0",
         "news:850f97df40c6dfc9410b1b92",
         "news:98c9bbc38ee46da4c5d7c65c",
         "news:dd8b1dee6a5be7a7289c9cb7",
@@ -4365,6 +4370,7 @@
         "news:468068076f8c3e4bf553c13b",
         "news:4d3cb0ad781914f355c1ca95",
         "news:62412e325cec7110f38f3f90",
+        "news:65261ebb894254ff8454eed0",
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
         "news:b41e96a12017c8b29af9e56d",
@@ -4385,6 +4391,7 @@
         "news:fa1c6ec308dfd5d14580640c"
       ],
       "related_event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
         "news:b41e96a12017c8b29af9e56d",
@@ -6871,6 +6878,18 @@
         "news:ba18a8b626e2b4493b62e600"
       ]
     },
+    "00-0038619": {
+      "event_ids": [
+        "news:65261ebb894254ff8454eed0"
+      ],
+      "name": "Andrei Iosivas",
+      "nfl_team": "CIN",
+      "nflverse_id": "00-0038619",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:65261ebb894254ff8454eed0"
+      ]
+    },
     "00-0038621": {
       "event_ids": [
         "news:207f600049b7694e4a93e372",
@@ -7061,6 +7080,7 @@
     },
     "00-0038839": {
       "event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:edcc6e97cc2d3e76efb28f60"
       ],
       "name": "Mitchell Tinsley",
@@ -7068,6 +7088,7 @@
       "nflverse_id": "00-0038839",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:edcc6e97cc2d3e76efb28f60"
       ]
     },
@@ -11638,6 +11659,7 @@
     },
     "00-0040785": {
       "event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:edcc6e97cc2d3e76efb28f60"
       ],
       "name": "Dohnte Meyers",
@@ -11645,6 +11667,7 @@
       "nflverse_id": "00-0040785",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:edcc6e97cc2d3e76efb28f60"
       ]
     },
@@ -12219,6 +12242,7 @@
     },
     "00-0041069": {
       "event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:edcc6e97cc2d3e76efb28f60"
       ],
       "name": "Colbie Young",
@@ -12226,6 +12250,7 @@
       "nflverse_id": "00-0041069",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:65261ebb894254ff8454eed0",
         "news:edcc6e97cc2d3e76efb28f60"
       ]
     },
