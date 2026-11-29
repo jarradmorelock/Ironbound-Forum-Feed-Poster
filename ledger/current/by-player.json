@@ -8313,6 +8313,18 @@
         "news:c6fcd8282640881e233c2014"
       ]
     },
+    "00-0039376": {
+      "event_ids": [
+        "news:31f06eb3627b7d687b55e603"
+      ],
+      "name": "Spencer Rattler",
+      "nfl_team": "NO",
+      "nflverse_id": "00-0039376",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:31f06eb3627b7d687b55e603"
+      ]
+    },
     "00-0039384": {
       "event_ids": [
         "news:050a8a38d8d97c3a9e29d2e3",
@@ -8632,6 +8644,18 @@
       "related_event_ids": [
         "news:93ed49c887b1d6a91bc51f12",
         "news:ab924f02731aaab57f566449"
+      ]
+    },
+    "00-0039653": {
+      "event_ids": [
+        "news:31f06eb3627b7d687b55e603"
+      ],
+      "name": "Cole Spencer",
+      "nfl_team": "TEN",
+      "nflverse_id": "00-0039653",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:31f06eb3627b7d687b55e603"
       ]
     },
     "00-0039710": {
@@ -11628,6 +11652,7 @@
         "news:0547b66729af0d9d59a7ec08",
         "news:21167b1689bd07c9dcdfd36d",
         "news:2e8963cc000ebc9a50789f52",
+        "news:31f06eb3627b7d687b55e603",
         "news:38aeeadf2f3227a7fb4ff3c5",
         "news:a01d37964bbb31eeb277a63a",
         "news:bc5cec98c39afb696910ebd0",
@@ -11643,6 +11668,7 @@
         "news:0547b66729af0d9d59a7ec08",
         "news:21167b1689bd07c9dcdfd36d",
         "news:2e8963cc000ebc9a50789f52",
+        "news:31f06eb3627b7d687b55e603",
         "news:38aeeadf2f3227a7fb4ff3c5",
         "news:a01d37964bbb31eeb277a63a",
         "news:bc5cec98c39afb696910ebd0",
