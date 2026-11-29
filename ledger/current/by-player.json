@@ -189,7 +189,8 @@
     },
     "00-0029597": {
       "event_ids": [
-        "news:8a58c02919142fa395245124"
+        "news:8a58c02919142fa395245124",
+        "news:8fc4e1fe2686ae1c1742e2bf"
       ],
       "name": "Justin Tucker",
       "nfl_team": "BAL",
@@ -197,7 +198,9 @@
       "primary_event_ids": [
         "news:8a58c02919142fa395245124"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:8fc4e1fe2686ae1c1742e2bf"
+      ]
     },
     "00-0029604": {
       "event_ids": [
@@ -1330,12 +1333,15 @@
     },
     "00-0033303": {
       "event_ids": [
-        "news:8a58c02919142fa395245124"
+        "news:8a58c02919142fa395245124",
+        "news:8fc4e1fe2686ae1c1742e2bf"
       ],
       "name": "Harrison Butker",
       "nfl_team": "KC",
       "nflverse_id": "00-0033303",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:8fc4e1fe2686ae1c1742e2bf"
+      ],
       "related_event_ids": [
         "news:8a58c02919142fa395245124"
       ]
@@ -9028,6 +9034,7 @@
         "news:8c80c3c8b7d563afcf71c52b",
         "news:8ce981d27a1c2bc44e6c0997",
         "news:8e1c21ea36a33d520d6416cb",
+        "news:8fc4e1fe2686ae1c1742e2bf",
         "news:922b346e775a3823a4de9c64",
         "news:937393f6a6cde6f381f264b0",
         "news:93ed49c887b1d6a91bc51f12",
@@ -9218,6 +9225,7 @@
         "news:8c80c3c8b7d563afcf71c52b",
         "news:8ce981d27a1c2bc44e6c0997",
         "news:8e1c21ea36a33d520d6416cb",
+        "news:8fc4e1fe2686ae1c1742e2bf",
         "news:922b346e775a3823a4de9c64",
         "news:937393f6a6cde6f381f264b0",
         "news:93ed49c887b1d6a91bc51f12",
