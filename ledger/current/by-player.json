@@ -472,6 +472,7 @@
     },
     "00-0030565": {
       "event_ids": [
+        "news:01832f24d736e1baa312a8f7",
         "news:1b0e5301b8ada144aeaa1258",
         "news:29da31ae9849fe88823a6473",
         "news:56e6fa71161c6978c33e1153",
@@ -486,6 +487,7 @@
       "nfl_team": "NYJ",
       "nflverse_id": "00-0030565",
       "primary_event_ids": [
+        "news:01832f24d736e1baa312a8f7",
         "news:1b0e5301b8ada144aeaa1258",
         "news:29da31ae9849fe88823a6473",
         "news:7e219cbe634e2a9dfc944d6f",
