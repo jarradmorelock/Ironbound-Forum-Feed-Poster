@@ -20,6 +20,7 @@
         "news:07bd2e88765ed5335aadd849",
         "news:5544671ddecd220994b1d73b",
         "news:6167936e865d2331a8e3fbd4",
+        "news:a7d15214b3de94a4ebe22998",
         "news:a86accd335e269532da0f8ea",
         "news:be665b76ad778ec696756d57",
         "news:cb48c657f478ed8f2a77eb54",
@@ -38,6 +39,7 @@
       ],
       "related_event_ids": [
         "news:6167936e865d2331a8e3fbd4",
+        "news:a7d15214b3de94a4ebe22998",
         "news:cb48c657f478ed8f2a77eb54"
       ]
     },
@@ -3134,6 +3136,7 @@
         "news:692f47608006799d05ea5f15",
         "news:6c938f124ba297c9726fa3b2",
         "news:6f01e21d0163d719d2877e3b",
+        "news:a7d15214b3de94a4ebe22998",
         "news:ac0f5b783e106fa472ccb883",
         "news:c6fd516e467b8f96471c7f56",
         "news:ce1e9abd54a18b133acda32a",
@@ -3157,7 +3160,8 @@
         "news:50fb80cecfadf520a46d86ce",
         "news:5b059c842ec4391fc1eaa5e0",
         "news:692f47608006799d05ea5f15",
-        "news:6c938f124ba297c9726fa3b2"
+        "news:6c938f124ba297c9726fa3b2",
+        "news:a7d15214b3de94a4ebe22998"
       ]
     },
     "00-0035719": {
@@ -3403,6 +3407,7 @@
     "00-0036212": {
       "event_ids": [
         "news:6d62f574c57f8fafe7ab3f14",
+        "news:a7d15214b3de94a4ebe22998",
         "news:fa66d7018f7e5e3cc842e913"
       ],
       "name": "Tua Tagovailoa",
@@ -3410,6 +3415,7 @@
       "nflverse_id": "00-0036212",
       "primary_event_ids": [
         "news:6d62f574c57f8fafe7ab3f14",
+        "news:a7d15214b3de94a4ebe22998",
         "news:fa66d7018f7e5e3cc842e913"
       ],
       "related_event_ids": []
