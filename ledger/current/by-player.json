@@ -5598,6 +5598,7 @@
     "00-0037742": {
       "event_ids": [
         "news:22fcac5976efef0eba937736",
+        "news:44db150b523cf63fa7a5283e",
         "news:b57a98f2a73b7223027ab92d",
         "news:db38960359056f5128b2b51c"
       ],
@@ -5606,6 +5607,7 @@
       "nflverse_id": "00-0037742",
       "primary_event_ids": [
         "news:22fcac5976efef0eba937736",
+        "news:44db150b523cf63fa7a5283e",
         "news:b57a98f2a73b7223027ab92d"
       ],
       "related_event_ids": [
