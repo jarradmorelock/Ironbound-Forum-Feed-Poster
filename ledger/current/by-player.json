@@ -984,6 +984,7 @@
         "news:cb54c29e7a6316b028ee327e",
         "news:d307a1b1b0372233bafbc380",
         "news:d41dc28e0d4ca07dd1627061",
+        "news:defca7d570f7bbced0253c45",
         "news:e12892a87f9c84cf5b6fcbf6",
         "news:e4937fe20d6150579bcafd69",
         "news:e54c2dbb508b79240a754253",
@@ -1035,6 +1036,7 @@
         "news:cb54c29e7a6316b028ee327e",
         "news:d307a1b1b0372233bafbc380",
         "news:d41dc28e0d4ca07dd1627061",
+        "news:defca7d570f7bbced0253c45",
         "news:e12892a87f9c84cf5b6fcbf6",
         "news:e4937fe20d6150579bcafd69",
         "news:e54c2dbb508b79240a754253",
@@ -2509,13 +2511,15 @@
     },
     "00-0034982": {
       "event_ids": [
-        "news:09e0122acbc9582226fc9c6c"
+        "news:09e0122acbc9582226fc9c6c",
+        "news:defca7d570f7bbced0253c45"
       ],
       "name": "Dre Greenlaw",
       "nfl_team": "SF",
       "nflverse_id": "00-0034982",
       "primary_event_ids": [
-        "news:09e0122acbc9582226fc9c6c"
+        "news:09e0122acbc9582226fc9c6c",
+        "news:defca7d570f7bbced0253c45"
       ],
       "related_event_ids": []
     },
@@ -4267,6 +4271,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:64355f6f1ee34bf11b527855"
+      ]
+    },
+    "00-0036844": {
+      "event_ids": [
+        "news:defca7d570f7bbced0253c45"
+      ],
+      "name": "Garret Wallow",
+      "nfl_team": "SF",
+      "nflverse_id": "00-0036844",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:defca7d570f7bbced0253c45"
       ]
     },
     "00-0036849": {
@@ -12396,6 +12412,18 @@
         "news:cec35169886e5596bf5be6c6",
         "news:f388f79969ad54328f06b040",
         "news:fb9d7fae3c628dc0c54dbad5"
+      ]
+    },
+    "00-0041078": {
+      "event_ids": [
+        "news:defca7d570f7bbced0253c45"
+      ],
+      "name": "Jaden Dugger",
+      "nfl_team": "SF",
+      "nflverse_id": "00-0041078",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:defca7d570f7bbced0253c45"
       ]
     },
     "00-0041096": {
