@@ -10452,6 +10452,7 @@
     },
     "00-0040198": {
       "event_ids": [
+        "news:10b551c26736b61868aeaa06",
         "news:1584a2ae09daf786a5443340",
         "news:2df5b2859053d798cc9459ee",
         "news:56b946fd49bb132c4a0c63af",
@@ -10469,6 +10470,7 @@
       "nfl_team": "MIA",
       "nflverse_id": "00-0040198",
       "primary_event_ids": [
+        "news:10b551c26736b61868aeaa06",
         "news:2df5b2859053d798cc9459ee",
         "news:56b946fd49bb132c4a0c63af",
         "news:587112a154a8a9f76f970113",
@@ -13104,6 +13106,7 @@
     },
     "00-0041527": {
       "event_ids": [
+        "news:10b551c26736b61868aeaa06",
         "news:925e97d632616a34277551c3"
       ],
       "name": "Kyle Louis",
@@ -13111,6 +13114,7 @@
       "nflverse_id": "00-0041527",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:10b551c26736b61868aeaa06",
         "news:925e97d632616a34277551c3"
       ]
     },
