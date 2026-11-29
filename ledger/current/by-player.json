@@ -7266,6 +7266,7 @@
     "00-0038935": {
       "event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
+        "news:80ee2dc6c3b88093f55e247a",
         "news:e3e09f5746391c626364aec3",
         "news:f7a7a0560699369fc20355ce"
       ],
@@ -7274,6 +7275,7 @@
       "nflverse_id": "00-0038935",
       "primary_event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
+        "news:80ee2dc6c3b88093f55e247a",
         "news:e3e09f5746391c626364aec3"
       ],
       "related_event_ids": [
