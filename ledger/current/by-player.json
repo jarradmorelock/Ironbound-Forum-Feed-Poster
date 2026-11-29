@@ -4065,6 +4065,7 @@
         "news:6c127444b24f6f3b899468b4",
         "news:7f2f19e42a7334c91c7b864b",
         "news:864b4c7d7e3851b2e2b3cca9",
+        "news:8a6ff0138c3a0db6907adbd4",
         "news:96fffdb0c04be27ca8cb17f6",
         "news:9d1967aaea04fe901cf8941e",
         "news:a56559875d9edfa1cb8342ef",
@@ -4083,6 +4084,7 @@
         "news:6c127444b24f6f3b899468b4",
         "news:7f2f19e42a7334c91c7b864b",
         "news:864b4c7d7e3851b2e2b3cca9",
+        "news:8a6ff0138c3a0db6907adbd4",
         "news:96fffdb0c04be27ca8cb17f6",
         "news:9d1967aaea04fe901cf8941e",
         "news:d4e998a309ac3345d219e197",
@@ -11736,6 +11738,7 @@
     },
     "00-0040747": {
       "event_ids": [
+        "news:8a6ff0138c3a0db6907adbd4",
         "news:c44a586efe9fc27411b9e9ba"
       ],
       "name": "Benjamin Morrison",
@@ -11743,6 +11746,7 @@
       "nflverse_id": "00-0040747",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:8a6ff0138c3a0db6907adbd4",
         "news:c44a586efe9fc27411b9e9ba"
       ]
     },
