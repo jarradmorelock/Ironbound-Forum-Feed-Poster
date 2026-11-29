@@ -189,6 +189,7 @@
     },
     "00-0029597": {
       "event_ids": [
+        "news:1d84d5404d29fd588b8a095a",
         "news:8a58c02919142fa395245124",
         "news:8fc4e1fe2686ae1c1742e2bf"
       ],
@@ -196,6 +197,7 @@
       "nfl_team": "BAL",
       "nflverse_id": "00-0029597",
       "primary_event_ids": [
+        "news:1d84d5404d29fd588b8a095a",
         "news:8a58c02919142fa395245124"
       ],
       "related_event_ids": [
@@ -1333,6 +1335,7 @@
     },
     "00-0033303": {
       "event_ids": [
+        "news:1d84d5404d29fd588b8a095a",
         "news:8a58c02919142fa395245124",
         "news:8fc4e1fe2686ae1c1742e2bf"
       ],
@@ -1343,6 +1346,7 @@
         "news:8fc4e1fe2686ae1c1742e2bf"
       ],
       "related_event_ids": [
+        "news:1d84d5404d29fd588b8a095a",
         "news:8a58c02919142fa395245124"
       ]
     },
