@@ -2774,14 +2774,16 @@
     },
     "00-0035308": {
       "event_ids": [
-        "news:7a9ba551a21eab5363254a73"
+        "news:7a9ba551a21eab5363254a73",
+        "news:d59fee564a2507d05193214d"
       ],
       "name": "Tommy Sweeney",
       "nfl_team": "CHI",
       "nflverse_id": "00-0035308",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:7a9ba551a21eab5363254a73"
+        "news:7a9ba551a21eab5363254a73",
+        "news:d59fee564a2507d05193214d"
       ]
     },
     "00-0035500": {
@@ -6261,6 +6263,7 @@
         "news:b525fda2cf8838652e4acc01",
         "news:c03d7b974d3ab9934fa952f1",
         "news:d12c9ce6bccdbdf301ca2915",
+        "news:d59fee564a2507d05193214d",
         "news:d7b4005ee2803b39b1aead49",
         "news:e1ecdc72fed6c505d72218ed",
         "news:e697eb7758d94acaec5c2b60",
@@ -6279,6 +6282,7 @@
         "news:b525fda2cf8838652e4acc01",
         "news:c03d7b974d3ab9934fa952f1",
         "news:d12c9ce6bccdbdf301ca2915",
+        "news:d59fee564a2507d05193214d",
         "news:ec75139fc434d962c2a915be"
       ],
       "related_event_ids": [
