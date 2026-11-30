@@ -58,6 +58,7 @@
     "00-0026300": {
       "event_ids": [
         "news:b339fe2f6f1b03e42c4a59b6",
+        "news:c2cbfb8f30960878e8f76305",
         "news:c9ef0b7feb36ab9d70f92392",
         "news:f60a2f75f8444f14962e8ed0"
       ],
@@ -65,6 +66,7 @@
       "nfl_team": "ARI",
       "nflverse_id": "00-0026300",
       "primary_event_ids": [
+        "news:c2cbfb8f30960878e8f76305",
         "news:f60a2f75f8444f14962e8ed0"
       ],
       "related_event_ids": [
