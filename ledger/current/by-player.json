@@ -2634,6 +2634,7 @@
         "news:316b4dd4d719cdc7015b080d",
         "news:53787965abb9820f099b3994",
         "news:5fcab1f09857dba344b398e9",
+        "news:821fa70416ef2e08c5645b5d",
         "news:83de569b470135ebc0df8f75",
         "news:9cc49d50512c0df589307483",
         "news:ad648e5fa263e2dc0f48c7d0",
@@ -2648,6 +2649,7 @@
         "news:178b7c9c4172e9664dd6e712",
         "news:53787965abb9820f099b3994",
         "news:5fcab1f09857dba344b398e9",
+        "news:821fa70416ef2e08c5645b5d",
         "news:83de569b470135ebc0df8f75",
         "news:9cc49d50512c0df589307483",
         "news:ad648e5fa263e2dc0f48c7d0",
@@ -3758,6 +3760,7 @@
         "news:5e6f597c07d6d7fc7961f2ae",
         "news:60539261ea94091926cabbce",
         "news:72b66bcd784a37da472816d8",
+        "news:821fa70416ef2e08c5645b5d",
         "news:86f2098221edc5a2512651a6",
         "news:88b0cf7b0786fe3f1d37e0d6",
         "news:88de2296c7b4f1bc0fcf3832",
@@ -3788,6 +3791,7 @@
         "news:2683d461c2bc57d4335cb663",
         "news:60539261ea94091926cabbce",
         "news:72b66bcd784a37da472816d8",
+        "news:821fa70416ef2e08c5645b5d",
         "news:86f2098221edc5a2512651a6",
         "news:93c9bdb7d3cc5250b3ef7a55"
       ]
@@ -7417,6 +7421,7 @@
         "news:46cde085e445143f0f5a9c74",
         "news:600fdc831126b0d7b4be559a",
         "news:60539261ea94091926cabbce",
+        "news:821fa70416ef2e08c5645b5d",
         "news:98796c41dadf46960a129b42",
         "news:be32e84c084c48ce344c4b8a",
         "news:ce81993799dbe16c241323d5",
@@ -7442,6 +7447,7 @@
         "news:f64b96c7cd20c4314a8ec146"
       ],
       "related_event_ids": [
+        "news:821fa70416ef2e08c5645b5d",
         "news:f388f79969ad54328f06b040"
       ]
     },
@@ -11027,14 +11033,16 @@
     },
     "00-0040509": {
       "event_ids": [
-        "news:316b4dd4d719cdc7015b080d"
+        "news:316b4dd4d719cdc7015b080d",
+        "news:821fa70416ef2e08c5645b5d"
       ],
       "name": "Ben Yurosek",
       "nfl_team": "MIN",
       "nflverse_id": "00-0040509",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:316b4dd4d719cdc7015b080d"
+        "news:316b4dd4d719cdc7015b080d",
+        "news:821fa70416ef2e08c5645b5d"
       ]
     },
     "00-0040547": {
@@ -12611,6 +12619,7 @@
         "news:5e6f597c07d6d7fc7961f2ae",
         "news:60539261ea94091926cabbce",
         "news:72b66bcd784a37da472816d8",
+        "news:821fa70416ef2e08c5645b5d",
         "news:86f2098221edc5a2512651a6",
         "news:88b0cf7b0786fe3f1d37e0d6",
         "news:88de2296c7b4f1bc0fcf3832",
@@ -12634,6 +12643,7 @@
         "news:5e6f597c07d6d7fc7961f2ae",
         "news:60539261ea94091926cabbce",
         "news:72b66bcd784a37da472816d8",
+        "news:821fa70416ef2e08c5645b5d",
         "news:86f2098221edc5a2512651a6",
         "news:88b0cf7b0786fe3f1d37e0d6",
         "news:88de2296c7b4f1bc0fcf3832",
