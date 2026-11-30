@@ -9171,6 +9171,7 @@
         "news:02d156b50742a357b6c09f0b",
         "news:0326676592c5f57f837b769b",
         "news:03c3a62cab4d3b425f7fe2f4",
+        "news:08b873cffdc103eafe1e34b3",
         "news:0a8b7e20cfad00354a35c828",
         "news:0d6cc835d0cd057907ddbde6",
         "news:0ebd016c2ff4d6a5a9d84ff3",
@@ -9375,6 +9376,7 @@
         "news:02d156b50742a357b6c09f0b",
         "news:0326676592c5f57f837b769b",
         "news:03c3a62cab4d3b425f7fe2f4",
+        "news:08b873cffdc103eafe1e34b3",
         "news:0a8b7e20cfad00354a35c828",
         "news:0d6cc835d0cd057907ddbde6",
         "news:0ebd016c2ff4d6a5a9d84ff3",
@@ -9734,6 +9736,7 @@
     },
     "00-0039880": {
       "event_ids": [
+        "news:08b873cffdc103eafe1e34b3",
         "news:29556a2764440b47cb412a8a",
         "news:3cc617f09540da3a63665473",
         "news:74dcee00f3673cba97c69310",
@@ -9746,6 +9749,7 @@
       "nfl_team": "MIA",
       "nflverse_id": "00-0039880",
       "primary_event_ids": [
+        "news:08b873cffdc103eafe1e34b3",
         "news:29556a2764440b47cb412a8a",
         "news:922b346e775a3823a4de9c64",
         "news:925e97d632616a34277551c3",
@@ -12195,6 +12199,18 @@
         "news:6b7b654adc53580c22eadb29"
       ]
     },
+    "00-0040971": {
+      "event_ids": [
+        "news:08b873cffdc103eafe1e34b3"
+      ],
+      "name": "Devean Deal",
+      "nfl_team": "LAR",
+      "nflverse_id": "00-0040971",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:08b873cffdc103eafe1e34b3"
+      ]
+    },
     "00-0040981": {
       "event_ids": [
         "news:17a6e73500e6a4564079fcc0",
@@ -13344,6 +13360,7 @@
     "00-0041523": {
       "event_ids": [
         "news:0326676592c5f57f837b769b",
+        "news:08b873cffdc103eafe1e34b3",
         "news:12ac6f536aa9797d502a34d4",
         "news:3cc617f09540da3a63665473",
         "news:420456838777218420670890",
@@ -13361,11 +13378,13 @@
         "news:cb54c29e7a6316b028ee327e"
       ],
       "related_event_ids": [
+        "news:08b873cffdc103eafe1e34b3",
         "news:3cc617f09540da3a63665473"
       ]
     },
     "00-0041525": {
       "event_ids": [
+        "news:08b873cffdc103eafe1e34b3",
         "news:3cc617f09540da3a63665473",
         "news:74dcee00f3673cba97c69310",
         "news:a499f718cfea4b07343569a2"
@@ -13378,6 +13397,7 @@
         "news:a499f718cfea4b07343569a2"
       ],
       "related_event_ids": [
+        "news:08b873cffdc103eafe1e34b3",
         "news:74dcee00f3673cba97c69310"
       ]
     },
@@ -13393,6 +13413,18 @@
       "related_event_ids": [
         "news:10b551c26736b61868aeaa06",
         "news:925e97d632616a34277551c3"
+      ]
+    },
+    "00-0041529": {
+      "event_ids": [
+        "news:08b873cffdc103eafe1e34b3"
+      ],
+      "name": "Kevin Coleman Jr.",
+      "nfl_team": "MIA",
+      "nflverse_id": "00-0041529",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:08b873cffdc103eafe1e34b3"
       ]
     },
     "00-0041534": {
