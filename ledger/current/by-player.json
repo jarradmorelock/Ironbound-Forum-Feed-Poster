@@ -4134,6 +4134,7 @@
         "news:a56559875d9edfa1cb8342ef",
         "news:d4e998a309ac3345d219e197",
         "news:d77a4e916e861efcc3798261",
+        "news:ddd51601ddcc51ad148628d3",
         "news:def92612b0a0860c98400a3c",
         "news:e15c83fe47868356e29f5851"
       ],
@@ -4152,6 +4153,7 @@
         "news:9d1967aaea04fe901cf8941e",
         "news:d4e998a309ac3345d219e197",
         "news:d77a4e916e861efcc3798261",
+        "news:ddd51601ddcc51ad148628d3",
         "news:def92612b0a0860c98400a3c"
       ],
       "related_event_ids": [
@@ -8394,6 +8396,7 @@
         "news:d7ab48d8bdae70a90ff03499",
         "news:d8b6331c93cfd902c116075b",
         "news:dcf317127a4ab3d31a017b1a",
+        "news:ddd51601ddcc51ad148628d3",
         "news:de277db931bca0ec40c8f556",
         "news:e64dcb5a5997838f7c452f8b",
         "news:e697eb7758d94acaec5c2b60",
@@ -8485,6 +8488,7 @@
         "news:d7ab48d8bdae70a90ff03499",
         "news:d8b6331c93cfd902c116075b",
         "news:dcf317127a4ab3d31a017b1a",
+        "news:ddd51601ddcc51ad148628d3",
         "news:de277db931bca0ec40c8f556",
         "news:e64dcb5a5997838f7c452f8b",
         "news:e697eb7758d94acaec5c2b60",
@@ -13118,6 +13122,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:b31aa383775f83fb74d03292"
+      ]
+    },
+    "00-0041406": {
+      "event_ids": [
+        "news:ddd51601ddcc51ad148628d3"
+      ],
+      "name": "Larry Worth",
+      "nfl_team": "SF",
+      "nflverse_id": "00-0041406",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:ddd51601ddcc51ad148628d3"
       ]
     },
     "00-0041438": {
