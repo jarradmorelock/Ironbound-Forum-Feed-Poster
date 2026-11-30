@@ -2487,6 +2487,7 @@
         "news:56e60535c16bafe9341dd6de",
         "news:67670716dd18eafea21589c3",
         "news:7786ee6947401cfe87a41092",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:99f8f2cea67da91cdc492ec6",
         "news:9ca2b98548ceb191dd26a579",
         "news:a0ec4ccbe8ef51b4a7e1201f",
@@ -2508,6 +2509,7 @@
       ],
       "related_event_ids": [
         "news:67670716dd18eafea21589c3",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:b91c05d65cd9e192b57fcd46",
         "news:f7a7a0560699369fc20355ce"
       ]
@@ -6951,6 +6953,7 @@
         "news:5b3f3588f0ca8f0a33627ddf",
         "news:7c67e90c3d1d3d7d1bc18daf",
         "news:8154dd7bb6d1d623d3dbb846",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:a1e37c01236be19aaa16e184",
         "news:a91be86b465333c628438998",
         "news:b91c05d65cd9e192b57fcd46",
@@ -6979,6 +6982,7 @@
       "related_event_ids": [
         "news:56e60535c16bafe9341dd6de",
         "news:8154dd7bb6d1d623d3dbb846",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:a1e37c01236be19aaa16e184",
         "news:b91c05d65cd9e192b57fcd46",
         "news:f41fbd7e98f23b904a40ddd2"
@@ -7353,6 +7357,7 @@
       "event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
         "news:80ee2dc6c3b88093f55e247a",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:e3e09f5746391c626364aec3",
         "news:f7a7a0560699369fc20355ce"
       ],
@@ -7362,6 +7367,7 @@
       "primary_event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
         "news:80ee2dc6c3b88093f55e247a",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:e3e09f5746391c626364aec3"
       ],
       "related_event_ids": [
@@ -8319,6 +8325,7 @@
         "news:8291262d1afc3be901df158e",
         "news:8354d59a411a6665e71f4f5b",
         "news:898aaf05d60e43a9c0a9a8d1",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:8b2c79ca023c65073f8acdd4",
         "news:8c9d46d73d345daa122f8abe",
         "news:8eed84627f54a101edf74c50",
@@ -8408,6 +8415,7 @@
         "news:8291262d1afc3be901df158e",
         "news:8354d59a411a6665e71f4f5b",
         "news:898aaf05d60e43a9c0a9a8d1",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:8b2c79ca023c65073f8acdd4",
         "news:8c9d46d73d345daa122f8abe",
         "news:8eed84627f54a101edf74c50",
@@ -8749,6 +8757,7 @@
     },
     "00-0039493": {
       "event_ids": [
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:8afd23e15e4ef2fb269ec627",
         "news:a1e37c01236be19aaa16e184"
       ],
@@ -8757,6 +8766,7 @@
       "nflverse_id": "00-0039493",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:8afd23e15e4ef2fb269ec627",
         "news:a1e37c01236be19aaa16e184"
       ]
@@ -9246,6 +9256,7 @@
         "news:88de2296c7b4f1bc0fcf3832",
         "news:89c839b2bee424de14f9e01a",
         "news:89cdc9dd54fb98692f66730a",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:8afd23e15e4ef2fb269ec627",
         "news:8b2c79ca023c65073f8acdd4",
         "news:8bfcc5f42e63e50c195b278e",
@@ -9447,6 +9458,7 @@
         "news:88de2296c7b4f1bc0fcf3832",
         "news:89c839b2bee424de14f9e01a",
         "news:89cdc9dd54fb98692f66730a",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:8afd23e15e4ef2fb269ec627",
         "news:8b2c79ca023c65073f8acdd4",
         "news:8bfcc5f42e63e50c195b278e",
@@ -12697,6 +12709,7 @@
         "news:0f083ef0b4c3ca0dc810f8dd",
         "news:3219329299073c6b6d83c2c2",
         "news:67670716dd18eafea21589c3",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:a0ec4ccbe8ef51b4a7e1201f",
         "news:a1e37c01236be19aaa16e184",
         "news:b888072c6bdf7d93f0e5384a",
@@ -12713,6 +12726,7 @@
       "related_event_ids": [
         "news:0f083ef0b4c3ca0dc810f8dd",
         "news:3219329299073c6b6d83c2c2",
+        "news:8a0c43fa343bfd94de3e06c3",
         "news:a0ec4ccbe8ef51b4a7e1201f",
         "news:b888072c6bdf7d93f0e5384a",
         "news:f7a7a0560699369fc20355ce",
