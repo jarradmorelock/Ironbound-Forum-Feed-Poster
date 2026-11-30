@@ -1336,6 +1336,7 @@
         "news:9ea2ef2f26a6ed18ebffa852",
         "news:ab91437c94faf48e3c30cc73",
         "news:b2e0fa8cb758ee3ca2445dbb",
+        "news:c001c7ae62605a2d5bf81ffa",
         "news:c39981e4d490056406d3fa02",
         "news:ccbbe5c90291eece8a3cc46e",
         "news:d1c2128175c7a4a35d4b30aa"
@@ -1358,7 +1359,8 @@
       ],
       "related_event_ids": [
         "news:1c1830b640b7b33b8b39fa44",
-        "news:5a35a11f40883efc2deda1c3"
+        "news:5a35a11f40883efc2deda1c3",
+        "news:c001c7ae62605a2d5bf81ffa"
       ]
     },
     "00-0033303": {
@@ -5506,6 +5508,7 @@
         "news:93bcdeaf829debd9084c1f7d",
         "news:9ea2ef2f26a6ed18ebffa852",
         "news:b2e0fa8cb758ee3ca2445dbb",
+        "news:c001c7ae62605a2d5bf81ffa",
         "news:c39981e4d490056406d3fa02"
       ],
       "name": "Jordan Mason",
@@ -5517,7 +5520,8 @@
         "news:5a35a11f40883efc2deda1c3",
         "news:6ba716a9fc8e828800ac01e5",
         "news:792a44ad2b7f110330087619",
-        "news:8e0bdb0762a2aeae81037f9a"
+        "news:8e0bdb0762a2aeae81037f9a",
+        "news:c001c7ae62605a2d5bf81ffa"
       ],
       "related_event_ids": [
         "news:93bcdeaf829debd9084c1f7d",
@@ -9249,6 +9253,7 @@
         "news:b94f8dfa0f1f0cefc64887d4",
         "news:ba18a8b626e2b4493b62e600",
         "news:bbb6735c8179bd12cc8ccba1",
+        "news:c001c7ae62605a2d5bf81ffa",
         "news:c0a239e118819ba647927f76",
         "news:c3a76898753d48a25d69bd8a",
         "news:c58ac4d930b4fec037e8b4e1",
@@ -9447,6 +9452,7 @@
         "news:b94f8dfa0f1f0cefc64887d4",
         "news:ba18a8b626e2b4493b62e600",
         "news:bbb6735c8179bd12cc8ccba1",
+        "news:c001c7ae62605a2d5bf81ffa",
         "news:c0a239e118819ba647927f76",
         "news:c3a76898753d48a25d69bd8a",
         "news:c58ac4d930b4fec037e8b4e1",
