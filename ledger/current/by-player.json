@@ -3914,6 +3914,7 @@
     "00-0036407": {
       "event_ids": [
         "news:0230ede58f08ec745722fd04",
+        "news:27ae6421f084e19723c25e09",
         "news:77b1b416f55cbcb377515e5f",
         "news:8e492c65108b16f5c9bf86c9",
         "news:af630c324c9a8c9bce55d13c"
@@ -3922,6 +3923,7 @@
       "nfl_team": "CLE",
       "nflverse_id": "00-0036407",
       "primary_event_ids": [
+        "news:27ae6421f084e19723c25e09",
         "news:77b1b416f55cbcb377515e5f",
         "news:8e492c65108b16f5c9bf86c9"
       ],
