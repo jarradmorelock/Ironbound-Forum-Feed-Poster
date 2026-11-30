@@ -2728,6 +2728,7 @@
         "news:54c67af945eff0eedfa01598",
         "news:7f135c7a5a85681728cd6f95",
         "news:851d039be3fae9e6e55f0a36",
+        "news:8afd23e15e4ef2fb269ec627",
         "news:8f3f683c4ce77286d7d54e10",
         "news:9f3fcd183911144273d2d857",
         "news:b22f5a905d63a713ecc777fb",
@@ -2746,6 +2747,7 @@
         "news:54c67af945eff0eedfa01598",
         "news:7f135c7a5a85681728cd6f95",
         "news:851d039be3fae9e6e55f0a36",
+        "news:8afd23e15e4ef2fb269ec627",
         "news:8f3f683c4ce77286d7d54e10",
         "news:ec4ee0bcd5d8ec676f141f22",
         "news:f1d41083d5143d00c18f8953"
@@ -7535,6 +7537,7 @@
         "news:54c67af945eff0eedfa01598",
         "news:5c3a9480de4cf85d434eeac3",
         "news:63a0c049f8b5b03cf42fb0a6",
+        "news:8afd23e15e4ef2fb269ec627",
         "news:9f3fcd183911144273d2d857",
         "news:b22f5a905d63a713ecc777fb",
         "news:b31aa383775f83fb74d03292",
@@ -7556,6 +7559,7 @@
       "related_event_ids": [
         "news:2895c73454026dda022593e1",
         "news:54c67af945eff0eedfa01598",
+        "news:8afd23e15e4ef2fb269ec627",
         "news:b31aa383775f83fb74d03292"
       ]
     },
@@ -8739,6 +8743,7 @@
     },
     "00-0039493": {
       "event_ids": [
+        "news:8afd23e15e4ef2fb269ec627",
         "news:a1e37c01236be19aaa16e184"
       ],
       "name": "Willie Drew",
@@ -8746,6 +8751,7 @@
       "nflverse_id": "00-0039493",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:8afd23e15e4ef2fb269ec627",
         "news:a1e37c01236be19aaa16e184"
       ]
     },
@@ -9234,6 +9240,7 @@
         "news:88de2296c7b4f1bc0fcf3832",
         "news:89c839b2bee424de14f9e01a",
         "news:89cdc9dd54fb98692f66730a",
+        "news:8afd23e15e4ef2fb269ec627",
         "news:8b2c79ca023c65073f8acdd4",
         "news:8bfcc5f42e63e50c195b278e",
         "news:8c467bcd904f634d171326e0",
@@ -9434,6 +9441,7 @@
         "news:88de2296c7b4f1bc0fcf3832",
         "news:89c839b2bee424de14f9e01a",
         "news:89cdc9dd54fb98692f66730a",
+        "news:8afd23e15e4ef2fb269ec627",
         "news:8b2c79ca023c65073f8acdd4",
         "news:8bfcc5f42e63e50c195b278e",
         "news:8c467bcd904f634d171326e0",
