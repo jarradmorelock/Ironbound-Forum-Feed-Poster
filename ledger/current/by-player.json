@@ -8651,6 +8651,7 @@
     },
     "00-0039391": {
       "event_ids": [
+        "news:1673c2d74f7ac43585ef8269",
         "news:3ef07368afb10c3e787cfbaa",
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
@@ -8660,6 +8661,7 @@
       "nfl_team": "LAC",
       "nflverse_id": "00-0039391",
       "primary_event_ids": [
+        "news:1673c2d74f7ac43585ef8269",
         "news:727ddfd86b4cb2dceff1fd3d"
       ],
       "related_event_ids": [
