@@ -2294,6 +2294,7 @@
       "event_ids": [
         "news:5eeee4ff394aa729205765c0",
         "news:6e3f6c94b4f3607bf007a5dc",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ceb52b707132734d5d90f661",
         "news:d5bcd852c216310af951697e"
       ],
@@ -2306,6 +2307,7 @@
       ],
       "related_event_ids": [
         "news:5eeee4ff394aa729205765c0",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:d5bcd852c216310af951697e"
       ]
     },
@@ -10562,6 +10564,7 @@
         "news:5eeee4ff394aa729205765c0",
         "news:6e3f6c94b4f3607bf007a5dc",
         "news:a7b2398b76216af22a046d50",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ceb52b707132734d5d90f661",
         "news:d5bcd852c216310af951697e"
       ],
@@ -10574,6 +10577,7 @@
       ],
       "related_event_ids": [
         "news:6e3f6c94b4f3607bf007a5dc",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ceb52b707132734d5d90f661",
         "news:d5bcd852c216310af951697e"
       ]
@@ -11496,6 +11500,7 @@
         "news:6f818678c225a065752692f8",
         "news:8b41412e93810f541df0c511",
         "news:c12323bbdeb48798f08cb315",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ef112553fc1597af502c6242",
         "news:f9ea9875dbf4f11badb6a9f1"
       ],
@@ -11516,7 +11521,8 @@
       ],
       "related_event_ids": [
         "news:6e3f6c94b4f3607bf007a5dc",
-        "news:6f818678c225a065752692f8"
+        "news:6f818678c225a065752692f8",
+        "news:cbfae1bbfe8a78df66ea4ca1"
       ]
     },
     "00-0040685": {
@@ -11571,7 +11577,8 @@
       "event_ids": [
         "news:00bd12b9553e68c48ab79ca9",
         "news:45e04e83d2c7098760712ac7",
-        "news:6f818678c225a065752692f8"
+        "news:6f818678c225a065752692f8",
+        "news:cbfae1bbfe8a78df66ea4ca1"
       ],
       "name": "Chimere Dike",
       "nfl_team": "TEN",
@@ -11581,7 +11588,8 @@
         "news:6f818678c225a065752692f8"
       ],
       "related_event_ids": [
-        "news:45e04e83d2c7098760712ac7"
+        "news:45e04e83d2c7098760712ac7",
+        "news:cbfae1bbfe8a78df66ea4ca1"
       ]
     },
     "00-0040715": {
@@ -13057,6 +13065,7 @@
         "news:77a7f3be3a4ffd5cbcdb00cc",
         "news:a4bac224229053ea2a3f814c",
         "news:a7b2398b76216af22a046d50",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:d5bcd852c216310af951697e",
         "news:dd06e944b1d3fbb897146211",
         "news:f0cbe45634ab9a37ddc80338",
@@ -13081,6 +13090,7 @@
         "news:69bde6b7a9fee09008eb5bba",
         "news:76e7b47db814a4e5a52ae9bb",
         "news:a4bac224229053ea2a3f814c",
+        "news:cbfae1bbfe8a78df66ea4ca1",
         "news:d5bcd852c216310af951697e",
         "news:dd06e944b1d3fbb897146211",
         "news:f0cbe45634ab9a37ddc80338",
