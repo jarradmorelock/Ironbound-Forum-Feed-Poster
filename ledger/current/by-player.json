@@ -10886,13 +10886,15 @@
       "event_ids": [
         "news:1442fdda41eca1c16c06fc3d",
         "news:33250f5907faf5ff3ac42eef",
+        "news:87373555142beae3bec0884c",
         "news:af904291e16dfeff1f32a5d2"
       ],
       "name": "DJ Uiagalelei",
       "nfl_team": "LAC",
       "nflverse_id": "00-0040464",
       "primary_event_ids": [
-        "news:33250f5907faf5ff3ac42eef"
+        "news:33250f5907faf5ff3ac42eef",
+        "news:87373555142beae3bec0884c"
       ],
       "related_event_ids": [
         "news:1442fdda41eca1c16c06fc3d",
