@@ -6186,6 +6186,7 @@
     },
     "00-0038117": {
       "event_ids": [
+        "news:00bd12b9553e68c48ab79ca9",
         "news:5eeee4ff394aa729205765c0",
         "news:6f818678c225a065752692f8",
         "news:77a7f3be3a4ffd5cbcdb00cc",
@@ -6202,6 +6203,7 @@
         "news:d2a400662bc854e49983910a"
       ],
       "related_event_ids": [
+        "news:00bd12b9553e68c48ab79ca9",
         "news:5eeee4ff394aa729205765c0",
         "news:6f818678c225a065752692f8",
         "news:b14739b96df1c76a63cf6b5d",
@@ -11537,6 +11539,7 @@
     },
     "00-0040705": {
       "event_ids": [
+        "news:00bd12b9553e68c48ab79ca9",
         "news:45e04e83d2c7098760712ac7",
         "news:6f818678c225a065752692f8"
       ],
@@ -11544,6 +11547,7 @@
       "nfl_team": "TEN",
       "nflverse_id": "00-0040705",
       "primary_event_ids": [
+        "news:00bd12b9553e68c48ab79ca9",
         "news:6f818678c225a065752692f8"
       ],
       "related_event_ids": [
@@ -13002,6 +13006,7 @@
     },
     "00-0041438": {
       "event_ids": [
+        "news:00bd12b9553e68c48ab79ca9",
         "news:01549e8af838842f0dfe8f67",
         "news:0a8579df28626c6a8fcc2a33",
         "news:16780842772834a3f328d1fd",
@@ -13051,6 +13056,7 @@
         "news:ffd5d01a9aa25669f6b14fea"
       ],
       "related_event_ids": [
+        "news:00bd12b9553e68c48ab79ca9",
         "news:5eeee4ff394aa729205765c0",
         "news:6f818678c225a065752692f8",
         "news:77a7f3be3a4ffd5cbcdb00cc",
