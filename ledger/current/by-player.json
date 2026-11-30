@@ -7606,6 +7606,7 @@
         "news:57b91c3d51e3c058d6829be5",
         "news:5a04300dd162cdb97d19a817",
         "news:7ffb2d6f761930d6760933bc",
+        "news:9d919f3308c00d59cd351755",
         "news:a828c941f84db1c8a56bdc03"
       ],
       "name": "Michael Mayer",
@@ -7619,6 +7620,7 @@
       "related_event_ids": [
         "news:5a04300dd162cdb97d19a817",
         "news:7ffb2d6f761930d6760933bc",
+        "news:9d919f3308c00d59cd351755",
         "news:a828c941f84db1c8a56bdc03"
       ]
     },
@@ -8095,6 +8097,7 @@
         "news:7a110410b9058fa2e27ed661",
         "news:7d7361d50039cc944bb636d3",
         "news:7ffb2d6f761930d6760933bc",
+        "news:9d919f3308c00d59cd351755",
         "news:a55118587f3fe963c96df05e",
         "news:ca200e085972368c579ddd84",
         "news:d444611723fe6e6eaf4a7fa0",
@@ -8116,6 +8119,7 @@
         "news:7a110410b9058fa2e27ed661",
         "news:7d7361d50039cc944bb636d3",
         "news:7ffb2d6f761930d6760933bc",
+        "news:9d919f3308c00d59cd351755",
         "news:a55118587f3fe963c96df05e",
         "news:ca200e085972368c579ddd84",
         "news:d444611723fe6e6eaf4a7fa0",
@@ -11603,6 +11607,7 @@
     "00-0040729": {
       "event_ids": [
         "news:253cfe541bb838400006109b",
+        "news:9d919f3308c00d59cd351755",
         "news:f16a56b714037bee16a38378"
       ],
       "name": "Jack Bech",
@@ -11612,7 +11617,8 @@
         "news:f16a56b714037bee16a38378"
       ],
       "related_event_ids": [
-        "news:253cfe541bb838400006109b"
+        "news:253cfe541bb838400006109b",
+        "news:9d919f3308c00d59cd351755"
       ]
     },
     "00-0040730": {
