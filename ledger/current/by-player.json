@@ -1129,7 +1129,8 @@
         "news:3079c7e5a9c9886bf9c846e4",
         "news:49da654c343bad4666b597c4",
         "news:8c9d46d73d345daa122f8abe",
-        "news:b116626ab60fae48c2926328"
+        "news:b116626ab60fae48c2926328",
+        "news:ec77923f7765aabc5e40d417"
       ],
       "name": "Hunter Henry",
       "nfl_team": "NE",
@@ -1139,7 +1140,8 @@
         "news:3079c7e5a9c9886bf9c846e4",
         "news:49da654c343bad4666b597c4",
         "news:8c9d46d73d345daa122f8abe",
-        "news:b116626ab60fae48c2926328"
+        "news:b116626ab60fae48c2926328",
+        "news:ec77923f7765aabc5e40d417"
       ],
       "related_event_ids": []
     },
@@ -9267,6 +9269,7 @@
         "news:e914929871226c57f7f548db",
         "news:ebb465783605b9d9ecbd7663",
         "news:ec3fb719b4ca5131873e0e9e",
+        "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
         "news:eda0d4d2d41bdd1014c41c4d",
         "news:efbc025b69db0ba73653584f",
@@ -9462,6 +9465,7 @@
         "news:e914929871226c57f7f548db",
         "news:ebb465783605b9d9ecbd7663",
         "news:ec3fb719b4ca5131873e0e9e",
+        "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
         "news:eda0d4d2d41bdd1014c41c4d",
         "news:efbc025b69db0ba73653584f",
