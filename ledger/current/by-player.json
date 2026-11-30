@@ -738,6 +738,7 @@
         "news:793b434a9f32abab1f8f25ed",
         "news:a61f4cd6af556475f634c077",
         "news:ade9d8326066f2a16b61faa4",
+        "news:b9a51e9b338b430e970ca979",
         "news:d325ec7d47c3e75d934cf65b",
         "news:db38960359056f5128b2b51c",
         "news:fae09d9c983e2d0bca1bf60e"
@@ -758,7 +759,8 @@
         "news:fae09d9c983e2d0bca1bf60e"
       ],
       "related_event_ids": [
-        "news:197bd25b2e08e22adf5d2f2b"
+        "news:197bd25b2e08e22adf5d2f2b",
+        "news:b9a51e9b338b430e970ca979"
       ]
     },
     "00-0031610": {
@@ -3643,6 +3645,7 @@
         "news:98054b2e4f8d13b9c2096ff2",
         "news:b56a02a300ca5cc2327d4adb",
         "news:b92d0fbedebbdfd719a7616c",
+        "news:b9a51e9b338b430e970ca979",
         "news:d98d0ae223aa9265508d8d02",
         "news:e6cef634985ed6ea1477469e",
         "news:f675bf2563d04df96fa94565"
@@ -3659,7 +3662,8 @@
         "news:f675bf2563d04df96fa94565"
       ],
       "related_event_ids": [
-        "news:98054b2e4f8d13b9c2096ff2"
+        "news:98054b2e4f8d13b9c2096ff2",
+        "news:b9a51e9b338b430e970ca979"
       ]
     },
     "00-0036264": {
@@ -3989,7 +3993,8 @@
     },
     "00-0036415": {
       "event_ids": [
-        "news:348f6c1166ff3c768c54d609"
+        "news:348f6c1166ff3c768c54d609",
+        "news:b9a51e9b338b430e970ca979"
       ],
       "name": "Van Jefferson",
       "nfl_team": "WAS",
@@ -3997,7 +4002,9 @@
       "primary_event_ids": [
         "news:348f6c1166ff3c768c54d609"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:b9a51e9b338b430e970ca979"
+      ]
     },
     "00-0036418": {
       "event_ids": [
@@ -5658,6 +5665,7 @@
         "news:22fcac5976efef0eba937736",
         "news:44db150b523cf63fa7a5283e",
         "news:b57a98f2a73b7223027ab92d",
+        "news:b9a51e9b338b430e970ca979",
         "news:db38960359056f5128b2b51c"
       ],
       "name": "Treylon Burks",
@@ -5669,6 +5677,7 @@
         "news:b57a98f2a73b7223027ab92d"
       ],
       "related_event_ids": [
+        "news:b9a51e9b338b430e970ca979",
         "news:db38960359056f5128b2b51c"
       ]
     },
@@ -8361,6 +8370,7 @@
         "news:a1e37c01236be19aaa16e184",
         "news:a7a069d333d287918be60665",
         "news:b8f091131c65b6be254ee9b5",
+        "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c848823913adb46ab578bd2d",
@@ -8451,6 +8461,7 @@
         "news:a1e37c01236be19aaa16e184",
         "news:a7a069d333d287918be60665",
         "news:b8f091131c65b6be254ee9b5",
+        "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c848823913adb46ab578bd2d",
@@ -12496,7 +12507,8 @@
         "news:7a27484a8892963f148f3df6",
         "news:7d01e3839a0679dd94b907cc",
         "news:81489155414c6abf1c66d8b7",
-        "news:8296154d70081bacc8442b22"
+        "news:8296154d70081bacc8442b22",
+        "news:b9a51e9b338b430e970ca979"
       ],
       "name": "Antonio Williams",
       "nfl_team": "WAS",
@@ -12505,7 +12517,8 @@
         "news:7a27484a8892963f148f3df6",
         "news:7d01e3839a0679dd94b907cc",
         "news:81489155414c6abf1c66d8b7",
-        "news:8296154d70081bacc8442b22"
+        "news:8296154d70081bacc8442b22",
+        "news:b9a51e9b338b430e970ca979"
       ],
       "related_event_ids": [
         "news:197bd25b2e08e22adf5d2f2b"
