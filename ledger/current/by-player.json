@@ -6943,6 +6943,7 @@
         "news:5b3f3588f0ca8f0a33627ddf",
         "news:7c67e90c3d1d3d7d1bc18daf",
         "news:8154dd7bb6d1d623d3dbb846",
+        "news:a1e37c01236be19aaa16e184",
         "news:a91be86b465333c628438998",
         "news:b91c05d65cd9e192b57fcd46",
         "news:bc971d998e12bacee9b711c3",
@@ -6970,6 +6971,7 @@
       "related_event_ids": [
         "news:56e60535c16bafe9341dd6de",
         "news:8154dd7bb6d1d623d3dbb846",
+        "news:a1e37c01236be19aaa16e184",
         "news:b91c05d65cd9e192b57fcd46",
         "news:f41fbd7e98f23b904a40ddd2"
       ]
@@ -8317,6 +8319,7 @@
         "news:9d34049fd646a134f432d4c8",
         "news:a0868a26c78f7e242d917a01",
         "news:a0e9f67e169976725488bd41",
+        "news:a1e37c01236be19aaa16e184",
         "news:a7a069d333d287918be60665",
         "news:b8f091131c65b6be254ee9b5",
         "news:bb176924eacbb4ee65690a0b",
@@ -8405,6 +8408,7 @@
         "news:9d34049fd646a134f432d4c8",
         "news:a0868a26c78f7e242d917a01",
         "news:a0e9f67e169976725488bd41",
+        "news:a1e37c01236be19aaa16e184",
         "news:a7a069d333d287918be60665",
         "news:b8f091131c65b6be254ee9b5",
         "news:bb176924eacbb4ee65690a0b",
@@ -8727,6 +8731,18 @@
       ],
       "related_event_ids": [
         "news:9bb61a78855417793d3d3b24"
+      ]
+    },
+    "00-0039493": {
+      "event_ids": [
+        "news:a1e37c01236be19aaa16e184"
+      ],
+      "name": "Willie Drew",
+      "nfl_team": "CAR",
+      "nflverse_id": "00-0039493",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:a1e37c01236be19aaa16e184"
       ]
     },
     "00-0039498": {
@@ -12654,6 +12670,7 @@
         "news:3219329299073c6b6d83c2c2",
         "news:67670716dd18eafea21589c3",
         "news:a0ec4ccbe8ef51b4a7e1201f",
+        "news:a1e37c01236be19aaa16e184",
         "news:b888072c6bdf7d93f0e5384a",
         "news:f7a7a0560699369fc20355ce",
         "news:fc458321a7384c01df69c2ad"
@@ -12662,7 +12679,8 @@
       "nfl_team": "JAX",
       "nflverse_id": "00-0041100",
       "primary_event_ids": [
-        "news:67670716dd18eafea21589c3"
+        "news:67670716dd18eafea21589c3",
+        "news:a1e37c01236be19aaa16e184"
       ],
       "related_event_ids": [
         "news:0f083ef0b4c3ca0dc810f8dd",
