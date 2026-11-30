@@ -1439,6 +1439,7 @@
         "news:98c192f9dbb987714372799e",
         "news:be665b76ad778ec696756d57",
         "news:c8c5d4a207b5100fe87b5c1f",
+        "news:cf761b6f191e2938f4ff6804",
         "news:d041252f381bfa03a546a7fc",
         "news:e90a9a6f2630d49747063230",
         "news:fac0a2d42e6b41648f7acfc1"
@@ -1460,6 +1461,7 @@
         "news:98c192f9dbb987714372799e",
         "news:be665b76ad778ec696756d57",
         "news:c8c5d4a207b5100fe87b5c1f",
+        "news:cf761b6f191e2938f4ff6804",
         "news:d041252f381bfa03a546a7fc",
         "news:e90a9a6f2630d49747063230",
         "news:fac0a2d42e6b41648f7acfc1"
@@ -3639,13 +3641,15 @@
       "event_ids": [
         "news:60539261ea94091926cabbce",
         "news:72b66bcd784a37da472816d8",
-        "news:88de2296c7b4f1bc0fcf3832"
+        "news:88de2296c7b4f1bc0fcf3832",
+        "news:cf761b6f191e2938f4ff6804"
       ],
       "name": "Jauan Jennings",
       "nfl_team": "MIN",
       "nflverse_id": "00-0036259",
       "primary_event_ids": [
-        "news:72b66bcd784a37da472816d8"
+        "news:72b66bcd784a37da472816d8",
+        "news:cf761b6f191e2938f4ff6804"
       ],
       "related_event_ids": [
         "news:60539261ea94091926cabbce",
