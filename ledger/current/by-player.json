@@ -7865,13 +7865,15 @@
     "00-0039164": {
       "event_ids": [
         "news:692f47608006799d05ea5f15",
-        "news:ce1e9abd54a18b133acda32a"
+        "news:ce1e9abd54a18b133acda32a",
+        "news:d1bbab10da762b8ba9bda30c"
       ],
       "name": "Anthony Richardson",
       "nfl_team": "IND",
       "nflverse_id": "00-0039164",
       "primary_event_ids": [
-        "news:692f47608006799d05ea5f15"
+        "news:692f47608006799d05ea5f15",
+        "news:d1bbab10da762b8ba9bda30c"
       ],
       "related_event_ids": [
         "news:ce1e9abd54a18b133acda32a"
