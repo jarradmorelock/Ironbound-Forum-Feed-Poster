@@ -5129,6 +5129,7 @@
         "news:7fb79d0937595d689f73f002",
         "news:82154c9961e22d5bcc4fa0dc",
         "news:9691b7425963b33722597723",
+        "news:9c73026b850e97d117328946",
         "news:a1ca419fac6805745de5e9b7",
         "news:b6f68a2c0e5ee563b814880d",
         "news:bed9f33b1832160b1f035337",
@@ -5150,7 +5151,8 @@
         "news:f39c2079c1b6dcc16ceca441"
       ],
       "related_event_ids": [
-        "news:0547b66729af0d9d59a7ec08"
+        "news:0547b66729af0d9d59a7ec08",
+        "news:9c73026b850e97d117328946"
       ]
     },
     "00-0037240": {
@@ -8638,6 +8640,7 @@
       "event_ids": [
         "news:0547b66729af0d9d59a7ec08",
         "news:30c9c2af901ee2562303e7ac",
+        "news:9c73026b850e97d117328946",
         "news:ae5a31606ec9ac1a414ca1f3"
       ],
       "name": "Devaughn Vele",
@@ -8648,7 +8651,8 @@
         "news:ae5a31606ec9ac1a414ca1f3"
       ],
       "related_event_ids": [
-        "news:0547b66729af0d9d59a7ec08"
+        "news:0547b66729af0d9d59a7ec08",
+        "news:9c73026b850e97d117328946"
       ]
     },
     "00-0039464": {
@@ -12218,6 +12222,7 @@
         "news:8c5008ef2dfd2af09f1d00b3",
         "news:8d56f938536ea89fcdd3df69",
         "news:9313fe0fe29ef943dc92427f",
+        "news:9c73026b850e97d117328946",
         "news:ae030a135d2de256cf9375c0",
         "news:f1d15e40403fb92fea5485fd",
         "news:f3f56ad52d065880a1c5bae4"
@@ -12235,6 +12240,7 @@
         "news:753e14e6e3a4a5c10f50c66d",
         "news:8247484a10da2f83d4da4054",
         "news:8c5008ef2dfd2af09f1d00b3",
+        "news:9c73026b850e97d117328946",
         "news:ae030a135d2de256cf9375c0",
         "news:f1d15e40403fb92fea5485fd",
         "news:f3f56ad52d065880a1c5bae4"
