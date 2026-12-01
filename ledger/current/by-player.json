@@ -1440,6 +1440,7 @@
         "news:5a3e244283b9d3ddc18cf0af",
         "news:6620bd9102e6de9db8aa9719",
         "news:98c192f9dbb987714372799e",
+        "news:aa815059a60cb1ed57c3fd52",
         "news:be665b76ad778ec696756d57",
         "news:c8c5d4a207b5100fe87b5c1f",
         "news:cf761b6f191e2938f4ff6804",
@@ -1463,6 +1464,7 @@
         "news:5a3e244283b9d3ddc18cf0af",
         "news:6620bd9102e6de9db8aa9719",
         "news:98c192f9dbb987714372799e",
+        "news:aa815059a60cb1ed57c3fd52",
         "news:be665b76ad778ec696756d57",
         "news:c8c5d4a207b5100fe87b5c1f",
         "news:cf761b6f191e2938f4ff6804",
@@ -8199,6 +8201,7 @@
       "event_ids": [
         "news:19a69ea9db041f6aefff7800",
         "news:62355e32a3ca2780d16ddf2c",
+        "news:aa815059a60cb1ed57c3fd52",
         "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Willie Tyler",
@@ -8208,6 +8211,7 @@
       "related_event_ids": [
         "news:19a69ea9db041f6aefff7800",
         "news:62355e32a3ca2780d16ddf2c",
+        "news:aa815059a60cb1ed57c3fd52",
         "news:fb301a942a3427c84dae8dca"
       ]
     },
@@ -8643,7 +8647,8 @@
     "00-0039376": {
       "event_ids": [
         "news:19a69ea9db041f6aefff7800",
-        "news:31f06eb3627b7d687b55e603"
+        "news:31f06eb3627b7d687b55e603",
+        "news:aa815059a60cb1ed57c3fd52"
       ],
       "name": "Spencer Rattler",
       "nfl_team": "NO",
@@ -8652,7 +8657,8 @@
         "news:19a69ea9db041f6aefff7800"
       ],
       "related_event_ids": [
-        "news:31f06eb3627b7d687b55e603"
+        "news:31f06eb3627b7d687b55e603",
+        "news:aa815059a60cb1ed57c3fd52"
       ]
     },
     "00-0039384": {
@@ -12113,6 +12119,7 @@
         "news:31f06eb3627b7d687b55e603",
         "news:38aeeadf2f3227a7fb4ff3c5",
         "news:a01d37964bbb31eeb277a63a",
+        "news:aa815059a60cb1ed57c3fd52",
         "news:bc5cec98c39afb696910ebd0",
         "news:c44a586efe9fc27411b9e9ba",
         "news:dd2c83f939b8dd92986bd909",
@@ -12130,6 +12137,7 @@
         "news:31f06eb3627b7d687b55e603",
         "news:38aeeadf2f3227a7fb4ff3c5",
         "news:a01d37964bbb31eeb277a63a",
+        "news:aa815059a60cb1ed57c3fd52",
         "news:bc5cec98c39afb696910ebd0",
         "news:c44a586efe9fc27411b9e9ba",
         "news:dd2c83f939b8dd92986bd909",
