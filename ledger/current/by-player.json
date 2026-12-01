@@ -3283,6 +3283,7 @@
       "event_ids": [
         "news:1c23398206333231d3b433fa",
         "news:1cf7a81bbec62d31aa5ad6cb",
+        "news:203d67698f81c51d890cc342",
         "news:2401c85df362ec0d31e71b65",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:553487d58c33c934c5a0316e",
@@ -3306,6 +3307,7 @@
       "primary_event_ids": [
         "news:1c23398206333231d3b433fa",
         "news:1cf7a81bbec62d31aa5ad6cb",
+        "news:203d67698f81c51d890cc342",
         "news:2401c85df362ec0d31e71b65",
         "news:553487d58c33c934c5a0316e",
         "news:56b0c7fc71d66b0589f3adea",
@@ -13252,6 +13254,7 @@
     },
     "00-0041406": {
       "event_ids": [
+        "news:203d67698f81c51d890cc342",
         "news:ddd51601ddcc51ad148628d3"
       ],
       "name": "Larry Worth",
@@ -13259,6 +13262,7 @@
       "nflverse_id": "00-0041406",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:203d67698f81c51d890cc342",
         "news:ddd51601ddcc51ad148628d3"
       ]
     },
