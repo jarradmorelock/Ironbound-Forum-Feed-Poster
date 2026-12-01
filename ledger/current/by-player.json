@@ -8860,6 +8860,7 @@
     },
     "00-0039491": {
       "event_ids": [
+        "news:1426b29dc3253fd299210123",
         "news:21e63c2d0074c461366af72b",
         "news:25a113166d1f7423953de8a9",
         "news:2f06543a95c101a1c0928478",
@@ -8874,6 +8875,7 @@
       "nfl_team": "CAR",
       "nflverse_id": "00-0039491",
       "primary_event_ids": [
+        "news:1426b29dc3253fd299210123",
         "news:21e63c2d0074c461366af72b",
         "news:25a113166d1f7423953de8a9",
         "news:2f06543a95c101a1c0928478",
