@@ -1186,6 +1186,7 @@
       "event_ids": [
         "news:31e356d7e48fd1d7586bc4d2",
         "news:4fd9cf01a31cff8269afbc22",
+        "news:62355e32a3ca2780d16ddf2c",
         "news:783727359ecbac555c2eeda9",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
@@ -1199,6 +1200,7 @@
       "nflverse_id": "00-0033110",
       "primary_event_ids": [
         "news:31e356d7e48fd1d7586bc4d2",
+        "news:62355e32a3ca2780d16ddf2c",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
         "news:9cac0a331c5160bf028e48ee"
@@ -3589,6 +3591,7 @@
       "event_ids": [
         "news:4fd9cf01a31cff8269afbc22",
         "news:5fcf42085be1bbf2be83dbd4",
+        "news:62355e32a3ca2780d16ddf2c",
         "news:783727359ecbac555c2eeda9",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
@@ -3605,6 +3608,7 @@
         "news:968988a756c659036e1a5465"
       ],
       "related_event_ids": [
+        "news:62355e32a3ca2780d16ddf2c",
         "news:783727359ecbac555c2eeda9",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
@@ -8135,6 +8139,18 @@
         "news:fa487a7c46e9de65537ee304"
       ]
     },
+    "00-0039290": {
+      "event_ids": [
+        "news:62355e32a3ca2780d16ddf2c"
+      ],
+      "name": "Willie Tyler",
+      "nfl_team": "NYJ",
+      "nflverse_id": "00-0039290",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:62355e32a3ca2780d16ddf2c"
+      ]
+    },
     "00-0039299": {
       "event_ids": [
         "news:0e931cb92b103231188e94c2",
@@ -10921,6 +10937,7 @@
       "event_ids": [
         "news:4fd9cf01a31cff8269afbc22",
         "news:5fcf42085be1bbf2be83dbd4",
+        "news:62355e32a3ca2780d16ddf2c",
         "news:783727359ecbac555c2eeda9",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
@@ -10935,6 +10952,7 @@
       "related_event_ids": [
         "news:4fd9cf01a31cff8269afbc22",
         "news:5fcf42085be1bbf2be83dbd4",
+        "news:62355e32a3ca2780d16ddf2c",
         "news:783727359ecbac555c2eeda9",
         "news:7ef7384bcf22f435ad66a75f",
         "news:8007eddfe81f7234844aa576",
