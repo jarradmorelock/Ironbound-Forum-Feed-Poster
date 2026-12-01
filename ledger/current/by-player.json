@@ -2402,6 +2402,7 @@
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:bbf7cf1b08b85ee90cd07a53",
         "news:c46f5ab42724e698dcba216e",
+        "news:e81a6fbd73263da292381b18",
         "news:e90a9a6f2630d49747063230"
       ],
       "name": "Baker Mayfield",
@@ -2428,7 +2429,8 @@
       "related_event_ids": [
         "news:106c38a139dadc891e4a5db8",
         "news:8d69c5547eb3adff08c43d61",
-        "news:a05b731528b2cdce72286a68"
+        "news:a05b731528b2cdce72286a68",
+        "news:e81a6fbd73263da292381b18"
       ]
     },
     "00-0034857": {
@@ -10548,6 +10550,7 @@
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:d3baf6f1166d5ce9432416f6",
         "news:e3cc2d73b6928567f0457e7a",
+        "news:e81a6fbd73263da292381b18",
         "news:e90a9a6f2630d49747063230",
         "news:f59b5c067b7e39ca02399ccd",
         "news:f60ec2fc4b5ce88ce930616a"
@@ -10566,6 +10569,7 @@
         "news:6f872daf39f67c56610579e9",
         "news:8d69c5547eb3adff08c43d61",
         "news:e3cc2d73b6928567f0457e7a",
+        "news:e81a6fbd73263da292381b18",
         "news:f59b5c067b7e39ca02399ccd",
         "news:f60ec2fc4b5ce88ce930616a"
       ],
