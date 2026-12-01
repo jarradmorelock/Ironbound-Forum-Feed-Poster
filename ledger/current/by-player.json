@@ -5040,7 +5040,8 @@
         "news:a7cc68606e80733c87f2949d",
         "news:bc7ef8afb92fd69a90adb6c8",
         "news:c0b6293cb2538eb44f40d88b",
-        "news:d348a973539ed4794a253993"
+        "news:d348a973539ed4794a253993",
+        "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Bam Knight",
       "nfl_team": "ARI",
@@ -5052,7 +5053,8 @@
         "news:a7cc68606e80733c87f2949d",
         "news:bc7ef8afb92fd69a90adb6c8",
         "news:c0b6293cb2538eb44f40d88b",
-        "news:d348a973539ed4794a253993"
+        "news:d348a973539ed4794a253993",
+        "news:fb301a942a3427c84dae8dca"
       ],
       "related_event_ids": [
         "news:118d7c64477a0af9d8c4d94d",
@@ -5438,6 +5440,7 @@
         "news:d348a973539ed4794a253993",
         "news:d3af947a78d7bb1ff36cf86e",
         "news:e125a604048ebb63c1481fc8",
+        "news:fb301a942a3427c84dae8dca",
         "news:fdb76c7cc006322288f24f91"
       ],
       "name": "Tyler Allgeier",
@@ -5460,7 +5463,20 @@
         "news:a7cc68606e80733c87f2949d",
         "news:c0b6293cb2538eb44f40d88b",
         "news:d348a973539ed4794a253993",
-        "news:d3af947a78d7bb1ff36cf86e"
+        "news:d3af947a78d7bb1ff36cf86e",
+        "news:fb301a942a3427c84dae8dca"
+      ]
+    },
+    "00-0037267": {
+      "event_ids": [
+        "news:fb301a942a3427c84dae8dca"
+      ],
+      "name": "Jerome Ford",
+      "nfl_team": "ARI",
+      "nflverse_id": "00-0037267",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:fb301a942a3427c84dae8dca"
       ]
     },
     "00-0037291": {
@@ -5948,6 +5964,7 @@
         "news:f155a70f6a8be534de3d5cb6",
         "news:f850f80b541b98b00e6feffd",
         "news:fac0c1ec37a88fbbd9c5500c",
+        "news:fb301a942a3427c84dae8dca",
         "news:fd16f45c558f8547f6848b25",
         "news:ff8a5801f5a00a64f90f51ad"
       ],
@@ -6012,6 +6029,7 @@
         "news:f155a70f6a8be534de3d5cb6",
         "news:f850f80b541b98b00e6feffd",
         "news:fac0c1ec37a88fbbd9c5500c",
+        "news:fb301a942a3427c84dae8dca",
         "news:ff8a5801f5a00a64f90f51ad"
       ]
     },
@@ -6525,6 +6543,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:9ef96d3ad1311721b95a8df7"
+      ]
+    },
+    "00-0038397": {
+      "event_ids": [
+        "news:fb301a942a3427c84dae8dca"
+      ],
+      "name": "Evan Hull",
+      "nfl_team": "ARI",
+      "nflverse_id": "00-0038397",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:fb301a942a3427c84dae8dca"
       ]
     },
     "00-0038400": {
@@ -8145,14 +8175,16 @@
     },
     "00-0039290": {
       "event_ids": [
-        "news:62355e32a3ca2780d16ddf2c"
+        "news:62355e32a3ca2780d16ddf2c",
+        "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Willie Tyler",
       "nfl_team": "NYJ",
       "nflverse_id": "00-0039290",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:62355e32a3ca2780d16ddf2c"
+        "news:62355e32a3ca2780d16ddf2c",
+        "news:fb301a942a3427c84dae8dca"
       ]
     },
     "00-0039299": {
