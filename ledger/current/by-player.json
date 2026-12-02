@@ -3196,6 +3196,7 @@
     },
     "00-0035700": {
       "event_ids": [
+        "news:05d2242f6dc710bd851e477a",
         "news:114c6ef2e6c70d2956ab078f",
         "news:17d4b60aaf75bb71c939adb3",
         "news:3760cacab4bf83c22f7fcc22",
@@ -3220,6 +3221,7 @@
       "nfl_team": "GB",
       "nflverse_id": "00-0035700",
       "primary_event_ids": [
+        "news:05d2242f6dc710bd851e477a",
         "news:114c6ef2e6c70d2956ab078f",
         "news:3760cacab4bf83c22f7fcc22",
         "news:437fdbf35139ac1d1b4bb4a7",
@@ -9497,6 +9499,7 @@
         "news:02d156b50742a357b6c09f0b",
         "news:0326676592c5f57f837b769b",
         "news:03c3a62cab4d3b425f7fe2f4",
+        "news:05d2242f6dc710bd851e477a",
         "news:08b873cffdc103eafe1e34b3",
         "news:0a8b7e20cfad00354a35c828",
         "news:0d6cc835d0cd057907ddbde6",
@@ -9706,6 +9709,7 @@
         "news:02d156b50742a357b6c09f0b",
         "news:0326676592c5f57f837b769b",
         "news:03c3a62cab4d3b425f7fe2f4",
+        "news:05d2242f6dc710bd851e477a",
         "news:08b873cffdc103eafe1e34b3",
         "news:0a8b7e20cfad00354a35c828",
         "news:0d6cc835d0cd057907ddbde6",
