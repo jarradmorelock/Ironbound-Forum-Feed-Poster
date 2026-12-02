@@ -2477,6 +2477,7 @@
         "news:209f83c2963eaf06d6ed234d",
         "news:4a4d598d9a5c0e40a80c0760",
         "news:50299468aa0ba0c31e5e489c",
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:79b8d372d2edc792249379f7",
         "news:9885d87be456777f0da55d84",
         "news:a2fa5e03bedd4193180f2463",
@@ -2508,6 +2509,7 @@
       ],
       "related_event_ids": [
         "news:1cc455f8863b09a6e2d086b1",
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:f395071e7cb09c106972cb76"
       ]
     },
@@ -3212,6 +3214,7 @@
         "news:14bb00900bad46b267ae9d2b",
         "news:278e6b2e26a4c0d99ae0a009",
         "news:64b0b8be152ab1fea5afb0a2",
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:79b8d372d2edc792249379f7",
         "news:84caab201fe7e7a5274c010d",
         "news:862ba75bf952e53c4c71f35e",
@@ -3229,6 +3232,7 @@
       "nflverse_id": "00-0035704",
       "primary_event_ids": [
         "news:0429f5d2c32fafb122f7d446",
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:9430870e9a2c9f307feccdd5",
         "news:ca1287a9d7fcd42e09e107ed",
         "news:d6db9404987194ab355f5b04",
@@ -8163,6 +8167,7 @@
         "news:265d321d0ea7bf96f5ea6372",
         "news:50299468aa0ba0c31e5e489c",
         "news:6ac20f89a8c58d34f3ebd445",
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:780798275e808d7f52df2f8b",
         "news:79b8d372d2edc792249379f7",
         "news:7a110410b9058fa2e27ed661",
@@ -8190,6 +8195,7 @@
         "news:265d321d0ea7bf96f5ea6372",
         "news:50299468aa0ba0c31e5e489c",
         "news:6ac20f89a8c58d34f3ebd445",
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:780798275e808d7f52df2f8b",
         "news:79b8d372d2edc792249379f7",
         "news:7a110410b9058fa2e27ed661",
@@ -8938,6 +8944,7 @@
     },
     "00-0039493": {
       "event_ids": [
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:8a0c43fa343bfd94de3e06c3",
         "news:8afd23e15e4ef2fb269ec627",
         "news:a1e37c01236be19aaa16e184",
@@ -8948,6 +8955,7 @@
       "nflverse_id": "00-0039493",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:8a0c43fa343bfd94de3e06c3",
         "news:8afd23e15e4ef2fb269ec627",
         "news:a1e37c01236be19aaa16e184",
@@ -11687,6 +11695,7 @@
     },
     "00-0040673": {
       "event_ids": [
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:f395071e7cb09c106972cb76"
       ],
       "name": "Jalen Milroe",
@@ -11694,6 +11703,7 @@
       "nflverse_id": "00-0040673",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:6d0c5bc89f64a6e5946e9376",
         "news:f395071e7cb09c106972cb76"
       ]
     },
