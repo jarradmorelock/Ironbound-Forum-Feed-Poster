@@ -11925,14 +11925,16 @@
     },
     "00-0040704": {
       "event_ids": [
-        "news:6bf1b374e4aed9812e1e4f0d"
+        "news:6bf1b374e4aed9812e1e4f0d",
+        "news:99f8c099a87b2c83b2cd27df"
       ],
       "name": "Dillon Gabriel",
       "nfl_team": "CLE",
       "nflverse_id": "00-0040704",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:6bf1b374e4aed9812e1e4f0d"
+        "news:6bf1b374e4aed9812e1e4f0d",
+        "news:99f8c099a87b2c83b2cd27df"
       ]
     },
     "00-0040705": {
@@ -12126,6 +12128,7 @@
         "news:0ef9d36257970a0cb09eabb8",
         "news:780798275e808d7f52df2f8b",
         "news:8e5b31e716ed4892b9a91ec9",
+        "news:99f8c099a87b2c83b2cd27df",
         "news:a2c1246e1acc3b0c7fe8b334",
         "news:bcb333893d7b4b60550a6ea6",
         "news:c2c0129ea0d619eeabc5e330",
@@ -12142,6 +12145,7 @@
         "news:0ef9d36257970a0cb09eabb8",
         "news:780798275e808d7f52df2f8b",
         "news:8e5b31e716ed4892b9a91ec9",
+        "news:99f8c099a87b2c83b2cd27df",
         "news:a2c1246e1acc3b0c7fe8b334",
         "news:bcb333893d7b4b60550a6ea6",
         "news:c2c0129ea0d619eeabc5e330",
