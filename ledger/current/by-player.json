@@ -341,6 +341,7 @@
         "news:c9a77856d3d382d0988ad751",
         "news:ccea94471cd7f7df6f700320",
         "news:d3af947a78d7bb1ff36cf86e",
+        "news:dd230fa4b16e330e88063a21",
         "news:de277db931bca0ec40c8f556",
         "news:e15c83fe47868356e29f5851",
         "news:e1ecdc72fed6c505d72218ed",
@@ -395,6 +396,7 @@
         "news:c9a77856d3d382d0988ad751",
         "news:ccea94471cd7f7df6f700320",
         "news:d3af947a78d7bb1ff36cf86e",
+        "news:dd230fa4b16e330e88063a21",
         "news:de277db931bca0ec40c8f556",
         "news:e15c83fe47868356e29f5851",
         "news:e1ecdc72fed6c505d72218ed",
@@ -3530,6 +3532,7 @@
         "news:8e1c21ea36a33d520d6416cb",
         "news:a2c1246e1acc3b0c7fe8b334",
         "news:c8754452636392d432b83335",
+        "news:dd230fa4b16e330e88063a21",
         "news:e2e2eedaadec1189f4206dd7"
       ],
       "name": "J.K. Dobbins",
@@ -3538,7 +3541,8 @@
       "primary_event_ids": [
         "news:72c0a29a900371b420f0e607",
         "news:789a1e4be877973a35fc79f1",
-        "news:8e1c21ea36a33d520d6416cb"
+        "news:8e1c21ea36a33d520d6416cb",
+        "news:dd230fa4b16e330e88063a21"
       ],
       "related_event_ids": [
         "news:13fe5bd5f1f2bcb8707fbc8a",
@@ -7424,7 +7428,8 @@
         "news:83586dff7605fb2327e60d6d",
         "news:ab924f02731aaab57f566449",
         "news:c8c1ab82e4d9145e7bba2d07",
-        "news:d2e36a547f55ad080dea8909"
+        "news:d2e36a547f55ad080dea8909",
+        "news:dd230fa4b16e330e88063a21"
       ],
       "name": "Ivan Pace Jr.",
       "nfl_team": "MIN",
@@ -7435,7 +7440,8 @@
         "news:83586dff7605fb2327e60d6d",
         "news:ab924f02731aaab57f566449",
         "news:c8c1ab82e4d9145e7bba2d07",
-        "news:d2e36a547f55ad080dea8909"
+        "news:d2e36a547f55ad080dea8909",
+        "news:dd230fa4b16e330e88063a21"
       ]
     },
     "00-0038839": {
@@ -12088,6 +12094,7 @@
         "news:bcb333893d7b4b60550a6ea6",
         "news:c2c0129ea0d619eeabc5e330",
         "news:c8754452636392d432b83335",
+        "news:dd230fa4b16e330e88063a21",
         "news:e2a38d7e3da2993c4b934d6c",
         "news:e2e2eedaadec1189f4206dd7"
       ],
@@ -12106,7 +12113,9 @@
         "news:e2a38d7e3da2993c4b934d6c",
         "news:e2e2eedaadec1189f4206dd7"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:dd230fa4b16e330e88063a21"
+      ]
     },
     "00-0040734": {
       "event_ids": [
@@ -13413,6 +13422,7 @@
     "00-0041406": {
       "event_ids": [
         "news:203d67698f81c51d890cc342",
+        "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:fe90082e9170c4da8f585130"
       ],
@@ -13422,6 +13432,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:203d67698f81c51d890cc342",
+        "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:fe90082e9170c4da8f585130"
       ]
@@ -13564,6 +13575,7 @@
         "news:bcb333893d7b4b60550a6ea6",
         "news:c8754452636392d432b83335",
         "news:cc56eb04d148e8d33c99fbfc",
+        "news:dd230fa4b16e330e88063a21",
         "news:e2e2eedaadec1189f4206dd7"
       ],
       "name": "Jonah Coleman",
@@ -13583,6 +13595,7 @@
         "news:a56723303daca5242bb636e3",
         "news:bcb333893d7b4b60550a6ea6",
         "news:c8754452636392d432b83335",
+        "news:dd230fa4b16e330e88063a21",
         "news:e2e2eedaadec1189f4206dd7"
       ]
     },
