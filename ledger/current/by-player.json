@@ -8617,7 +8617,8 @@
         "news:f1d9483082614076b9023f0a",
         "news:f3f56ad52d065880a1c5bae4",
         "news:f7f33662cad1320714fb0a05",
-        "news:fe1df98940c691861f718c40"
+        "news:fe1df98940c691861f718c40",
+        "news:fe90082e9170c4da8f585130"
       ],
       "name": "Tarheeb Still",
       "nfl_team": "LAC",
@@ -8712,7 +8713,8 @@
         "news:f1d9483082614076b9023f0a",
         "news:f3f56ad52d065880a1c5bae4",
         "news:f7f33662cad1320714fb0a05",
-        "news:fe1df98940c691861f718c40"
+        "news:fe1df98940c691861f718c40",
+        "news:fe90082e9170c4da8f585130"
       ]
     },
     "00-0039373": {
@@ -12612,7 +12614,8 @@
         "news:d348a973539ed4794a253993",
         "news:d3af947a78d7bb1ff36cf86e",
         "news:e54c2dbb508b79240a754253",
-        "news:fdb76c7cc006322288f24f91"
+        "news:fdb76c7cc006322288f24f91",
+        "news:fe90082e9170c4da8f585130"
       ],
       "name": "Jeremiyah Love",
       "nfl_team": "ARI",
@@ -12633,7 +12636,8 @@
         "news:b1e0c3b7ff5eedc3218d9d31",
         "news:d0b67ad80d76f1dd27c3e776",
         "news:d3af947a78d7bb1ff36cf86e",
-        "news:e54c2dbb508b79240a754253"
+        "news:e54c2dbb508b79240a754253",
+        "news:fe90082e9170c4da8f585130"
       ],
       "related_event_ids": [
         "news:17c551fda1a7fb40e2eb8696",
@@ -13399,7 +13403,8 @@
     "00-0041406": {
       "event_ids": [
         "news:203d67698f81c51d890cc342",
-        "news:ddd51601ddcc51ad148628d3"
+        "news:ddd51601ddcc51ad148628d3",
+        "news:fe90082e9170c4da8f585130"
       ],
       "name": "Larry Worth",
       "nfl_team": "SF",
@@ -13407,7 +13412,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:203d67698f81c51d890cc342",
-        "news:ddd51601ddcc51ad148628d3"
+        "news:ddd51601ddcc51ad148628d3",
+        "news:fe90082e9170c4da8f585130"
       ]
     },
     "00-0041438": {
