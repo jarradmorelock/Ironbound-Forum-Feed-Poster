@@ -5140,12 +5140,14 @@
     },
     "00-0037197": {
       "event_ids": [
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:f0c2e7a30cf11e9caaea957e"
       ],
       "name": "Isiah Pacheco",
       "nfl_team": "DET",
       "nflverse_id": "00-0037197",
       "primary_event_ids": [
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:f0c2e7a30cf11e9caaea957e"
       ],
       "related_event_ids": []
@@ -8020,6 +8022,7 @@
         "news:88e2ad43a6ea9ba32f5f4872",
         "news:96c70580a1b190676378c5df",
         "news:983860dc2d9a22d879f81b90",
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:e5ec0cd1a1ff3a3ddf3fefef",
         "news:f01041a20cfacb8cb63baa94",
         "news:f443629cb54c37c9cd804397"
@@ -8044,7 +8047,8 @@
       ],
       "related_event_ids": [
         "news:0548473fd871bf5c5876fca8",
-        "news:983860dc2d9a22d879f81b90"
+        "news:983860dc2d9a22d879f81b90",
+        "news:abc06edd48cbeaa571c0bbb7"
       ]
     },
     "00-0039147": {
@@ -8505,14 +8509,16 @@
     },
     "00-0039364": {
       "event_ids": [
-        "news:0241d79d697dfc845320b27e"
+        "news:0241d79d697dfc845320b27e",
+        "news:abc06edd48cbeaa571c0bbb7"
       ],
       "name": "Sione Vaki",
       "nfl_team": "DET",
       "nflverse_id": "00-0039364",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:0241d79d697dfc845320b27e"
+        "news:0241d79d697dfc845320b27e",
+        "news:abc06edd48cbeaa571c0bbb7"
       ]
     },
     "00-0039365": {
@@ -8589,6 +8595,7 @@
         "news:a0e9f67e169976725488bd41",
         "news:a1e37c01236be19aaa16e184",
         "news:a7a069d333d287918be60665",
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:b8f091131c65b6be254ee9b5",
         "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
@@ -8685,6 +8692,7 @@
         "news:a0e9f67e169976725488bd41",
         "news:a1e37c01236be19aaa16e184",
         "news:a7a069d333d287918be60665",
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:b8f091131c65b6be254ee9b5",
         "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
@@ -9574,6 +9582,7 @@
         "news:a7ca817be021b29a5685bf14",
         "news:a951cbea35bc12bca594ac55",
         "news:aa53a7b5683715d09ac647be",
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:b00fe500928b6ba176035c17",
         "news:b0817cdc22f8c12b2e0278e2",
         "news:b401248cfe576b5096469f28",
@@ -9781,6 +9790,7 @@
         "news:a7ca817be021b29a5685bf14",
         "news:a951cbea35bc12bca594ac55",
         "news:aa53a7b5683715d09ac647be",
+        "news:abc06edd48cbeaa571c0bbb7",
         "news:b00fe500928b6ba176035c17",
         "news:b0817cdc22f8c12b2e0278e2",
         "news:b401248cfe576b5096469f28",
