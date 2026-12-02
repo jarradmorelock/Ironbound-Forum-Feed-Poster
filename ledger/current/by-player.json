@@ -5531,6 +5531,18 @@
         "news:2ae86ca2f1bec9de3f2c08df"
       ]
     },
+    "00-0037340": {
+      "event_ids": [
+        "news:1bbd8d1849fb03e2b3b56e06"
+      ],
+      "name": "Zaire Mitchell-Paden",
+      "nfl_team": "CLE",
+      "nflverse_id": "00-0037340",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:1bbd8d1849fb03e2b3b56e06"
+      ]
+    },
     "00-0037381": {
       "event_ids": [
         "news:d1ae23f5c6f5c8e54932111d"
@@ -7256,6 +7268,18 @@
         "news:153502aa6a30e3a9dc93b8a5"
       ],
       "related_event_ids": []
+    },
+    "00-0038710": {
+      "event_ids": [
+        "news:1bbd8d1849fb03e2b3b56e06"
+      ],
+      "name": "Blake Whiteheart",
+      "nfl_team": "CLE",
+      "nflverse_id": "00-0038710",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:1bbd8d1849fb03e2b3b56e06"
+      ]
     },
     "00-0038737": {
       "event_ids": [
@@ -11562,6 +11586,7 @@
         "news:074d2c36e2cb4d4889b22677",
         "news:0dcad940dfc78209b32d45ba",
         "news:158cce0694e5fe1d72565d25",
+        "news:1bbd8d1849fb03e2b3b56e06",
         "news:2b6e07cd07a670077db05270",
         "news:2c9499d23f7f3de50f526b5c",
         "news:59d18e190237103c85431632",
@@ -11579,6 +11604,7 @@
         "news:074d2c36e2cb4d4889b22677",
         "news:0dcad940dfc78209b32d45ba",
         "news:158cce0694e5fe1d72565d25",
+        "news:1bbd8d1849fb03e2b3b56e06",
         "news:2b6e07cd07a670077db05270",
         "news:2c9499d23f7f3de50f526b5c",
         "news:59d18e190237103c85431632",
@@ -12640,6 +12666,7 @@
         "news:079bdbf969f9cc9450659f50",
         "news:10bc6d490f9afafc54364deb",
         "news:136acc9c41ce361c1da28d96",
+        "news:1bbd8d1849fb03e2b3b56e06",
         "news:28b3b537f5e9e17d36da21aa",
         "news:29baa24e1d8c95b15ec7a90f",
         "news:2a4d2f185d4b9d5e13157ab7",
@@ -12678,6 +12705,7 @@
         "news:079bdbf969f9cc9450659f50",
         "news:10bc6d490f9afafc54364deb",
         "news:136acc9c41ce361c1da28d96",
+        "news:1bbd8d1849fb03e2b3b56e06",
         "news:28b3b537f5e9e17d36da21aa",
         "news:4759a2152bae9fb83c382707",
         "news:5ec6f2ed68d4de8f309c287e",
@@ -13050,6 +13078,7 @@
     "00-0041131": {
       "event_ids": [
         "news:175001c51902cb5ddf881422",
+        "news:1bbd8d1849fb03e2b3b56e06",
         "news:1e98b72ae12b7f7046b7372a",
         "news:445d4ae17540210d728b4e00",
         "news:50c0f73dd46a5dee7420ce27",
@@ -13066,6 +13095,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:175001c51902cb5ddf881422",
+        "news:1bbd8d1849fb03e2b3b56e06",
         "news:1e98b72ae12b7f7046b7372a",
         "news:445d4ae17540210d728b4e00",
         "news:50c0f73dd46a5dee7420ce27",
