@@ -8330,6 +8330,7 @@
     "00-0039290": {
       "event_ids": [
         "news:19a69ea9db041f6aefff7800",
+        "news:50d0e3e8aa107e13496a951d",
         "news:62355e32a3ca2780d16ddf2c",
         "news:aa815059a60cb1ed57c3fd52",
         "news:fb301a942a3427c84dae8dca"
@@ -8340,6 +8341,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:19a69ea9db041f6aefff7800",
+        "news:50d0e3e8aa107e13496a951d",
         "news:62355e32a3ca2780d16ddf2c",
         "news:aa815059a60cb1ed57c3fd52",
         "news:fb301a942a3427c84dae8dca"
@@ -8790,6 +8792,7 @@
       "event_ids": [
         "news:19a69ea9db041f6aefff7800",
         "news:31f06eb3627b7d687b55e603",
+        "news:50d0e3e8aa107e13496a951d",
         "news:aa815059a60cb1ed57c3fd52"
       ],
       "name": "Spencer Rattler",
@@ -8800,6 +8803,7 @@
       ],
       "related_event_ids": [
         "news:31f06eb3627b7d687b55e603",
+        "news:50d0e3e8aa107e13496a951d",
         "news:aa815059a60cb1ed57c3fd52"
       ]
     },
@@ -12286,6 +12290,7 @@
         "news:2e8963cc000ebc9a50789f52",
         "news:31f06eb3627b7d687b55e603",
         "news:38aeeadf2f3227a7fb4ff3c5",
+        "news:50d0e3e8aa107e13496a951d",
         "news:a01d37964bbb31eeb277a63a",
         "news:aa815059a60cb1ed57c3fd52",
         "news:bc5cec98c39afb696910ebd0",
@@ -12304,6 +12309,7 @@
         "news:2e8963cc000ebc9a50789f52",
         "news:31f06eb3627b7d687b55e603",
         "news:38aeeadf2f3227a7fb4ff3c5",
+        "news:50d0e3e8aa107e13496a951d",
         "news:a01d37964bbb31eeb277a63a",
         "news:aa815059a60cb1ed57c3fd52",
         "news:bc5cec98c39afb696910ebd0",
@@ -13454,6 +13460,7 @@
     "00-0041406": {
       "event_ids": [
         "news:203d67698f81c51d890cc342",
+        "news:50d0e3e8aa107e13496a951d",
         "news:69577aefeb1b8a08676bf79d",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
@@ -13465,6 +13472,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:203d67698f81c51d890cc342",
+        "news:50d0e3e8aa107e13496a951d",
         "news:69577aefeb1b8a08676bf79d",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
