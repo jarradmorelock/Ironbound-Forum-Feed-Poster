@@ -7586,6 +7586,7 @@
     "00-0038935": {
       "event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
+        "news:568aba5b5878f6286ddb77aa",
         "news:80ee2dc6c3b88093f55e247a",
         "news:8a0c43fa343bfd94de3e06c3",
         "news:e3e09f5746391c626364aec3",
@@ -7596,6 +7597,7 @@
       "nflverse_id": "00-0038935",
       "primary_event_ids": [
         "news:01fb3efbe2d716cbdfe959ac",
+        "news:568aba5b5878f6286ddb77aa",
         "news:80ee2dc6c3b88093f55e247a",
         "news:8a0c43fa343bfd94de3e06c3",
         "news:e3e09f5746391c626364aec3"
@@ -13099,6 +13101,18 @@
         "news:defca7d570f7bbced0253c45"
       ]
     },
+    "00-0041084": {
+      "event_ids": [
+        "news:568aba5b5878f6286ddb77aa"
+      ],
+      "name": "Tanner Koziol",
+      "nfl_team": "JAX",
+      "nflverse_id": "00-0041084",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:568aba5b5878f6286ddb77aa"
+      ]
+    },
     "00-0041096": {
       "event_ids": [
         "news:15436cfd15b2f098cbf4e1e3",
@@ -13661,6 +13675,7 @@
     },
     "00-0041503": {
       "event_ids": [
+        "news:568aba5b5878f6286ddb77aa",
         "news:8154dd7bb6d1d623d3dbb846"
       ],
       "name": "Nate Boerkircher",
@@ -13668,6 +13683,7 @@
       "nflverse_id": "00-0041503",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:568aba5b5878f6286ddb77aa",
         "news:8154dd7bb6d1d623d3dbb846"
       ]
     },
