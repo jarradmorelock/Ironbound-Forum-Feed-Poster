@@ -5106,6 +5106,18 @@
         "news:3463c2cd455f55cd48f85238"
       ]
     },
+    "00-0037197": {
+      "event_ids": [
+        "news:f0c2e7a30cf11e9caaea957e"
+      ],
+      "name": "Isiah Pacheco",
+      "nfl_team": "DET",
+      "nflverse_id": "00-0037197",
+      "primary_event_ids": [
+        "news:f0c2e7a30cf11e9caaea957e"
+      ],
+      "related_event_ids": []
+    },
     "00-0037203": {
       "event_ids": [
         "news:07b2ae52e4dcb7db56ff0c9d",
