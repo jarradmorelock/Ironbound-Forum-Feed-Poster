@@ -2912,6 +2912,18 @@
         "news:828e3d49c915b104a7d7663d"
       ]
     },
+    "00-0035567": {
+      "event_ids": [
+        "news:69577aefeb1b8a08676bf79d"
+      ],
+      "name": "Craig Reynolds",
+      "nfl_team": "WAS",
+      "nflverse_id": "00-0035567",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:69577aefeb1b8a08676bf79d"
+      ]
+    },
     "00-0035589": {
       "event_ids": [
         "news:fc1f1382c660ab08ade0b8c9"
@@ -4721,6 +4733,7 @@
         "news:1df33ec233bcf94eeb25ebd6",
         "news:246a5a786e5fa4904c89da16",
         "news:54c5bb83b779f6e3600f6268",
+        "news:69577aefeb1b8a08676bf79d",
         "news:7ba76116081501cde014ea7e",
         "news:98d3f79729d0f2c0c9d3be16",
         "news:c8c1ab82e4d9145e7bba2d07",
@@ -4734,6 +4747,7 @@
         "news:15145df84316b7f68b4c2cd2",
         "news:246a5a786e5fa4904c89da16",
         "news:54c5bb83b779f6e3600f6268",
+        "news:69577aefeb1b8a08676bf79d",
         "news:7ba76116081501cde014ea7e",
         "news:98d3f79729d0f2c0c9d3be16",
         "news:c8c1ab82e4d9145e7bba2d07",
@@ -7593,6 +7607,7 @@
         "news:2a11b3acf9923cc7e9416b2e",
         "news:4310348df99c73936b308aae",
         "news:54c5bb83b779f6e3600f6268",
+        "news:69577aefeb1b8a08676bf79d",
         "news:e14211cc79107fe2eca035da",
         "news:ec3fb719b4ca5131873e0e9e"
       ],
@@ -7606,6 +7621,7 @@
       ],
       "related_event_ids": [
         "news:54c5bb83b779f6e3600f6268",
+        "news:69577aefeb1b8a08676bf79d",
         "news:ec3fb719b4ca5131873e0e9e"
       ]
     },
@@ -8228,6 +8244,7 @@
         "news:52f42566e5c66bcbe7484ffe",
         "news:54c5bb83b779f6e3600f6268",
         "news:56d51f01cb689b2f4e7fa5f2",
+        "news:69577aefeb1b8a08676bf79d",
         "news:6b48dd3d387c2eeaa4e9d2da",
         "news:7dda0269bbe040f81762fbe9",
         "news:8a04d508618a5eb5e4a0227d",
@@ -8248,6 +8265,7 @@
         "news:52f42566e5c66bcbe7484ffe",
         "news:54c5bb83b779f6e3600f6268",
         "news:56d51f01cb689b2f4e7fa5f2",
+        "news:69577aefeb1b8a08676bf79d",
         "news:6b48dd3d387c2eeaa4e9d2da",
         "news:7dda0269bbe040f81762fbe9",
         "news:8a04d508618a5eb5e4a0227d",
@@ -8491,6 +8509,7 @@
         "news:54c5bb83b779f6e3600f6268",
         "news:56d51f01cb689b2f4e7fa5f2",
         "news:5a6ebcdbee14648c1e9b2bdc",
+        "news:69577aefeb1b8a08676bf79d",
         "news:837d2db4027657962fa24006",
         "news:c8c1ab82e4d9145e7bba2d07",
         "news:dbd3f792a35056962795f1db",
@@ -8520,6 +8539,7 @@
         "news:2a11b3acf9923cc7e9416b2e",
         "news:4310348df99c73936b308aae",
         "news:54c5bb83b779f6e3600f6268",
+        "news:69577aefeb1b8a08676bf79d",
         "news:c8c1ab82e4d9145e7bba2d07"
       ]
     },
@@ -9535,6 +9555,7 @@
         "news:602be39b2e760488ea053500",
         "news:65df837288fe0db40eb04607",
         "news:6694d21e8c9ec5386edb48a5",
+        "news:69577aefeb1b8a08676bf79d",
         "news:69a5d2f9161632304156d073",
         "news:6af843356f24b0845dbd5816",
         "news:6e01e10d14ee44427fb08a12",
@@ -9743,6 +9764,7 @@
         "news:602be39b2e760488ea053500",
         "news:65df837288fe0db40eb04607",
         "news:6694d21e8c9ec5386edb48a5",
+        "news:69577aefeb1b8a08676bf79d",
         "news:69a5d2f9161632304156d073",
         "news:6af843356f24b0845dbd5816",
         "news:6e01e10d14ee44427fb08a12",
@@ -13432,6 +13454,7 @@
     "00-0041406": {
       "event_ids": [
         "news:203d67698f81c51d890cc342",
+        "news:69577aefeb1b8a08676bf79d",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:fe90082e9170c4da8f585130"
@@ -13442,6 +13465,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:203d67698f81c51d890cc342",
+        "news:69577aefeb1b8a08676bf79d",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:fe90082e9170c4da8f585130"
