@@ -2379,6 +2379,7 @@
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
         "news:fad1b76546c6e6614f4830ae",
+        "news:fc14320705a06eb7ecc0f4f5",
         "news:fe91fa887b6bde416902f502"
       ],
       "name": "Saquon Barkley",
@@ -2404,6 +2405,7 @@
         "news:cf60a0a4c3fd8f564108f112",
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
+        "news:fc14320705a06eb7ecc0f4f5",
         "news:fe91fa887b6bde416902f502"
       ],
       "related_event_ids": [
@@ -6999,7 +7001,8 @@
         "news:64b0b8be152ab1fea5afb0a2",
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
-        "news:fad1b76546c6e6614f4830ae"
+        "news:fad1b76546c6e6614f4830ae",
+        "news:fc14320705a06eb7ecc0f4f5"
       ],
       "name": "Tank Bigsby",
       "nfl_team": "PHI",
@@ -7014,7 +7017,8 @@
         "news:64b0b8be152ab1fea5afb0a2",
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
-        "news:fad1b76546c6e6614f4830ae"
+        "news:fad1b76546c6e6614f4830ae",
+        "news:fc14320705a06eb7ecc0f4f5"
       ]
     },
     "00-0038558": {
@@ -9328,7 +9332,8 @@
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
         "news:e5895bf19e27c967de0506e2",
-        "news:fad1b76546c6e6614f4830ae"
+        "news:fad1b76546c6e6614f4830ae",
+        "news:fc14320705a06eb7ecc0f4f5"
       ],
       "name": "Will Shipley",
       "nfl_team": "PHI",
@@ -9347,7 +9352,8 @@
         "news:59625ea62a0c18cab50ecae3",
         "news:64b0b8be152ab1fea5afb0a2",
         "news:d9298aba647019266bcb6de0",
-        "news:ded630e561fbc4a793ada303"
+        "news:ded630e561fbc4a793ada303",
+        "news:fc14320705a06eb7ecc0f4f5"
       ]
     },
     "00-0039751": {
