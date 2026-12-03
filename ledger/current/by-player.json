@@ -4915,6 +4915,7 @@
     "00-0036972": {
       "event_ids": [
         "news:1afbd49a4c0e4b565d42f345",
+        "news:c57b57f2c41f4e5b81366e52",
         "news:fd6a6f77994d994ff34e95bd"
       ],
       "name": "Mac Jones",
@@ -4924,7 +4925,8 @@
         "news:fd6a6f77994d994ff34e95bd"
       ],
       "related_event_ids": [
-        "news:1afbd49a4c0e4b565d42f345"
+        "news:1afbd49a4c0e4b565d42f345",
+        "news:c57b57f2c41f4e5b81366e52"
       ]
     },
     "00-0036973": {
@@ -6018,6 +6020,7 @@
         "news:6f097fb9b047d582b629a0be",
         "news:b541792e311df20778d464b0",
         "news:c1c2742ee556a0c87579ec40",
+        "news:c57b57f2c41f4e5b81366e52",
         "news:caa76c1d978bd1fbbece6d40",
         "news:ee2900c04bc3e5753192fe29",
         "news:fd6a6f77994d994ff34e95bd"
@@ -6034,6 +6037,7 @@
         "news:6f097fb9b047d582b629a0be",
         "news:b541792e311df20778d464b0",
         "news:c1c2742ee556a0c87579ec40",
+        "news:c57b57f2c41f4e5b81366e52",
         "news:caa76c1d978bd1fbbece6d40"
       ],
       "related_event_ids": [
@@ -9669,6 +9673,7 @@
         "news:c001c7ae62605a2d5bf81ffa",
         "news:c0a239e118819ba647927f76",
         "news:c3a76898753d48a25d69bd8a",
+        "news:c57b57f2c41f4e5b81366e52",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:ccea94471cd7f7df6f700320",
         "news:d19d735f7ed1849b94fbf903",
@@ -9879,6 +9884,7 @@
         "news:c001c7ae62605a2d5bf81ffa",
         "news:c0a239e118819ba647927f76",
         "news:c3a76898753d48a25d69bd8a",
+        "news:c57b57f2c41f4e5b81366e52",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:ccea94471cd7f7df6f700320",
         "news:d19d735f7ed1849b94fbf903",
