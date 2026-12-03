@@ -5403,6 +5403,7 @@
     },
     "00-0037248": {
       "event_ids": [
+        "news:6c57ae1528ab32d926971adf",
         "news:828e3d49c915b104a7d7663d",
         "news:8d6b7a767f0f5525e93ff190",
         "news:9eb60c05af3cb14438619ddc",
@@ -5417,6 +5418,7 @@
       "nfl_team": "BUF",
       "nflverse_id": "00-0037248",
       "primary_event_ids": [
+        "news:6c57ae1528ab32d926971adf",
         "news:828e3d49c915b104a7d7663d",
         "news:8d6b7a767f0f5525e93ff190",
         "news:9eb60c05af3cb14438619ddc",
