@@ -6508,6 +6508,7 @@
         "news:7659114061a2f09aa42d9f99",
         "news:942cc5a39b540c34496377ee",
         "news:a3747584fa30dc88ed52c21a",
+        "news:a49488e797b7ea7e7959a485",
         "news:abca7cc7a8a18c7cef302116",
         "news:c12aa2f13f47cf52a0faca6f",
         "news:c34d52b40957b72e80914801",
@@ -6528,6 +6529,7 @@
         "news:7659114061a2f09aa42d9f99",
         "news:942cc5a39b540c34496377ee",
         "news:a3747584fa30dc88ed52c21a",
+        "news:a49488e797b7ea7e7959a485",
         "news:abca7cc7a8a18c7cef302116",
         "news:c12aa2f13f47cf52a0faca6f",
         "news:c34d52b40957b72e80914801",
@@ -11359,14 +11361,16 @@
     },
     "00-0040408": {
       "event_ids": [
-        "news:a1b1077de91a3dee0f0c9a2c"
+        "news:a1b1077de91a3dee0f0c9a2c",
+        "news:a49488e797b7ea7e7959a485"
       ],
       "name": "Ja'Markis Weston",
       "nfl_team": "SEA",
       "nflverse_id": "00-0040408",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:a1b1077de91a3dee0f0c9a2c"
+        "news:a1b1077de91a3dee0f0c9a2c",
+        "news:a49488e797b7ea7e7959a485"
       ]
     },
     "00-0040464": {
