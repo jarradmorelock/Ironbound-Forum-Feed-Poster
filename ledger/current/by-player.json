@@ -1006,6 +1006,7 @@
         "news:a56559875d9edfa1cb8342ef",
         "news:a6febd7fe4ba8ca114169b2a",
         "news:ab8cdf43b311cbcdbfe6d74a",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b3f2e0cfb9398aaf9a813154",
         "news:bb80700d7240c9391b0b35de",
         "news:bc80943a23b2022ff233ded4",
@@ -1058,6 +1059,7 @@
         "news:a56559875d9edfa1cb8342ef",
         "news:a6febd7fe4ba8ca114169b2a",
         "news:ab8cdf43b311cbcdbfe6d74a",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b3f2e0cfb9398aaf9a813154",
         "news:bb80700d7240c9391b0b35de",
         "news:bc80943a23b2022ff233ded4",
@@ -4319,6 +4321,7 @@
         "news:7e1c51343045c70463fdd9aa",
         "news:a4b5e0d37639047f8b960d35",
         "news:aa8a59430ea52bbb09cc7737",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:cff62e62a44e8ebd20b1fade",
         "news:d5051843b8dab93714386be4"
       ],
@@ -4336,6 +4339,7 @@
       ],
       "related_event_ids": [
         "news:4663ba36d2455ae5cd0ef638",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:d5051843b8dab93714386be4"
       ]
     },
@@ -7251,6 +7255,7 @@
     "00-0038608": {
       "event_ids": [
         "news:11e20c1720f5cf08127680d5",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b1e40788b17357179b647f92",
         "news:f0d890b142950085e33607d3"
       ],
@@ -7262,6 +7267,7 @@
         "news:f0d890b142950085e33607d3"
       ],
       "related_event_ids": [
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b1e40788b17357179b647f92"
       ]
     },
@@ -7296,6 +7302,18 @@
         "news:ae56118512ac797385029f32",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600"
+      ]
+    },
+    "00-0038618": {
+      "event_ids": [
+        "news:aed804b10c32b2a1075ec7ad"
+      ],
+      "name": "Xavier Hutchinson",
+      "nfl_team": "HOU",
+      "nflverse_id": "00-0038618",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:aed804b10c32b2a1075ec7ad"
       ]
     },
     "00-0038619": {
@@ -7681,6 +7699,7 @@
       "event_ids": [
         "news:21f89542142817c7403b24bc",
         "news:8e786023e82f7db64ab8220f",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b1e40788b17357179b647f92",
         "news:d5051843b8dab93714386be4",
         "news:e8b20af7ca1f9bd7dc0337f0",
@@ -7697,6 +7716,7 @@
         "news:eae832cb642745efc7b25afa"
       ],
       "related_event_ids": [
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b1e40788b17357179b647f92"
       ]
     },
@@ -10000,6 +10020,7 @@
         "news:6f07d26fa50840718ac0ba37",
         "news:83d617efa24a34fc6e66221d",
         "news:95a33754cb09550225981611",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b1e40788b17357179b647f92",
         "news:d5051843b8dab93714386be4",
         "news:e55180161372c1cfaa717509",
@@ -10014,6 +10035,7 @@
         "news:3c3fc084845f3844af89e7f4",
         "news:6f07d26fa50840718ac0ba37",
         "news:95a33754cb09550225981611",
+        "news:aed804b10c32b2a1075ec7ad",
         "news:b1e40788b17357179b647f92",
         "news:e55180161372c1cfaa717509",
         "news:f559d299870d8094e2503bf4",
