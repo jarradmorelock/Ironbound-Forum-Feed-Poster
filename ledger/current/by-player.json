@@ -871,6 +871,18 @@
         "news:ebb465783605b9d9ecbd7663"
       ]
     },
+    "00-0032104": {
+      "event_ids": [
+        "news:b8dc483d368b301a3bf5425a"
+      ],
+      "name": "Ameer Abdullah",
+      "nfl_team": "JAX",
+      "nflverse_id": "00-0032104",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:b8dc483d368b301a3bf5425a"
+      ]
+    },
     "00-0032378": {
       "event_ids": [
         "news:3f76200fe02e3a72a64c249a",
@@ -7344,6 +7356,7 @@
         "news:a6febd7fe4ba8ca114169b2a",
         "news:ae56118512ac797385029f32",
         "news:b7739d08b271ac605f2cde38",
+        "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600"
       ],
@@ -7362,6 +7375,7 @@
         "news:94697422354eb0b83b45bdb9",
         "news:a6febd7fe4ba8ca114169b2a",
         "news:ae56118512ac797385029f32",
+        "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600"
       ]
@@ -9816,6 +9830,7 @@
         "news:b52b0cdf2222faa9cb76e640",
         "news:b590708c7d321edff5e01f58",
         "news:b5f4de95b4cc15206a461f02",
+        "news:b8dc483d368b301a3bf5425a",
         "news:b94f8dfa0f1f0cefc64887d4",
         "news:ba18a8b626e2b4493b62e600",
         "news:bbb6735c8179bd12cc8ccba1",
@@ -10035,6 +10050,7 @@
         "news:b52b0cdf2222faa9cb76e640",
         "news:b590708c7d321edff5e01f58",
         "news:b5f4de95b4cc15206a461f02",
+        "news:b8dc483d368b301a3bf5425a",
         "news:b94f8dfa0f1f0cefc64887d4",
         "news:ba18a8b626e2b4493b62e600",
         "news:bbb6735c8179bd12cc8ccba1",
@@ -12273,6 +12289,7 @@
         "news:a6febd7fe4ba8ca114169b2a",
         "news:ab8cdf43b311cbcdbfe6d74a",
         "news:ae56118512ac797385029f32",
+        "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
         "news:e41309749591b36db148513d",
@@ -12296,6 +12313,7 @@
         "news:a6febd7fe4ba8ca114169b2a",
         "news:ab8cdf43b311cbcdbfe6d74a",
         "news:ae56118512ac797385029f32",
+        "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
         "news:e41309749591b36db148513d",
