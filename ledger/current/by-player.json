@@ -4382,7 +4382,8 @@
         "news:92b48c6ecd6ee7e77c781c76",
         "news:986a687c90cf438014255582",
         "news:ab924f02731aaab57f566449",
-        "news:ad7389ad38963d69677ae500"
+        "news:ad7389ad38963d69677ae500",
+        "news:cb2b08e35a5f2829bcc03acf"
       ],
       "name": "Chuba Hubbard",
       "nfl_team": "CAR",
@@ -4400,7 +4401,8 @@
         "news:8050e5f67b98f03ea195daa7",
         "news:92b48c6ecd6ee7e77c781c76",
         "news:986a687c90cf438014255582",
-        "news:ab924f02731aaab57f566449"
+        "news:ab924f02731aaab57f566449",
+        "news:cb2b08e35a5f2829bcc03acf"
       ]
     },
     "00-0036567": {
@@ -8600,6 +8602,7 @@
         "news:986a687c90cf438014255582",
         "news:a3a0407f3be305cace0ed5cb",
         "news:ab924f02731aaab57f566449",
+        "news:cb2b08e35a5f2829bcc03acf",
         "news:e3b93b0ea68fb9497fb8d200"
       ],
       "name": "Jonathon Brooks",
@@ -8613,6 +8616,7 @@
         "news:986a687c90cf438014255582",
         "news:a3a0407f3be305cace0ed5cb",
         "news:ab924f02731aaab57f566449",
+        "news:cb2b08e35a5f2829bcc03acf",
         "news:e3b93b0ea68fb9497fb8d200"
       ],
       "related_event_ids": []
@@ -9282,7 +9286,8 @@
     "00-0039652": {
       "event_ids": [
         "news:93ed49c887b1d6a91bc51f12",
-        "news:ab924f02731aaab57f566449"
+        "news:ab924f02731aaab57f566449",
+        "news:cb2b08e35a5f2829bcc03acf"
       ],
       "name": "Jabari Small",
       "nfl_team": "DET",
@@ -9290,7 +9295,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:93ed49c887b1d6a91bc51f12",
-        "news:ab924f02731aaab57f566449"
+        "news:ab924f02731aaab57f566449",
+        "news:cb2b08e35a5f2829bcc03acf"
       ]
     },
     "00-0039653": {
