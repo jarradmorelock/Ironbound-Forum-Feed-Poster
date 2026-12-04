@@ -7358,7 +7358,8 @@
         "news:b7739d08b271ac605f2cde38",
         "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
-        "news:ba18a8b626e2b4493b62e600"
+        "news:ba18a8b626e2b4493b62e600",
+        "news:c79a0fcbb0dd03d5d0228152"
       ],
       "name": "Chris Rodriguez Jr.",
       "nfl_team": "JAX",
@@ -7366,7 +7367,8 @@
       "primary_event_ids": [
         "news:6d47679272a75416155c19fe",
         "news:764186049292531c24cf982c",
-        "news:b7739d08b271ac605f2cde38"
+        "news:b7739d08b271ac605f2cde38",
+        "news:c79a0fcbb0dd03d5d0228152"
       ],
       "related_event_ids": [
         "news:1977b81cef5fddabb38ef3f2",
@@ -12294,6 +12296,7 @@
         "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
+        "news:c79a0fcbb0dd03d5d0228152",
         "news:e41309749591b36db148513d",
         "news:f256e34498822c60cfa74ff0"
       ],
@@ -12323,7 +12326,8 @@
       ],
       "related_event_ids": [
         "news:6d47679272a75416155c19fe",
-        "news:764186049292531c24cf982c"
+        "news:764186049292531c24cf982c",
+        "news:c79a0fcbb0dd03d5d0228152"
       ]
     },
     "00-0040727": {
