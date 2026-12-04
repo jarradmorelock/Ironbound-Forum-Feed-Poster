@@ -5895,6 +5895,7 @@
         "news:000f41396785370e8e910be3",
         "news:15872ce67a491edcdb038a7d",
         "news:26abdde5171014dfc5159e07",
+        "news:34bcd4692d8ebbd77745b30b",
         "news:3d488b36598defbc67d59020",
         "news:3fafc948cdab79aabb751f2e",
         "news:7ada3ae0c22140d804020f86",
@@ -5927,6 +5928,7 @@
       "related_event_ids": [
         "news:000f41396785370e8e910be3",
         "news:26abdde5171014dfc5159e07",
+        "news:34bcd4692d8ebbd77745b30b",
         "news:83d617efa24a34fc6e66221d",
         "news:b339fe2f6f1b03e42c4a59b6"
       ]
@@ -8968,6 +8970,7 @@
       "event_ids": [
         "news:000f41396785370e8e910be3",
         "news:0f79d4d82343b5c5109a524b",
+        "news:34bcd4692d8ebbd77745b30b",
         "news:390415f6479a8f070cd9c487",
         "news:538e5db6edbcfabc5d207986",
         "news:601ab7c107ea636b1c972f56",
@@ -8991,6 +8994,7 @@
       "related_event_ids": [
         "news:000f41396785370e8e910be3",
         "news:0f79d4d82343b5c5109a524b",
+        "news:34bcd4692d8ebbd77745b30b",
         "news:390415f6479a8f070cd9c487",
         "news:538e5db6edbcfabc5d207986",
         "news:601ab7c107ea636b1c972f56",
@@ -9246,7 +9250,8 @@
     "00-0039577": {
       "event_ids": [
         "news:000f41396785370e8e910be3",
-        "news:2428d06dac0d34870cb216c7"
+        "news:2428d06dac0d34870cb216c7",
+        "news:34bcd4692d8ebbd77745b30b"
       ],
       "name": "Kedon Slovis",
       "nfl_team": "GB",
@@ -9255,7 +9260,8 @@
         "news:000f41396785370e8e910be3"
       ],
       "related_event_ids": [
-        "news:2428d06dac0d34870cb216c7"
+        "news:2428d06dac0d34870cb216c7",
+        "news:34bcd4692d8ebbd77745b30b"
       ]
     },
     "00-0039652": {
@@ -14110,6 +14116,7 @@
       "event_ids": [
         "news:000f41396785370e8e910be3",
         "news:19e2b04a3c04550c4c11d5b2",
+        "news:34bcd4692d8ebbd77745b30b",
         "news:390415f6479a8f070cd9c487",
         "news:412bcf2b0d44e5b3a7a42921",
         "news:507b0882018e176dc1e4d711",
@@ -14127,6 +14134,7 @@
       "nfl_team": "ARI",
       "nflverse_id": "00-0041561",
       "primary_event_ids": [
+        "news:34bcd4692d8ebbd77745b30b",
         "news:412bcf2b0d44e5b3a7a42921",
         "news:507b0882018e176dc1e4d711",
         "news:589dd6e08b7924e15963456f",
