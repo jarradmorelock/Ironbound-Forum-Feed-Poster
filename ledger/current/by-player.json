@@ -6831,6 +6831,7 @@
     "00-0038454": {
       "event_ids": [
         "news:0e229213bea7ef0ae56120f6",
+        "news:2da315ae0d3ede513a842d7a",
         "news:3ef07368afb10c3e787cfbaa",
         "news:6694d21e8c9ec5386edb48a5",
         "news:727ddfd86b4cb2dceff1fd3d",
@@ -6840,7 +6841,9 @@
       "name": "Keaton Mitchell",
       "nfl_team": "LAC",
       "nflverse_id": "00-0038454",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:2da315ae0d3ede513a842d7a"
+      ],
       "related_event_ids": [
         "news:0e229213bea7ef0ae56120f6",
         "news:3ef07368afb10c3e787cfbaa",
@@ -9039,6 +9042,7 @@
       "event_ids": [
         "news:0e229213bea7ef0ae56120f6",
         "news:1673c2d74f7ac43585ef8269",
+        "news:2da315ae0d3ede513a842d7a",
         "news:3ef07368afb10c3e787cfbaa",
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
@@ -9053,6 +9057,7 @@
         "news:727ddfd86b4cb2dceff1fd3d"
       ],
       "related_event_ids": [
+        "news:2da315ae0d3ede513a842d7a",
         "news:3ef07368afb10c3e787cfbaa",
         "news:927f4d2cdb6a1ee11ac2c476",
         "news:e70bac08437671eb546d2cba"
