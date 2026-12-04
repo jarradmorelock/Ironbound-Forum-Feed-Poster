@@ -111,6 +111,18 @@
         "news:c0a239e118819ba647927f76"
       ]
     },
+    "00-0027973": {
+      "event_ids": [
+        "news:d36892507e57f5c113c6a7a5"
+      ],
+      "name": "Andy Dalton",
+      "nfl_team": "ATL",
+      "nflverse_id": "00-0027973",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:d36892507e57f5c113c6a7a5"
+      ]
+    },
     "00-0028171": {
       "event_ids": [
         "news:0241d79d697dfc845320b27e",
@@ -10428,7 +10440,8 @@
         "news:842512516abe055aff6eaef0",
         "news:a17fecd758c204ad952309aa",
         "news:acd441bf990eb499fd161a52",
-        "news:ce8f2fdd75f4e147bc459a66"
+        "news:ce8f2fdd75f4e147bc459a66",
+        "news:d36892507e57f5c113c6a7a5"
       ],
       "name": "Michael Penix Jr.",
       "nfl_team": "ATL",
@@ -10440,7 +10453,8 @@
         "news:64c68e4da8839ca8acbdf338",
         "news:842512516abe055aff6eaef0",
         "news:a17fecd758c204ad952309aa",
-        "news:acd441bf990eb499fd161a52"
+        "news:acd441bf990eb499fd161a52",
+        "news:d36892507e57f5c113c6a7a5"
       ],
       "related_event_ids": [
         "news:09d7b91c595a77da55ec5ef2",
