@@ -2805,6 +2805,7 @@
         "news:9ef96d3ad1311721b95a8df7",
         "news:adfdf981c2603c317bd17390",
         "news:c48b924587468abc8956799a",
+        "news:db50865a46918edd518ec7a1",
         "news:ff0e045ef473fd5743001dd8"
       ],
       "name": "Devin Singletary",
@@ -2813,7 +2814,8 @@
       "primary_event_ids": [
         "news:025182746c0db01c3df65d23",
         "news:4bc8684eeb60bdcfe2a37890",
-        "news:9d197bb4c15917cabe5abf41"
+        "news:9d197bb4c15917cabe5abf41",
+        "news:db50865a46918edd518ec7a1"
       ],
       "related_event_ids": [
         "news:050a8a38d8d97c3a9e29d2e3",
@@ -8981,6 +8983,7 @@
         "news:89723b322e532fcb9d0b3956",
         "news:adfdf981c2603c317bd17390",
         "news:c48b924587468abc8956799a",
+        "news:db50865a46918edd518ec7a1",
         "news:f3d2231038470716e33b1b8e"
       ],
       "name": "Tyrone Tracy Jr.",
@@ -8995,7 +8998,8 @@
         "news:65a0aba312b6e5e595e1a067",
         "news:854945f444ef1d40c599fdf0",
         "news:adfdf981c2603c317bd17390",
-        "news:c48b924587468abc8956799a"
+        "news:c48b924587468abc8956799a",
+        "news:db50865a46918edd518ec7a1"
       ]
     },
     "00-0039386": {
@@ -12225,6 +12229,7 @@
         "news:b78541a08dabf31d051d8340",
         "news:bb176924eacbb4ee65690a0b",
         "news:c48b924587468abc8956799a",
+        "news:db50865a46918edd518ec7a1",
         "news:e5870f55eb77aa0dc7555c18",
         "news:f3d2231038470716e33b1b8e",
         "news:ff0e045ef473fd5743001dd8"
@@ -12258,6 +12263,7 @@
         "news:89723b322e532fcb9d0b3956",
         "news:9d197bb4c15917cabe5abf41",
         "news:b78541a08dabf31d051d8340",
+        "news:db50865a46918edd518ec7a1",
         "news:f3d2231038470716e33b1b8e"
       ]
     },
