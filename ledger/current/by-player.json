@@ -4990,6 +4990,7 @@
     "00-0036972": {
       "event_ids": [
         "news:1afbd49a4c0e4b565d42f345",
+        "news:2f2fc744229b93b3be615803",
         "news:c57b57f2c41f4e5b81366e52",
         "news:fd6a6f77994d994ff34e95bd"
       ],
@@ -5001,6 +5002,7 @@
       ],
       "related_event_ids": [
         "news:1afbd49a4c0e4b565d42f345",
+        "news:2f2fc744229b93b3be615803",
         "news:c57b57f2c41f4e5b81366e52"
       ]
     },
@@ -6101,6 +6103,7 @@
         "news:071b381cb7b8b6c6ba2aa0e9",
         "news:1afbd49a4c0e4b565d42f345",
         "news:295835421173cbeb80a5b1d4",
+        "news:2f2fc744229b93b3be615803",
         "news:3274d2253b4cd3057418dbea",
         "news:36a659d8077a0ab5b55bf3ac",
         "news:5fe2e7f655d3def86eee62cd",
@@ -6119,6 +6122,7 @@
       "primary_event_ids": [
         "news:071b381cb7b8b6c6ba2aa0e9",
         "news:1afbd49a4c0e4b565d42f345",
+        "news:2f2fc744229b93b3be615803",
         "news:3274d2253b4cd3057418dbea",
         "news:36a659d8077a0ab5b55bf3ac",
         "news:5fe2e7f655d3def86eee62cd",
@@ -9726,6 +9730,7 @@
         "news:29091d427ea5992e62fc43dc",
         "news:2a11b3acf9923cc7e9416b2e",
         "news:2d8616eedc8a1dab5d08dc5e",
+        "news:2f2fc744229b93b3be615803",
         "news:30c9c2af901ee2562303e7ac",
         "news:31ce11138b261d4058da93a6",
         "news:331bdb61ab2c20cd8bbf7311",
@@ -9947,6 +9952,7 @@
         "news:29091d427ea5992e62fc43dc",
         "news:2a11b3acf9923cc7e9416b2e",
         "news:2d8616eedc8a1dab5d08dc5e",
+        "news:2f2fc744229b93b3be615803",
         "news:30c9c2af901ee2562303e7ac",
         "news:31ce11138b261d4058da93a6",
         "news:331bdb61ab2c20cd8bbf7311",
@@ -11841,6 +11847,18 @@
         "news:cf60a0a4c3fd8f564108f112",
         "news:e64dcb5a5997838f7c452f8b",
         "news:fad1b76546c6e6614f4830ae"
+      ]
+    },
+    "00-0040589": {
+      "event_ids": [
+        "news:2f2fc744229b93b3be615803"
+      ],
+      "name": "Kurtis Rourke",
+      "nfl_team": "SF",
+      "nflverse_id": "00-0040589",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:2f2fc744229b93b3be615803"
       ]
     },
     "00-0040590": {
