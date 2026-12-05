@@ -132,6 +132,7 @@
         "news:11a993edce3943ec0de56eca",
         "news:322740cd8ad79ba067ae6dea",
         "news:539f223c83c7e1e635bf5698",
+        "news:5efc16620a439e6739de91b1",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:e2702b9ea8cf1291d0b42039",
         "news:f395071e7cb09c106972cb76"
@@ -145,6 +146,7 @@
         "news:11a993edce3943ec0de56eca",
         "news:322740cd8ad79ba067ae6dea",
         "news:539f223c83c7e1e635bf5698",
+        "news:5efc16620a439e6739de91b1",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:e2702b9ea8cf1291d0b42039",
         "news:f395071e7cb09c106972cb76"
@@ -830,6 +832,7 @@
         "news:246a5a786e5fa4904c89da16",
         "news:45534b8591ba8dd7d6b4f9ca",
         "news:5901efaf2aa39c4da015df1b",
+        "news:5efc16620a439e6739de91b1",
         "news:64355f6f1ee34bf11b527855",
         "news:6f922c4c117109210e14b2cd",
         "news:7e219cbe634e2a9dfc944d6f",
@@ -858,6 +861,7 @@
         "news:246a5a786e5fa4904c89da16",
         "news:45534b8591ba8dd7d6b4f9ca",
         "news:5901efaf2aa39c4da015df1b",
+        "news:5efc16620a439e6739de91b1",
         "news:64355f6f1ee34bf11b527855",
         "news:6f922c4c117109210e14b2cd",
         "news:7e219cbe634e2a9dfc944d6f",
@@ -6087,6 +6091,7 @@
       "event_ids": [
         "news:079bdbf969f9cc9450659f50",
         "news:10bc6d490f9afafc54364deb",
+        "news:5efc16620a439e6739de91b1",
         "news:729c7878f0d986d81ed3cb2e",
         "news:9cfa1217f81d73acf0af5f7d",
         "news:cb00091216738b65f37f4268",
@@ -6100,6 +6105,7 @@
       "primary_event_ids": [
         "news:079bdbf969f9cc9450659f50",
         "news:10bc6d490f9afafc54364deb",
+        "news:5efc16620a439e6739de91b1",
         "news:cb00091216738b65f37f4268",
         "news:e5cd63bed6245e2915932ec7",
         "news:ec1fa64765c8340383c91ceb"
@@ -9251,6 +9257,7 @@
     },
     "00-0039467": {
       "event_ids": [
+        "news:5efc16620a439e6739de91b1",
         "news:e5cd63bed6245e2915932ec7"
       ],
       "name": "Keaton Bills",
@@ -9258,6 +9265,7 @@
       "nflverse_id": "00-0039467",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:5efc16620a439e6739de91b1",
         "news:e5cd63bed6245e2915932ec7"
       ]
     },
