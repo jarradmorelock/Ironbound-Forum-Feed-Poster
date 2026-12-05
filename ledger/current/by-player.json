@@ -367,6 +367,7 @@
         "news:e15c83fe47868356e29f5851",
         "news:e1ecdc72fed6c505d72218ed",
         "news:e5ed47203eac93b2660f95bb",
+        "news:ee8c0e00d3ad42b82c7188a8",
         "news:f3dd8c914a34d927bc360636",
         "news:ff0b7800a79dd5d2a0d06b84"
       ],
@@ -422,6 +423,7 @@
         "news:e15c83fe47868356e29f5851",
         "news:e1ecdc72fed6c505d72218ed",
         "news:e5ed47203eac93b2660f95bb",
+        "news:ee8c0e00d3ad42b82c7188a8",
         "news:f3dd8c914a34d927bc360636",
         "news:ff0b7800a79dd5d2a0d06b84"
       ]
@@ -6136,6 +6138,7 @@
         "news:c57b57f2c41f4e5b81366e52",
         "news:caa76c1d978bd1fbbece6d40",
         "news:ee2900c04bc3e5753192fe29",
+        "news:ee8c0e00d3ad42b82c7188a8",
         "news:fd6a6f77994d994ff34e95bd"
       ],
       "name": "Brock Purdy",
@@ -6153,7 +6156,8 @@
         "news:b541792e311df20778d464b0",
         "news:c1c2742ee556a0c87579ec40",
         "news:c57b57f2c41f4e5b81366e52",
-        "news:caa76c1d978bd1fbbece6d40"
+        "news:caa76c1d978bd1fbbece6d40",
+        "news:ee8c0e00d3ad42b82c7188a8"
       ],
       "related_event_ids": [
         "news:295835421173cbeb80a5b1d4",
