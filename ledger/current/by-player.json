@@ -5265,6 +5265,7 @@
     },
     "00-0037197": {
       "event_ids": [
+        "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:f0c2e7a30cf11e9caaea957e"
       ],
@@ -5272,6 +5273,7 @@
       "nfl_team": "DET",
       "nflverse_id": "00-0037197",
       "primary_event_ids": [
+        "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:f0c2e7a30cf11e9caaea957e"
       ],
@@ -8217,6 +8219,7 @@
         "news:55d55d9ee12bb9ba6b3efa4c",
         "news:7545fd3146782988e3b6f26d",
         "news:7ec39a2a7880df7475334bb1",
+        "news:80ddf9973f6b3343c20048fc",
         "news:83586dff7605fb2327e60d6d",
         "news:85685fb710d4c615583a5162",
         "news:88e2ad43a6ea9ba32f5f4872",
@@ -8247,6 +8250,7 @@
       ],
       "related_event_ids": [
         "news:0548473fd871bf5c5876fca8",
+        "news:80ddf9973f6b3343c20048fc",
         "news:983860dc2d9a22d879f81b90",
         "news:abc06edd48cbeaa571c0bbb7"
       ]
@@ -8726,6 +8730,7 @@
     "00-0039364": {
       "event_ids": [
         "news:0241d79d697dfc845320b27e",
+        "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7"
       ],
       "name": "Sione Vaki",
@@ -8734,6 +8739,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:0241d79d697dfc845320b27e",
+        "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7"
       ]
     },
