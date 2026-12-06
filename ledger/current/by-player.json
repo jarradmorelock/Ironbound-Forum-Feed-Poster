@@ -443,6 +443,7 @@
         "news:822540010d4645b8183f283c",
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:d7fdc60df2636f73f3776487",
         "news:da5192497b1817e06e4ef92a"
       ],
       "name": "Keenan Allen",
@@ -457,6 +458,7 @@
         "news:822540010d4645b8183f283c",
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:d7fdc60df2636f73f3776487",
         "news:da5192497b1817e06e4ef92a"
       ],
       "related_event_ids": [
@@ -11579,6 +11581,18 @@
         "news:968988a756c659036e1a5465",
         "news:9cac0a331c5160bf028e48ee",
         "news:c0a239e118819ba647927f76"
+      ]
+    },
+    "00-0040247": {
+      "event_ids": [
+        "news:d7fdc60df2636f73f3776487"
+      ],
+      "name": "Junior Bergen",
+      "nfl_team": "SF",
+      "nflverse_id": "00-0040247",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:d7fdc60df2636f73f3776487"
       ]
     },
     "00-0040252": {
