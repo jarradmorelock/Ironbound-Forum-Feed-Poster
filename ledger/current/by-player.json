@@ -114,6 +114,7 @@
     "00-0027973": {
       "event_ids": [
         "news:4bba91737512b377b68113cb",
+        "news:a468658e7ffff9dc9359d8d5",
         "news:d36892507e57f5c113c6a7a5"
       ],
       "name": "Andy Dalton",
@@ -123,6 +124,7 @@
         "news:4bba91737512b377b68113cb"
       ],
       "related_event_ids": [
+        "news:a468658e7ffff9dc9359d8d5",
         "news:d36892507e57f5c113c6a7a5"
       ]
     },
@@ -10655,6 +10657,7 @@
         "news:842512516abe055aff6eaef0",
         "news:92bc51386e8475db1bbc92eb",
         "news:a17fecd758c204ad952309aa",
+        "news:a468658e7ffff9dc9359d8d5",
         "news:acd441bf990eb499fd161a52",
         "news:ce8f2fdd75f4e147bc459a66",
         "news:d36892507e57f5c113c6a7a5"
@@ -10670,6 +10673,7 @@
         "news:842512516abe055aff6eaef0",
         "news:92bc51386e8475db1bbc92eb",
         "news:a17fecd758c204ad952309aa",
+        "news:a468658e7ffff9dc9359d8d5",
         "news:acd441bf990eb499fd161a52",
         "news:d36892507e57f5c113c6a7a5"
       ],
