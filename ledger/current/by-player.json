@@ -2826,6 +2826,7 @@
         "news:9d197bb4c15917cabe5abf41",
         "news:9ef96d3ad1311721b95a8df7",
         "news:adfdf981c2603c317bd17390",
+        "news:b5f984664516b6f30a1781f7",
         "news:c48b924587468abc8956799a",
         "news:db50865a46918edd518ec7a1",
         "news:ff0e045ef473fd5743001dd8"
@@ -2847,6 +2848,7 @@
         "news:89723b322e532fcb9d0b3956",
         "news:9ef96d3ad1311721b95a8df7",
         "news:adfdf981c2603c317bd17390",
+        "news:b5f984664516b6f30a1781f7",
         "news:c48b924587468abc8956799a",
         "news:ff0e045ef473fd5743001dd8"
       ]
@@ -9052,6 +9054,7 @@
         "news:854945f444ef1d40c599fdf0",
         "news:89723b322e532fcb9d0b3956",
         "news:adfdf981c2603c317bd17390",
+        "news:b5f984664516b6f30a1781f7",
         "news:c48b924587468abc8956799a",
         "news:db50865a46918edd518ec7a1",
         "news:f3d2231038470716e33b1b8e"
@@ -9061,6 +9064,7 @@
       "nflverse_id": "00-0039384",
       "primary_event_ids": [
         "news:89723b322e532fcb9d0b3956",
+        "news:b5f984664516b6f30a1781f7",
         "news:f3d2231038470716e33b1b8e"
       ],
       "related_event_ids": [
@@ -10768,7 +10772,8 @@
     "00-0040021": {
       "event_ids": [
         "news:668b4697efad844d60f829cf",
-        "news:9ef96d3ad1311721b95a8df7"
+        "news:9ef96d3ad1311721b95a8df7",
+        "news:b5f984664516b6f30a1781f7"
       ],
       "name": "Phil Mafah",
       "nfl_team": "NYG",
@@ -10776,7 +10781,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:668b4697efad844d60f829cf",
-        "news:9ef96d3ad1311721b95a8df7"
+        "news:9ef96d3ad1311721b95a8df7",
+        "news:b5f984664516b6f30a1781f7"
       ]
     },
     "00-0040024": {
@@ -12347,6 +12353,7 @@
         "news:a399a9dd46c94fa1476e4186",
         "news:adfdf981c2603c317bd17390",
         "news:b4ef09ddc437b1eb30e0582b",
+        "news:b5f984664516b6f30a1781f7",
         "news:b78541a08dabf31d051d8340",
         "news:bb176924eacbb4ee65690a0b",
         "news:c48b924587468abc8956799a",
@@ -12383,6 +12390,7 @@
         "news:862ba75bf952e53c4c71f35e",
         "news:89723b322e532fcb9d0b3956",
         "news:9d197bb4c15917cabe5abf41",
+        "news:b5f984664516b6f30a1781f7",
         "news:b78541a08dabf31d051d8340",
         "news:db50865a46918edd518ec7a1",
         "news:f3d2231038470716e33b1b8e"
@@ -13850,7 +13858,8 @@
     "00-0041376": {
       "event_ids": [
         "news:668b4697efad844d60f829cf",
-        "news:9ef96d3ad1311721b95a8df7"
+        "news:9ef96d3ad1311721b95a8df7",
+        "news:b5f984664516b6f30a1781f7"
       ],
       "name": "Gregory Desrosiers",
       "nfl_team": "NYG",
@@ -13858,7 +13867,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:668b4697efad844d60f829cf",
-        "news:9ef96d3ad1311721b95a8df7"
+        "news:9ef96d3ad1311721b95a8df7",
+        "news:b5f984664516b6f30a1781f7"
       ]
     },
     "00-0041395": {
