@@ -6141,6 +6141,7 @@
     "00-0037834": {
       "event_ids": [
         "news:071b381cb7b8b6c6ba2aa0e9",
+        "news:19efc02a597d25d36a119baa",
         "news:1afbd49a4c0e4b565d42f345",
         "news:295835421173cbeb80a5b1d4",
         "news:2f2fc744229b93b3be615803",
@@ -6162,6 +6163,7 @@
       "nflverse_id": "00-0037834",
       "primary_event_ids": [
         "news:071b381cb7b8b6c6ba2aa0e9",
+        "news:19efc02a597d25d36a119baa",
         "news:1afbd49a4c0e4b565d42f345",
         "news:2f2fc744229b93b3be615803",
         "news:3274d2253b4cd3057418dbea",
@@ -9783,6 +9785,7 @@
         "news:16780842772834a3f328d1fd",
         "news:168b56f3260a44995e74a30d",
         "news:1977b81cef5fddabb38ef3f2",
+        "news:19efc02a597d25d36a119baa",
         "news:1a30d471e2de5e85169bd1d7",
         "news:1aa92babf2af0c3446f67e4d",
         "news:1b35cdc1d7d2f6e8b59d14c2",
@@ -10009,6 +10012,7 @@
         "news:16780842772834a3f328d1fd",
         "news:168b56f3260a44995e74a30d",
         "news:1977b81cef5fddabb38ef3f2",
+        "news:19efc02a597d25d36a119baa",
         "news:1a30d471e2de5e85169bd1d7",
         "news:1aa92babf2af0c3446f67e4d",
         "news:1b35cdc1d7d2f6e8b59d14c2",
