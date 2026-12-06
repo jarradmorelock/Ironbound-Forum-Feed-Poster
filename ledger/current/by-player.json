@@ -5024,6 +5024,7 @@
     },
     "00-0036971": {
       "event_ids": [
+        "news:2e40104698f63d46a2f04bce",
         "news:3776f066e4418ad7f6f6e960",
         "news:3b9d6414a1171fcc45c64129",
         "news:49048d9f1fb646fb7bebf8e0",
@@ -5042,6 +5043,7 @@
       "nfl_team": "JAX",
       "nflverse_id": "00-0036971",
       "primary_event_ids": [
+        "news:2e40104698f63d46a2f04bce",
         "news:3b9d6414a1171fcc45c64129",
         "news:49048d9f1fb646fb7bebf8e0",
         "news:52b8520bbb27ec21ff889a47",
