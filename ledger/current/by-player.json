@@ -1878,6 +1878,7 @@
       "event_ids": [
         "news:39e1eee96896b3df3e591175",
         "news:3d9ac5280c40accda68cfb27",
+        "news:a461fea22e6b42b24742e455",
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:d3baf6f1166d5ce9432416f6",
         "news:e90a9a6f2630d49747063230",
@@ -1893,6 +1894,7 @@
       ],
       "related_event_ids": [
         "news:3d9ac5280c40accda68cfb27",
+        "news:a461fea22e6b42b24742e455",
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:e90a9a6f2630d49747063230"
       ]
@@ -10293,6 +10295,18 @@
         "news:b116626ab60fae48c2926328"
       ]
     },
+    "00-0039855": {
+      "event_ids": [
+        "news:a461fea22e6b42b24742e455"
+      ],
+      "name": "Jalen McMillan",
+      "nfl_team": "TB",
+      "nflverse_id": "00-0039855",
+      "primary_event_ids": [
+        "news:a461fea22e6b42b24742e455"
+      ],
+      "related_event_ids": []
+    },
     "00-0039868": {
       "event_ids": [
         "news:0fc715cd580046ffde8c9d55",
@@ -11019,6 +11033,7 @@
         "news:3dca8c9f67cd24b2ff133184",
         "news:6f872daf39f67c56610579e9",
         "news:8d69c5547eb3adff08c43d61",
+        "news:a461fea22e6b42b24742e455",
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:d3baf6f1166d5ce9432416f6",
         "news:e3cc2d73b6928567f0457e7a",
@@ -11047,6 +11062,7 @@
       ],
       "related_event_ids": [
         "news:3d9ac5280c40accda68cfb27",
+        "news:a461fea22e6b42b24742e455",
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:d3baf6f1166d5ce9432416f6",
         "news:e90a9a6f2630d49747063230"
@@ -13294,7 +13310,8 @@
     "00-0041048": {
       "event_ids": [
         "news:168b56f3260a44995e74a30d",
-        "news:66e759e04ed5bf2150c24c98"
+        "news:66e759e04ed5bf2150c24c98",
+        "news:a461fea22e6b42b24742e455"
       ],
       "name": "Ted Hurst III",
       "nfl_team": "TB",
@@ -13303,7 +13320,8 @@
         "news:66e759e04ed5bf2150c24c98"
       ],
       "related_event_ids": [
-        "news:168b56f3260a44995e74a30d"
+        "news:168b56f3260a44995e74a30d",
+        "news:a461fea22e6b42b24742e455"
       ]
     },
     "00-0041052": {
