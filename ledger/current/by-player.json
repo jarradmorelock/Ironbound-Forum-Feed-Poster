@@ -12657,6 +12657,18 @@
         "news:9cac0a331c5160bf028e48ee"
       ]
     },
+    "00-0040738": {
+      "event_ids": [
+        "news:1db7f7c94de0b2a5d55888df"
+      ],
+      "name": "Demetrius Knight Jr.",
+      "nfl_team": "CIN",
+      "nflverse_id": "00-0040738",
+      "primary_event_ids": [
+        "news:1db7f7c94de0b2a5d55888df"
+      ],
+      "related_event_ids": []
+    },
     "00-0040743": {
       "event_ids": [
         "news:0547b66729af0d9d59a7ec08",
