@@ -9175,6 +9175,7 @@
         "news:0f79d4d82343b5c5109a524b",
         "news:34bcd4692d8ebbd77745b30b",
         "news:390415f6479a8f070cd9c487",
+        "news:4ae44921a8f66483e954b2a8",
         "news:538e5db6edbcfabc5d207986",
         "news:601ab7c107ea636b1c972f56",
         "news:6f354d5a9d71cc2842d7a2e8",
@@ -9199,6 +9200,7 @@
         "news:0f79d4d82343b5c5109a524b",
         "news:34bcd4692d8ebbd77745b30b",
         "news:390415f6479a8f070cd9c487",
+        "news:4ae44921a8f66483e954b2a8",
         "news:538e5db6edbcfabc5d207986",
         "news:601ab7c107ea636b1c972f56",
         "news:6f354d5a9d71cc2842d7a2e8",
@@ -11941,12 +11943,14 @@
     },
     "00-0040579": {
       "event_ids": [
+        "news:4ae44921a8f66483e954b2a8",
         "news:6f354d5a9d71cc2842d7a2e8"
       ],
       "name": "Carson Schwesinger",
       "nfl_team": "CLE",
       "nflverse_id": "00-0040579",
       "primary_event_ids": [
+        "news:4ae44921a8f66483e954b2a8",
         "news:6f354d5a9d71cc2842d7a2e8"
       ],
       "related_event_ids": []
