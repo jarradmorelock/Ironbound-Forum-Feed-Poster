@@ -4202,6 +4202,7 @@
         "news:7dd859216b3bba49d57c92ab",
         "news:8f0d4108132e23136dbe669d",
         "news:bee5aad2cf2d2a3a1968e6b3",
+        "news:f49a4c407c231a2622645d10",
         "news:fa98c3a4d37de2dc41931a57"
       ],
       "name": "Jalen Hurts",
@@ -4215,6 +4216,7 @@
         "news:536395cc5c2f30b9af7087fd",
         "news:5b58c75e540f50514f533d8b",
         "news:8f0d4108132e23136dbe669d",
+        "news:f49a4c407c231a2622645d10",
         "news:fa98c3a4d37de2dc41931a57"
       ],
       "related_event_ids": [
@@ -9534,6 +9536,18 @@
       "related_event_ids": [
         "news:0547b66729af0d9d59a7ec08",
         "news:9c73026b850e97d117328946"
+      ]
+    },
+    "00-0039447": {
+      "event_ids": [
+        "news:f49a4c407c231a2622645d10"
+      ],
+      "name": "Nate Lynn",
+      "nfl_team": "NYJ",
+      "nflverse_id": "00-0039447",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:f49a4c407c231a2622645d10"
       ]
     },
     "00-0039464": {
