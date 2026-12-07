@@ -170,6 +170,7 @@
     },
     "00-0029562": {
       "event_ids": [
+        "news:067eb7bcd60f9904bb96241e",
         "news:1f0b1db6741d18753db6617e",
         "news:32a290545f5b14bb06086c2b",
         "news:44284b0e1ed23c8351ea193b",
@@ -196,6 +197,7 @@
       "nflverse_id": "00-0029562",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:067eb7bcd60f9904bb96241e",
         "news:1f0b1db6741d18753db6617e",
         "news:32a290545f5b14bb06086c2b",
         "news:44284b0e1ed23c8351ea193b",
@@ -1838,13 +1840,16 @@
     },
     "00-0033885": {
       "event_ids": [
+        "news:067eb7bcd60f9904bb96241e",
         "news:73a24639ea16e271530f35a8",
         "news:b46d6af38834a32f2177eb23"
       ],
       "name": "David Njoku",
       "nfl_team": "LAC",
       "nflverse_id": "00-0033885",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:067eb7bcd60f9904bb96241e"
+      ],
       "related_event_ids": [
         "news:73a24639ea16e271530f35a8",
         "news:b46d6af38834a32f2177eb23"
@@ -8662,6 +8667,7 @@
     "00-0039234": {
       "event_ids": [
         "news:0213701c3d05aa8dfc30f55a",
+        "news:067eb7bcd60f9904bb96241e",
         "news:1df33ec233bcf94eeb25ebd6",
         "news:1e645fccde74078b0aea93a3",
         "news:30712850611f1ae1035deb38",
@@ -8684,6 +8690,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:0213701c3d05aa8dfc30f55a",
+        "news:067eb7bcd60f9904bb96241e",
         "news:1df33ec233bcf94eeb25ebd6",
         "news:1e645fccde74078b0aea93a3",
         "news:30712850611f1ae1035deb38",
