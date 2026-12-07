@@ -10131,6 +10131,7 @@
         "news:f8e8e3976cdd0847a661fe4e",
         "news:fa487a7c46e9de65537ee304",
         "news:fb5d63b84a43c6a9e2110ab0",
+        "news:fbbf62b43d83fa2152a3bdc2",
         "news:fc1f1382c660ab08ade0b8c9",
         "news:fc501e4a7afb56f35f736d77"
       ],
@@ -10364,6 +10365,7 @@
         "news:f8e8e3976cdd0847a661fe4e",
         "news:fa487a7c46e9de65537ee304",
         "news:fb5d63b84a43c6a9e2110ab0",
+        "news:fbbf62b43d83fa2152a3bdc2",
         "news:fc1f1382c660ab08ade0b8c9",
         "news:fc501e4a7afb56f35f736d77"
       ]
@@ -14579,7 +14581,8 @@
         "news:aea9bd0712a988af36a7833b",
         "news:af630c324c9a8c9bce55d13c",
         "news:e1400b84108ea415cddb62d7",
-        "news:ebb20a7e7f287717218a2e20"
+        "news:ebb20a7e7f287717218a2e20",
+        "news:fbbf62b43d83fa2152a3bdc2"
       ],
       "name": "KC Concepcion",
       "nfl_team": "CLE",
@@ -14592,7 +14595,8 @@
         "news:81e13d1178ab63529864067a",
         "news:829602e575e3e63f68a16299",
         "news:adff84919e2d6e7c12cf90a2",
-        "news:aea9bd0712a988af36a7833b"
+        "news:aea9bd0712a988af36a7833b",
+        "news:fbbf62b43d83fa2152a3bdc2"
       ],
       "related_event_ids": [
         "news:29baa24e1d8c95b15ec7a90f",
