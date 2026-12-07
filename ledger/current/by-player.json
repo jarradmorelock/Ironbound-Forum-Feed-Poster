@@ -9936,6 +9936,7 @@
         "news:278e6b2e26a4c0d99ae0a009",
         "news:29091d427ea5992e62fc43dc",
         "news:2a11b3acf9923cc7e9416b2e",
+        "news:2a83b09d5e3c62f608369157",
         "news:2d8616eedc8a1dab5d08dc5e",
         "news:2f2fc744229b93b3be615803",
         "news:30c9c2af901ee2562303e7ac",
@@ -10167,6 +10168,7 @@
         "news:278e6b2e26a4c0d99ae0a009",
         "news:29091d427ea5992e62fc43dc",
         "news:2a11b3acf9923cc7e9416b2e",
+        "news:2a83b09d5e3c62f608369157",
         "news:2d8616eedc8a1dab5d08dc5e",
         "news:2f2fc744229b93b3be615803",
         "news:30c9c2af901ee2562303e7ac",
@@ -14060,12 +14062,15 @@
     },
     "00-0041368": {
       "event_ids": [
-        "news:26abdde5171014dfc5159e07"
+        "news:26abdde5171014dfc5159e07",
+        "news:2a83b09d5e3c62f608369157"
       ],
       "name": "Harrison Wallace III",
       "nfl_team": "ARI",
       "nflverse_id": "00-0041368",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:2a83b09d5e3c62f608369157"
+      ],
       "related_event_ids": [
         "news:26abdde5171014dfc5159e07"
       ]
