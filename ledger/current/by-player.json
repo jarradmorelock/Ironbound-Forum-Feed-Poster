@@ -9583,6 +9583,7 @@
     },
     "00-0039732": {
       "event_ids": [
+        "news:0db346dba40a00f12d519a32",
         "news:278219c3b30fdc6850cd0273",
         "news:328e6807e1740fc2e13d034f",
         "news:41782d7325f748e454b23d19",
@@ -9604,6 +9605,7 @@
       "nfl_team": "DEN",
       "nflverse_id": "00-0039732",
       "primary_event_ids": [
+        "news:0db346dba40a00f12d519a32",
         "news:328e6807e1740fc2e13d034f",
         "news:41782d7325f748e454b23d19",
         "news:4b267706ad0339056be91f7b",
