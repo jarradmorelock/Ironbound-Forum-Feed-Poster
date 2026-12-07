@@ -4925,6 +4925,7 @@
         "news:e8b9c46b6f7c20665052ca43",
         "news:ef47c301fe59e2bc758c8d16",
         "news:ef706e029e8f7f5b8b5edb8d",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c",
         "news:fe5411b39259748b1ff193c9"
@@ -4972,6 +4973,7 @@
         "news:ad4cc201db13372eeddc520e",
         "news:c9a77856d3d382d0988ad751",
         "news:ef706e029e8f7f5b8b5edb8d",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c"
       ]
@@ -11134,6 +11136,7 @@
         "news:c9e38a1e6bb17df529d73207",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:e8b9c46b6f7c20665052ca43",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c"
       ],
@@ -11154,6 +11157,7 @@
         "news:ad4cc201db13372eeddc520e",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:e8b9c46b6f7c20665052ca43",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c"
       ]
@@ -13219,6 +13223,7 @@
         "news:c9a77856d3d382d0988ad751",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:e8b9c46b6f7c20665052ca43",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fac0c1ec37a88fbbd9c5500c"
       ],
       "name": "Makai Lemon",
@@ -13231,7 +13236,8 @@
         "news:7d010be232bf7d702334b3e9",
         "news:962ec5d6fb79c98b21adba3a",
         "news:a5170c5864dea718adc86fc4",
-        "news:c9a77856d3d382d0988ad751"
+        "news:c9a77856d3d382d0988ad751",
+        "news:f002b7f6df24de72644ccbd0"
       ],
       "related_event_ids": [
         "news:00c503483783fa1ebca89065",
@@ -14116,6 +14122,7 @@
         "news:e8b9c46b6f7c20665052ca43",
         "news:ef47c301fe59e2bc758c8d16",
         "news:ef706e029e8f7f5b8b5edb8d",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c",
         "news:fe5411b39259748b1ff193c9"
@@ -14161,6 +14168,7 @@
         "news:e8b9c46b6f7c20665052ca43",
         "news:ef47c301fe59e2bc758c8d16",
         "news:ef706e029e8f7f5b8b5edb8d",
+        "news:f002b7f6df24de72644ccbd0",
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c",
         "news:fe5411b39259748b1ff193c9"
@@ -14439,7 +14447,8 @@
     "00-0041483": {
       "event_ids": [
         "news:36decc524754a7ec8a1338ab",
-        "news:6e1593161b729799330119f1"
+        "news:6e1593161b729799330119f1",
+        "news:f002b7f6df24de72644ccbd0"
       ],
       "name": "Eli Stowers",
       "nfl_team": "PHI",
@@ -14448,7 +14457,8 @@
         "news:36decc524754a7ec8a1338ab"
       ],
       "related_event_ids": [
-        "news:6e1593161b729799330119f1"
+        "news:6e1593161b729799330119f1",
+        "news:f002b7f6df24de72644ccbd0"
       ]
     },
     "00-0041489": {
