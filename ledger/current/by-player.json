@@ -9116,13 +9116,15 @@
         "news:5922f4673e0a05c7e72bcd6a",
         "news:861af8d722f1e28b50664228",
         "news:9c06100e5c0c3df4816f6df7",
-        "news:c6fcd8282640881e233c2014"
+        "news:c6fcd8282640881e233c2014",
+        "news:d92e1c558effaa9c34fbf8b3"
       ],
       "name": "Audric Estimé",
       "nfl_team": "MIN",
       "nflverse_id": "00-0039373",
       "primary_event_ids": [
-        "news:12a3ffcb3ac16f5f86bbb624"
+        "news:12a3ffcb3ac16f5f86bbb624",
+        "news:d92e1c558effaa9c34fbf8b3"
       ],
       "related_event_ids": [
         "news:29091d427ea5992e62fc43dc",
