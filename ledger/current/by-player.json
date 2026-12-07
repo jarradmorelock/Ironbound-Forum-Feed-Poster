@@ -5832,6 +5832,7 @@
         "news:d348a973539ed4794a253993",
         "news:d3af947a78d7bb1ff36cf86e",
         "news:e125a604048ebb63c1481fc8",
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca",
         "news:fdb76c7cc006322288f24f91"
       ],
@@ -5845,6 +5846,7 @@
         "news:7f2d6c5b0689fb6bff3419ff",
         "news:9e71b9b5babd40f1a8aca101",
         "news:e125a604048ebb63c1481fc8",
+        "news:f715918b676584bc7618cc53",
         "news:fdb76c7cc006322288f24f91"
       ],
       "related_event_ids": [
@@ -5861,6 +5863,7 @@
     },
     "00-0037267": {
       "event_ids": [
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Jerome Ford",
@@ -5868,6 +5871,7 @@
       "nflverse_id": "00-0037267",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ]
     },
@@ -7031,6 +7035,7 @@
     },
     "00-0038397": {
       "event_ids": [
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Evan Hull",
@@ -7038,6 +7043,7 @@
       "nflverse_id": "00-0038397",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ]
     },
@@ -8796,6 +8802,7 @@
         "news:50d0e3e8aa107e13496a951d",
         "news:62355e32a3ca2780d16ddf2c",
         "news:aa815059a60cb1ed57c3fd52",
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Willie Tyler",
@@ -8809,6 +8816,7 @@
         "news:50d0e3e8aa107e13496a951d",
         "news:62355e32a3ca2780d16ddf2c",
         "news:aa815059a60cb1ed57c3fd52",
+        "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ]
     },
@@ -10263,6 +10271,7 @@
         "news:f1e0cc7737d5182f048e1998",
         "news:f388f79969ad54328f06b040",
         "news:f4771cf58343f850afc76afb",
+        "news:f715918b676584bc7618cc53",
         "news:f7a7a0560699369fc20355ce",
         "news:f8611fb70a898178447c2c18",
         "news:f8e8e3976cdd0847a661fe4e",
@@ -10502,6 +10511,7 @@
         "news:f1e0cc7737d5182f048e1998",
         "news:f388f79969ad54328f06b040",
         "news:f4771cf58343f850afc76afb",
+        "news:f715918b676584bc7618cc53",
         "news:f7a7a0560699369fc20355ce",
         "news:f8611fb70a898178447c2c18",
         "news:f8e8e3976cdd0847a661fe4e",
