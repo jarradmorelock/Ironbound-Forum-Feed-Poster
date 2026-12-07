@@ -10161,6 +10161,7 @@
         "news:752e82ec9f204a38e36b4db6",
         "news:757cd80a3e651e721f110b16",
         "news:764186049292531c24cf982c",
+        "news:76425c77f1803d8b130dab7b",
         "news:77b1b416f55cbcb377515e5f",
         "news:7889f88bb18d838394b7a33e",
         "news:78fd5a25d392098d1a3f9dbd",
@@ -10401,6 +10402,7 @@
         "news:752e82ec9f204a38e36b4db6",
         "news:757cd80a3e651e721f110b16",
         "news:764186049292531c24cf982c",
+        "news:76425c77f1803d8b130dab7b",
         "news:77b1b416f55cbcb377515e5f",
         "news:7889f88bb18d838394b7a33e",
         "news:78fd5a25d392098d1a3f9dbd",
@@ -13875,6 +13877,7 @@
     "00-0041070": {
       "event_ids": [
         "news:26abdde5171014dfc5159e07",
+        "news:76425c77f1803d8b130dab7b",
         "news:83d617efa24a34fc6e66221d"
       ],
       "name": "Reggie Virgil",
@@ -13883,6 +13886,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:26abdde5171014dfc5159e07",
+        "news:76425c77f1803d8b130dab7b",
         "news:83d617efa24a34fc6e66221d"
       ]
     },
@@ -14294,13 +14298,15 @@
     "00-0041368": {
       "event_ids": [
         "news:26abdde5171014dfc5159e07",
-        "news:2a83b09d5e3c62f608369157"
+        "news:2a83b09d5e3c62f608369157",
+        "news:76425c77f1803d8b130dab7b"
       ],
       "name": "Harrison Wallace III",
       "nfl_team": "ARI",
       "nflverse_id": "00-0041368",
       "primary_event_ids": [
-        "news:2a83b09d5e3c62f608369157"
+        "news:2a83b09d5e3c62f608369157",
+        "news:76425c77f1803d8b130dab7b"
       ],
       "related_event_ids": [
         "news:26abdde5171014dfc5159e07"
