@@ -330,6 +330,7 @@
         "news:074d2c36e2cb4d4889b22677",
         "news:10b0ba6e7e859a7dc3ff2e17",
         "news:1442fdda41eca1c16c06fc3d",
+        "news:1533e5a565ecdee93171c572",
         "news:167e4084e2ee9adca6ab8874",
         "news:28b7361c13bd494daded084d",
         "news:295835421173cbeb80a5b1d4",
@@ -386,6 +387,7 @@
         "news:074d2c36e2cb4d4889b22677",
         "news:10b0ba6e7e859a7dc3ff2e17",
         "news:1442fdda41eca1c16c06fc3d",
+        "news:1533e5a565ecdee93171c572",
         "news:167e4084e2ee9adca6ab8874",
         "news:28b7361c13bd494daded084d",
         "news:295835421173cbeb80a5b1d4",
@@ -4478,6 +4480,7 @@
     },
     "00-0036554": {
       "event_ids": [
+        "news:1533e5a565ecdee93171c572",
         "news:4663ba36d2455ae5cd0ef638",
         "news:4e279ea65b9630a86016748f",
         "news:50abf7f2a55655511461741a",
@@ -4504,6 +4507,7 @@
         "news:cff62e62a44e8ebd20b1fade"
       ],
       "related_event_ids": [
+        "news:1533e5a565ecdee93171c572",
         "news:4663ba36d2455ae5cd0ef638",
         "news:aed804b10c32b2a1075ec7ad",
         "news:d5051843b8dab93714386be4"
@@ -7586,12 +7590,15 @@
     },
     "00-0038618": {
       "event_ids": [
+        "news:1533e5a565ecdee93171c572",
         "news:aed804b10c32b2a1075ec7ad"
       ],
       "name": "Xavier Hutchinson",
       "nfl_team": "HOU",
       "nflverse_id": "00-0038618",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:1533e5a565ecdee93171c572"
+      ],
       "related_event_ids": [
         "news:aed804b10c32b2a1075ec7ad"
       ]
