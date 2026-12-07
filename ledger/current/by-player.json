@@ -3508,6 +3508,7 @@
     },
     "00-0035719": {
       "event_ids": [
+        "news:0732981cbc9e6f4762b3f0cc",
         "news:1c23398206333231d3b433fa",
         "news:1cf7a81bbec62d31aa5ad6cb",
         "news:203d67698f81c51d890cc342",
@@ -3532,6 +3533,7 @@
       "nfl_team": "SF",
       "nflverse_id": "00-0035719",
       "primary_event_ids": [
+        "news:0732981cbc9e6f4762b3f0cc",
         "news:1c23398206333231d3b433fa",
         "news:1cf7a81bbec62d31aa5ad6cb",
         "news:203d67698f81c51d890cc342",
