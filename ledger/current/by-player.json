@@ -4173,7 +4173,8 @@
         "news:8e492c65108b16f5c9bf86c9",
         "news:a7ca817be021b29a5685bf14",
         "news:af630c324c9a8c9bce55d13c",
-        "news:b936433a1f06c2c416bd5986"
+        "news:b936433a1f06c2c416bd5986",
+        "news:ebb20a7e7f287717218a2e20"
       ],
       "name": "Jerry Jeudy",
       "nfl_team": "CLE",
@@ -4187,7 +4188,8 @@
       "related_event_ids": [
         "news:0230ede58f08ec745722fd04",
         "news:af630c324c9a8c9bce55d13c",
-        "news:b936433a1f06c2c416bd5986"
+        "news:b936433a1f06c2c416bd5986",
+        "news:ebb20a7e7f287717218a2e20"
       ]
     },
     "00-0036410": {
@@ -12263,7 +12265,8 @@
         "news:b936433a1f06c2c416bd5986",
         "news:bd3e52586f63f7c9c73f7842",
         "news:c3a76898753d48a25d69bd8a",
-        "news:e1400b84108ea415cddb62d7"
+        "news:e1400b84108ea415cddb62d7",
+        "news:ebb20a7e7f287717218a2e20"
       ],
       "name": "Harold Fannin Jr.",
       "nfl_team": "CLE",
@@ -12287,7 +12290,8 @@
         "news:af630c324c9a8c9bce55d13c",
         "news:b936433a1f06c2c416bd5986",
         "news:c3a76898753d48a25d69bd8a",
-        "news:e1400b84108ea415cddb62d7"
+        "news:e1400b84108ea415cddb62d7",
+        "news:ebb20a7e7f287717218a2e20"
       ]
     },
     "00-0040666": {
@@ -12377,7 +12381,8 @@
         "news:822d7b9ccd0f3a382e2d513e",
         "news:ace47377e9c3ff0d3d929378",
         "news:ae7f25842ffae8a3caec79cc",
-        "news:eaddfafcdc2b124b1c42ed9b"
+        "news:eaddfafcdc2b124b1c42ed9b",
+        "news:ebb20a7e7f287717218a2e20"
       ],
       "name": "Shedeur Sanders",
       "nfl_team": "CLE",
@@ -12385,7 +12390,8 @@
       "primary_event_ids": [
         "news:ace47377e9c3ff0d3d929378",
         "news:ae7f25842ffae8a3caec79cc",
-        "news:eaddfafcdc2b124b1c42ed9b"
+        "news:eaddfafcdc2b124b1c42ed9b",
+        "news:ebb20a7e7f287717218a2e20"
       ],
       "related_event_ids": [
         "news:822d7b9ccd0f3a382e2d513e"
@@ -14547,7 +14553,8 @@
         "news:adff84919e2d6e7c12cf90a2",
         "news:aea9bd0712a988af36a7833b",
         "news:af630c324c9a8c9bce55d13c",
-        "news:e1400b84108ea415cddb62d7"
+        "news:e1400b84108ea415cddb62d7",
+        "news:ebb20a7e7f287717218a2e20"
       ],
       "name": "KC Concepcion",
       "nfl_team": "CLE",
@@ -14565,7 +14572,8 @@
       "related_event_ids": [
         "news:29baa24e1d8c95b15ec7a90f",
         "news:af630c324c9a8c9bce55d13c",
-        "news:e1400b84108ea415cddb62d7"
+        "news:e1400b84108ea415cddb62d7",
+        "news:ebb20a7e7f287717218a2e20"
       ]
     },
     "00-0041550": {
