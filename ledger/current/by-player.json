@@ -4161,6 +4161,7 @@
     },
     "00-0036358": {
       "event_ids": [
+        "news:07ae052a4bb21e139681516a",
         "news:0e2cc388ed240e323e147049",
         "news:175001c51902cb5ddf881422",
         "news:3b2627c868a5346a9c04eef6",
@@ -4179,6 +4180,7 @@
       "nfl_team": "DAL",
       "nflverse_id": "00-0036358",
       "primary_event_ids": [
+        "news:07ae052a4bb21e139681516a",
         "news:0e2cc388ed240e323e147049",
         "news:3b2627c868a5346a9c04eef6",
         "news:4e6c7dc94cb060a531f26e08",
