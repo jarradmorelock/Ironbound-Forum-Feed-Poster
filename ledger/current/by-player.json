@@ -9945,6 +9945,7 @@
     },
     "00-0039793": {
       "event_ids": [
+        "news:08a46b3db1cd55aaaca6e0f3",
         "news:84caab201fe7e7a5274c010d",
         "news:9430870e9a2c9f307feccdd5"
       ],
@@ -9952,6 +9953,7 @@
       "nfl_team": "SEA",
       "nflverse_id": "00-0039793",
       "primary_event_ids": [
+        "news:08a46b3db1cd55aaaca6e0f3",
         "news:84caab201fe7e7a5274c010d"
       ],
       "related_event_ids": [
@@ -10085,6 +10087,7 @@
         "news:0326676592c5f57f837b769b",
         "news:03c3a62cab4d3b425f7fe2f4",
         "news:05d2242f6dc710bd851e477a",
+        "news:08a46b3db1cd55aaaca6e0f3",
         "news:08b873cffdc103eafe1e34b3",
         "news:0a8b7e20cfad00354a35c828",
         "news:0d6cc835d0cd057907ddbde6",
@@ -10326,6 +10329,7 @@
         "news:0326676592c5f57f837b769b",
         "news:03c3a62cab4d3b425f7fe2f4",
         "news:05d2242f6dc710bd851e477a",
+        "news:08a46b3db1cd55aaaca6e0f3",
         "news:08b873cffdc103eafe1e34b3",
         "news:0a8b7e20cfad00354a35c828",
         "news:0d6cc835d0cd057907ddbde6",
