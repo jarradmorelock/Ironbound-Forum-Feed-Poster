@@ -2994,6 +2994,18 @@
         "news:ffd5d01a9aa25669f6b14fea"
       ]
     },
+    "00-0035272": {
+      "event_ids": [
+        "news:16c30b817ffbe9cc836ae749"
+      ],
+      "name": "Andrew Van Ginkel",
+      "nfl_team": "MIN",
+      "nflverse_id": "00-0035272",
+      "primary_event_ids": [
+        "news:16c30b817ffbe9cc836ae749"
+      ],
+      "related_event_ids": []
+    },
     "00-0035276": {
       "event_ids": [
         "news:d2e36a547f55ad080dea8909"
