@@ -176,6 +176,7 @@
         "news:1f0b1db6741d18753db6617e",
         "news:32a290545f5b14bb06086c2b",
         "news:44284b0e1ed23c8351ea193b",
+        "news:48b0696cbe9186619ca8605b",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
@@ -203,6 +204,7 @@
         "news:1f0b1db6741d18753db6617e",
         "news:32a290545f5b14bb06086c2b",
         "news:44284b0e1ed23c8351ea193b",
+        "news:48b0696cbe9186619ca8605b",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
@@ -3330,6 +3332,7 @@
         "news:1f0b1db6741d18753db6617e",
         "news:234bc5e2e39bcd4ce34da9d7",
         "news:32a290545f5b14bb06086c2b",
+        "news:48b0696cbe9186619ca8605b",
         "news:5206e36183dff6a2a35aa4bf",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:89cdc9dd54fb98692f66730a",
@@ -3352,6 +3355,7 @@
         "news:0d24c1ab3f3574ed330679e5",
         "news:1f0b1db6741d18753db6617e",
         "news:234bc5e2e39bcd4ce34da9d7",
+        "news:48b0696cbe9186619ca8605b",
         "news:5206e36183dff6a2a35aa4bf",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:a0b1379e7e9003a6db5eaa7a",
@@ -6407,6 +6411,7 @@
         "news:43c436dfcde185b110e7c82a",
         "news:4663ba36d2455ae5cd0ef638",
         "news:47d9cc7dacbbd2f6a6daa938",
+        "news:48b0696cbe9186619ca8605b",
         "news:4a16f9f22c858c2aa591ae27",
         "news:504a1ced2f08d075810baa07",
         "news:58ec4b86c43a17895652584e",
@@ -6480,6 +6485,7 @@
         "news:42fea96aec0ef8c40624ecca",
         "news:4663ba36d2455ae5cd0ef638",
         "news:47d9cc7dacbbd2f6a6daa938",
+        "news:48b0696cbe9186619ca8605b",
         "news:4a16f9f22c858c2aa591ae27",
         "news:504a1ced2f08d075810baa07",
         "news:58ec4b86c43a17895652584e",
@@ -10167,6 +10173,7 @@
         "news:4755ba865f3f37b4029823b7",
         "news:47cc370926b0858638e5673b",
         "news:4842cedec233a1ee1c2771bb",
+        "news:48b0696cbe9186619ca8605b",
         "news:4983010885eb85148c22bf3d",
         "news:4a2582646e258808bc23ed32",
         "news:4b156278bae1b2088e8905d9",
@@ -10410,6 +10417,7 @@
         "news:4755ba865f3f37b4029823b7",
         "news:47cc370926b0858638e5673b",
         "news:4842cedec233a1ee1c2771bb",
+        "news:48b0696cbe9186619ca8605b",
         "news:4983010885eb85148c22bf3d",
         "news:4a2582646e258808bc23ed32",
         "news:4b156278bae1b2088e8905d9",
@@ -12306,6 +12314,7 @@
         "news:1f0b1db6741d18753db6617e",
         "news:32a290545f5b14bb06086c2b",
         "news:42296e81db7158c068c224e2",
+        "news:48b0696cbe9186619ca8605b",
         "news:49f0f728239819d82ab34781",
         "news:4be2a9886e11f03368698c51",
         "news:4ef5c77f9830f2656c79cc32",
@@ -12347,6 +12356,7 @@
       "related_event_ids": [
         "news:1f0b1db6741d18753db6617e",
         "news:42296e81db7158c068c224e2",
+        "news:48b0696cbe9186619ca8605b",
         "news:49f0f728239819d82ab34781",
         "news:4be2a9886e11f03368698c51",
         "news:4ef5c77f9830f2656c79cc32",
@@ -13455,14 +13465,16 @@
     },
     "00-0040971": {
       "event_ids": [
-        "news:08b873cffdc103eafe1e34b3"
+        "news:08b873cffdc103eafe1e34b3",
+        "news:48b0696cbe9186619ca8605b"
       ],
       "name": "Devean Deal",
       "nfl_team": "LAR",
       "nflverse_id": "00-0040971",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:08b873cffdc103eafe1e34b3"
+        "news:08b873cffdc103eafe1e34b3",
+        "news:48b0696cbe9186619ca8605b"
       ]
     },
     "00-0040981": {
