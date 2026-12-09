@@ -10685,6 +10685,7 @@
     },
     "00-0039851": {
       "event_ids": [
+        "news:0bae7a2cb8b11e55af2c1b68",
         "news:10b0ba6e7e859a7dc3ff2e17",
         "news:1a0c300385239ae0c89f08e2",
         "news:27d22d989779e3c7ff9074d0",
@@ -10704,6 +10705,7 @@
       "nfl_team": "NE",
       "nflverse_id": "00-0039851",
       "primary_event_ids": [
+        "news:0bae7a2cb8b11e55af2c1b68",
         "news:1a0c300385239ae0c89f08e2",
         "news:27d22d989779e3c7ff9074d0",
         "news:4414680b44c6bcfea04e8799",
