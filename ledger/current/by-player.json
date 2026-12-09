@@ -7729,6 +7729,7 @@
         "news:7943055159e1ad23f6c8a74a",
         "news:8aa5bb784751431617a76083",
         "news:8c80c3c8b7d563afcf71c52b",
+        "news:aa8129a41f6b8e17dfff233a",
         "news:bfb1f5c636dad88eb8197c89",
         "news:d19d735f7ed1849b94fbf903",
         "news:decc826870d176be0392f4d4",
@@ -7738,6 +7739,7 @@
       "nfl_team": "NE",
       "nflverse_id": "00-0038621",
       "primary_event_ids": [
+        "news:aa8129a41f6b8e17dfff233a",
         "news:bfb1f5c636dad88eb8197c89",
         "news:d19d735f7ed1849b94fbf903"
       ],
