@@ -14118,6 +14118,7 @@
         "news:57a6f9bb324339bfb3af60d7",
         "news:8caaa09c2e67b5443e95b9c5",
         "news:bc80943a23b2022ff233ded4",
+        "news:c1c7c016ecafaf0c88d9a762",
         "news:c935723d18fc114b33f4716e",
         "news:d3f0286d1b18bdd6fcadb4c5"
       ],
@@ -14126,6 +14127,7 @@
       "nflverse_id": "00-0041125",
       "primary_event_ids": [
         "news:57a6f9bb324339bfb3af60d7",
+        "news:c1c7c016ecafaf0c88d9a762",
         "news:d3f0286d1b18bdd6fcadb4c5"
       ],
       "related_event_ids": [
