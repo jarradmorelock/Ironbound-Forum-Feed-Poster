@@ -2122,7 +2122,8 @@
         "news:8475a4043635d99cbdd0c6f0",
         "news:9b95f4f13afa501db06b4b02",
         "news:ba38911b0ee4c1d0ac4a7cd7",
-        "news:e352a9cee9b66698520a39dd"
+        "news:e352a9cee9b66698520a39dd",
+        "news:f63889c1ae937ab4853bed19"
       ],
       "name": "Dallas Goedert",
       "nfl_team": "PHI",
@@ -2140,7 +2141,8 @@
         "news:8475a4043635d99cbdd0c6f0",
         "news:9b95f4f13afa501db06b4b02",
         "news:ba38911b0ee4c1d0ac4a7cd7",
-        "news:e352a9cee9b66698520a39dd"
+        "news:e352a9cee9b66698520a39dd",
+        "news:f63889c1ae937ab4853bed19"
       ],
       "related_event_ids": [
         "news:536395cc5c2f30b9af7087fd",
@@ -4406,6 +4408,7 @@
         "news:d62b03ca13773a4f85a99fa3",
         "news:e2a7341774ab6f106f174459",
         "news:e64dcb5a5997838f7c452f8b",
+        "news:f63889c1ae937ab4853bed19",
         "news:f79f806f40724bb9e5a592ee"
       ],
       "name": "DeeJay Dallas",
@@ -4448,6 +4451,7 @@
         "news:d62b03ca13773a4f85a99fa3",
         "news:e2a7341774ab6f106f174459",
         "news:e64dcb5a5997838f7c452f8b",
+        "news:f63889c1ae937ab4853bed19",
         "news:f79f806f40724bb9e5a592ee"
       ]
     },
@@ -14593,7 +14597,8 @@
       "event_ids": [
         "news:36decc524754a7ec8a1338ab",
         "news:6e1593161b729799330119f1",
-        "news:f002b7f6df24de72644ccbd0"
+        "news:f002b7f6df24de72644ccbd0",
+        "news:f63889c1ae937ab4853bed19"
       ],
       "name": "Eli Stowers",
       "nfl_team": "PHI",
@@ -14603,7 +14608,8 @@
       ],
       "related_event_ids": [
         "news:6e1593161b729799330119f1",
-        "news:f002b7f6df24de72644ccbd0"
+        "news:f002b7f6df24de72644ccbd0",
+        "news:f63889c1ae937ab4853bed19"
       ]
     },
     "00-0041489": {
