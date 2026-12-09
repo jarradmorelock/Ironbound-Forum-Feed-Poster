@@ -8127,6 +8127,7 @@
     },
     "00-0038994": {
       "event_ids": [
+        "news:0435af16a7a4f42ff7488566",
         "news:191425d6c243690297d03a6d",
         "news:1e0a548b9d0c28f826e5c8f1",
         "news:2683d461c2bc57d4335cb663",
@@ -8150,6 +8151,7 @@
       "nfl_team": "MIN",
       "nflverse_id": "00-0038994",
       "primary_event_ids": [
+        "news:0435af16a7a4f42ff7488566",
         "news:191425d6c243690297d03a6d",
         "news:1e0a548b9d0c28f826e5c8f1",
         "news:2683d461c2bc57d4335cb663",
