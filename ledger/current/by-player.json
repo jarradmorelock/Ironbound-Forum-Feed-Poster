@@ -1101,6 +1101,7 @@
         "news:aed804b10c32b2a1075ec7ad",
         "news:b3f2e0cfb9398aaf9a813154",
         "news:bb80700d7240c9391b0b35de",
+        "news:bbcea23fc1b69398021477aa",
         "news:bc80943a23b2022ff233ded4",
         "news:cb54c29e7a6316b028ee327e",
         "news:d307a1b1b0372233bafbc380",
@@ -1159,6 +1160,7 @@
         "news:aed804b10c32b2a1075ec7ad",
         "news:b3f2e0cfb9398aaf9a813154",
         "news:bb80700d7240c9391b0b35de",
+        "news:bbcea23fc1b69398021477aa",
         "news:bc80943a23b2022ff233ded4",
         "news:cb54c29e7a6316b028ee327e",
         "news:d307a1b1b0372233bafbc380",
@@ -9200,6 +9202,7 @@
         "news:b8f091131c65b6be254ee9b5",
         "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
+        "news:bbcea23fc1b69398021477aa",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c848823913adb46ab578bd2d",
         "news:c8c5d4a207b5100fe87b5c1f",
@@ -9303,6 +9306,7 @@
         "news:b8f091131c65b6be254ee9b5",
         "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
+        "news:bbcea23fc1b69398021477aa",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c848823913adb46ab578bd2d",
         "news:c8c5d4a207b5100fe87b5c1f",
@@ -10767,6 +10771,7 @@
         "news:801af026e66392258740e0e0",
         "news:8b7cba3b703c77e2ca9e62c8",
         "news:a64d0c17b4c0852756674b74",
+        "news:bbcea23fc1b69398021477aa",
         "news:c50f1bac7b008b7223c89a18",
         "news:dd6641bd87f31f873c20a3b5",
         "news:e4565d8d56dfc35a70c7c07f"
@@ -10784,6 +10789,7 @@
         "news:6bd1d680376dddbb910484f6",
         "news:8b7cba3b703c77e2ca9e62c8",
         "news:a64d0c17b4c0852756674b74",
+        "news:bbcea23fc1b69398021477aa",
         "news:dd6641bd87f31f873c20a3b5"
       ]
     },
@@ -11814,6 +11820,7 @@
         "news:a64d0c17b4c0852756674b74",
         "news:b0a4a7cfb8f9deaa17b791a0",
         "news:b8d08f51261a0161c5e464e7",
+        "news:bbcea23fc1b69398021477aa",
         "news:dd6641bd87f31f873c20a3b5",
         "news:e4565d8d56dfc35a70c7c07f"
       ],
@@ -11833,6 +11840,7 @@
         "news:a64d0c17b4c0852756674b74",
         "news:b0a4a7cfb8f9deaa17b791a0",
         "news:b8d08f51261a0161c5e464e7",
+        "news:bbcea23fc1b69398021477aa",
         "news:dd6641bd87f31f873c20a3b5"
       ],
       "related_event_ids": [
@@ -14055,7 +14063,8 @@
     "00-0041096": {
       "event_ids": [
         "news:15436cfd15b2f098cbf4e1e3",
-        "news:ac348e7833a5f1cdbf04dd60"
+        "news:ac348e7833a5f1cdbf04dd60",
+        "news:bbcea23fc1b69398021477aa"
       ],
       "name": "Kaytron Allen",
       "nfl_team": "WAS",
@@ -14064,7 +14073,9 @@
         "news:15436cfd15b2f098cbf4e1e3",
         "news:ac348e7833a5f1cdbf04dd60"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:bbcea23fc1b69398021477aa"
+      ]
     },
     "00-0041099": {
       "event_ids": [
