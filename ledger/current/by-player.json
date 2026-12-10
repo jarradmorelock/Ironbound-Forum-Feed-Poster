@@ -177,6 +177,7 @@
         "news:32a290545f5b14bb06086c2b",
         "news:44284b0e1ed23c8351ea193b",
         "news:48b0696cbe9186619ca8605b",
+        "news:50b340c1ec1766159c412092",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
@@ -205,6 +206,7 @@
         "news:32a290545f5b14bb06086c2b",
         "news:44284b0e1ed23c8351ea193b",
         "news:48b0696cbe9186619ca8605b",
+        "news:50b340c1ec1766159c412092",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
@@ -9803,6 +9805,18 @@
         "news:34bcd4692d8ebbd77745b30b"
       ]
     },
+    "00-0039633": {
+      "event_ids": [
+        "news:50b340c1ec1766159c412092"
+      ],
+      "name": "Rocky Lombardi",
+      "nfl_team": "CIN",
+      "nflverse_id": "00-0039633",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:50b340c1ec1766159c412092"
+      ]
+    },
     "00-0039652": {
       "event_ids": [
         "news:93ed49c887b1d6a91bc51f12",
@@ -13742,6 +13756,7 @@
     },
     "00-0041035": {
       "event_ids": [
+        "news:50b340c1ec1766159c412092",
         "news:98054b2e4f8d13b9c2096ff2",
         "news:ba56e2a518a4a9eb3a833687",
         "news:c45a0b43c4504133f91f61fb"
@@ -13750,6 +13765,7 @@
       "nfl_team": "SF",
       "nflverse_id": "00-0041035",
       "primary_event_ids": [
+        "news:50b340c1ec1766159c412092",
         "news:ba56e2a518a4a9eb3a833687",
         "news:c45a0b43c4504133f91f61fb"
       ],
