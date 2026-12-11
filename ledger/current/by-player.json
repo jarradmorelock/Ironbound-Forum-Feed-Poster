@@ -10461,6 +10461,7 @@
         "news:f66a646e85dfd5a2bb3a7887",
         "news:f715918b676584bc7618cc53",
         "news:f7a7a0560699369fc20355ce",
+        "news:f7f90f97c76807e006dbcc2f",
         "news:f8611fb70a898178447c2c18",
         "news:f8e8e3976cdd0847a661fe4e",
         "news:fa487a7c46e9de65537ee304",
@@ -10709,6 +10710,7 @@
         "news:f66a646e85dfd5a2bb3a7887",
         "news:f715918b676584bc7618cc53",
         "news:f7a7a0560699369fc20355ce",
+        "news:f7f90f97c76807e006dbcc2f",
         "news:f8611fb70a898178447c2c18",
         "news:f8e8e3976cdd0847a661fe4e",
         "news:fa487a7c46e9de65537ee304",
@@ -10876,7 +10878,8 @@
         "news:bbcea23fc1b69398021477aa",
         "news:c50f1bac7b008b7223c89a18",
         "news:dd6641bd87f31f873c20a3b5",
-        "news:e4565d8d56dfc35a70c7c07f"
+        "news:e4565d8d56dfc35a70c7c07f",
+        "news:f7f90f97c76807e006dbcc2f"
       ],
       "name": "Jaylen Wright",
       "nfl_team": "MIA",
@@ -10892,7 +10895,8 @@
         "news:8b7cba3b703c77e2ca9e62c8",
         "news:a64d0c17b4c0852756674b74",
         "news:bbcea23fc1b69398021477aa",
-        "news:dd6641bd87f31f873c20a3b5"
+        "news:dd6641bd87f31f873c20a3b5",
+        "news:f7f90f97c76807e006dbcc2f"
       ]
     },
     "00-0039875": {
@@ -11934,7 +11938,8 @@
         "news:b8d08f51261a0161c5e464e7",
         "news:bbcea23fc1b69398021477aa",
         "news:dd6641bd87f31f873c20a3b5",
-        "news:e4565d8d56dfc35a70c7c07f"
+        "news:e4565d8d56dfc35a70c7c07f",
+        "news:f7f90f97c76807e006dbcc2f"
       ],
       "name": "Ollie Gordon II",
       "nfl_team": "MIA",
@@ -11953,7 +11958,8 @@
         "news:b0a4a7cfb8f9deaa17b791a0",
         "news:b8d08f51261a0161c5e464e7",
         "news:bbcea23fc1b69398021477aa",
-        "news:dd6641bd87f31f873c20a3b5"
+        "news:dd6641bd87f31f873c20a3b5",
+        "news:f7f90f97c76807e006dbcc2f"
       ],
       "related_event_ids": [
         "news:1584a2ae09daf786a5443340",
@@ -14200,7 +14206,8 @@
       "event_ids": [
         "news:15436cfd15b2f098cbf4e1e3",
         "news:ac348e7833a5f1cdbf04dd60",
-        "news:bbcea23fc1b69398021477aa"
+        "news:bbcea23fc1b69398021477aa",
+        "news:f7f90f97c76807e006dbcc2f"
       ],
       "name": "Kaytron Allen",
       "nfl_team": "WAS",
@@ -14210,7 +14217,8 @@
         "news:ac348e7833a5f1cdbf04dd60"
       ],
       "related_event_ids": [
-        "news:bbcea23fc1b69398021477aa"
+        "news:bbcea23fc1b69398021477aa",
+        "news:f7f90f97c76807e006dbcc2f"
       ]
     },
     "00-0041099": {
