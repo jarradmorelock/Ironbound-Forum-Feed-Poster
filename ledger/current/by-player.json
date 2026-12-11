@@ -12920,12 +12920,15 @@
     },
     "00-0040691": {
       "event_ids": [
+        "news:6d106225b96061dab47ef2d7",
         "news:d573fd29419a4595a79fe5b4"
       ],
       "name": "Jaxson Dart",
       "nfl_team": "NYG",
       "nflverse_id": "00-0040691",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:6d106225b96061dab47ef2d7"
+      ],
       "related_event_ids": [
         "news:d573fd29419a4595a79fe5b4"
       ]
