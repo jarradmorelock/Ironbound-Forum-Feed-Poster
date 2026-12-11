@@ -1075,6 +1075,7 @@
         "news:0230ede58f08ec745722fd04",
         "news:08bc4fa7692c9a7c714915b7",
         "news:09d7b91c595a77da55ec5ef2",
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0ce6ef192700353addbc374b",
         "news:1afbd49a4c0e4b565d42f345",
         "news:1c3e5acf8a2436d834f6e1c4",
@@ -1135,6 +1136,7 @@
         "news:0230ede58f08ec745722fd04",
         "news:08bc4fa7692c9a7c714915b7",
         "news:09d7b91c595a77da55ec5ef2",
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0ce6ef192700353addbc374b",
         "news:1afbd49a4c0e4b565d42f345",
         "news:1c3e5acf8a2436d834f6e1c4",
@@ -7223,6 +7225,7 @@
     },
     "00-0038454": {
       "event_ids": [
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0e229213bea7ef0ae56120f6",
         "news:2da315ae0d3ede513a842d7a",
         "news:3ef07368afb10c3e787cfbaa",
@@ -7238,6 +7241,7 @@
         "news:2da315ae0d3ede513a842d7a"
       ],
       "related_event_ids": [
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0e229213bea7ef0ae56120f6",
         "news:3ef07368afb10c3e787cfbaa",
         "news:6694d21e8c9ec5386edb48a5",
@@ -9579,6 +9583,7 @@
     },
     "00-0039391": {
       "event_ids": [
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0e229213bea7ef0ae56120f6",
         "news:1673c2d74f7ac43585ef8269",
         "news:2da315ae0d3ede513a842d7a",
@@ -9591,6 +9596,7 @@
       "nfl_team": "LAC",
       "nflverse_id": "00-0039391",
       "primary_event_ids": [
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0e229213bea7ef0ae56120f6",
         "news:1673c2d74f7ac43585ef8269",
         "news:727ddfd86b4cb2dceff1fd3d"
@@ -12731,6 +12737,7 @@
       "event_ids": [
         "news:06e37d4c8ae81d31817f89ae",
         "news:0887527b9f2b9cfeeab40979",
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0e229213bea7ef0ae56120f6",
         "news:170473bf87be9ac40afc28e0",
         "news:3ef07368afb10c3e787cfbaa",
@@ -12759,6 +12766,7 @@
         "news:e70bac08437671eb546d2cba"
       ],
       "related_event_ids": [
+        "news:0b8c0bffa6dfe8c668de9451",
         "news:0e229213bea7ef0ae56120f6",
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:759dac8b62bec249b282836e"
