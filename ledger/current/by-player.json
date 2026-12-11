@@ -5535,7 +5535,8 @@
         "news:5f76cdc0e43a46092fa6372f",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
-        "news:f0c2e7a30cf11e9caaea957e"
+        "news:f0c2e7a30cf11e9caaea957e",
+        "news:fb455b78dea45e386fb99769"
       ],
       "name": "Isiah Pacheco",
       "nfl_team": "DET",
@@ -5547,7 +5548,8 @@
       ],
       "related_event_ids": [
         "news:0fbecc0a694d130758f1055f",
-        "news:5f76cdc0e43a46092fa6372f"
+        "news:5f76cdc0e43a46092fa6372f",
+        "news:fb455b78dea45e386fb99769"
       ]
     },
     "00-0037203": {
@@ -8645,7 +8647,8 @@
         "news:e5ec0cd1a1ff3a3ddf3fefef",
         "news:efc82d59d7a1a24b91311e9a",
         "news:f01041a20cfacb8cb63baa94",
-        "news:f443629cb54c37c9cd804397"
+        "news:f443629cb54c37c9cd804397",
+        "news:fb455b78dea45e386fb99769"
       ],
       "name": "Jahmyr Gibbs",
       "nfl_team": "DET",
@@ -8677,7 +8680,8 @@
         "news:0548473fd871bf5c5876fca8",
         "news:80ddf9973f6b3343c20048fc",
         "news:983860dc2d9a22d879f81b90",
-        "news:abc06edd48cbeaa571c0bbb7"
+        "news:abc06edd48cbeaa571c0bbb7",
+        "news:fb455b78dea45e386fb99769"
       ]
     },
     "00-0039147": {
@@ -9188,12 +9192,15 @@
         "news:5f76cdc0e43a46092fa6372f",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
-        "news:dc71efe4e3e68b149f170b83"
+        "news:dc71efe4e3e68b149f170b83",
+        "news:fb455b78dea45e386fb99769"
       ],
       "name": "Sione Vaki",
       "nfl_team": "DET",
       "nflverse_id": "00-0039364",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:fb455b78dea45e386fb99769"
+      ],
       "related_event_ids": [
         "news:0241d79d697dfc845320b27e",
         "news:5f76cdc0e43a46092fa6372f",
