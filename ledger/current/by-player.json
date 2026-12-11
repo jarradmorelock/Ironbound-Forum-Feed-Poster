@@ -4093,6 +4093,7 @@
     },
     "00-0036322": {
       "event_ids": [
+        "news:002ecd82cba6bcf80893a9c7",
         "news:0f79d4d82343b5c5109a524b",
         "news:1e0a548b9d0c28f826e5c8f1",
         "news:2683d461c2bc57d4335cb663",
@@ -4116,6 +4117,7 @@
       "nfl_team": "MIN",
       "nflverse_id": "00-0036322",
       "primary_event_ids": [
+        "news:002ecd82cba6bcf80893a9c7",
         "news:3981e3d5a400199aa4d7aaa9",
         "news:3981fee372f153ad1b1595f8",
         "news:48db2a78679616083a10bce3",
@@ -14072,6 +14074,7 @@
     },
     "00-0041075": {
       "event_ids": [
+        "news:002ecd82cba6bcf80893a9c7",
         "news:0f79d4d82343b5c5109a524b",
         "news:1e0a548b9d0c28f826e5c8f1",
         "news:2683d461c2bc57d4335cb663",
@@ -14096,6 +14099,7 @@
       "nflverse_id": "00-0041075",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:002ecd82cba6bcf80893a9c7",
         "news:0f79d4d82343b5c5109a524b",
         "news:1e0a548b9d0c28f826e5c8f1",
         "news:2683d461c2bc57d4335cb663",
