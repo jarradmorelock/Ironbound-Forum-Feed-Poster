@@ -4048,7 +4048,8 @@
         "news:9eb57c758e1284eb3228b89a",
         "news:a828c941f84db1c8a56bdc03",
         "news:ab538bb9e0256b6932cbfa10",
-        "news:b0049374b66a2d3d9a42519e"
+        "news:b0049374b66a2d3d9a42519e",
+        "news:f66a646e85dfd5a2bb3a7887"
       ],
       "name": "D'Andre Swift",
       "nfl_team": "CHI",
@@ -4059,7 +4060,8 @@
         "news:745068f377c14cc2789d3e76",
         "news:9eb57c758e1284eb3228b89a",
         "news:a828c941f84db1c8a56bdc03",
-        "news:b0049374b66a2d3d9a42519e"
+        "news:b0049374b66a2d3d9a42519e",
+        "news:f66a646e85dfd5a2bb3a7887"
       ],
       "related_event_ids": [
         "news:2be2dcb15dafc9c0499df221",
@@ -10429,6 +10431,7 @@
         "news:f1e0cc7737d5182f048e1998",
         "news:f388f79969ad54328f06b040",
         "news:f4771cf58343f850afc76afb",
+        "news:f66a646e85dfd5a2bb3a7887",
         "news:f715918b676584bc7618cc53",
         "news:f7a7a0560699369fc20355ce",
         "news:f8611fb70a898178447c2c18",
@@ -10673,6 +10676,7 @@
         "news:f1e0cc7737d5182f048e1998",
         "news:f388f79969ad54328f06b040",
         "news:f4771cf58343f850afc76afb",
+        "news:f66a646e85dfd5a2bb3a7887",
         "news:f715918b676584bc7618cc53",
         "news:f7a7a0560699369fc20355ce",
         "news:f8611fb70a898178447c2c18",
@@ -11968,7 +11972,8 @@
         "news:ab538bb9e0256b6932cbfa10",
         "news:d2d8001f1be204f1d6f83d62",
         "news:d5ad702726b68238c7536749",
-        "news:d8b6331c93cfd902c116075b"
+        "news:d8b6331c93cfd902c116075b",
+        "news:f66a646e85dfd5a2bb3a7887"
       ],
       "name": "Kyle Monangai",
       "nfl_team": "CHI",
@@ -11991,7 +11996,8 @@
       ],
       "related_event_ids": [
         "news:322740cd8ad79ba067ae6dea",
-        "news:a828c941f84db1c8a56bdc03"
+        "news:a828c941f84db1c8a56bdc03",
+        "news:f66a646e85dfd5a2bb3a7887"
       ]
     },
     "00-0040237": {
@@ -14578,6 +14584,7 @@
         "news:b2a4f8b35d2e46ccee61a16a",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
+        "news:f66a646e85dfd5a2bb3a7887",
         "news:fe90082e9170c4da8f585130"
       ],
       "name": "Larry Worth",
@@ -14593,6 +14600,7 @@
         "news:b2a4f8b35d2e46ccee61a16a",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
+        "news:f66a646e85dfd5a2bb3a7887",
         "news:fe90082e9170c4da8f585130"
       ]
     },
