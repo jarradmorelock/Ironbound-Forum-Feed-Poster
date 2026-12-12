@@ -3802,6 +3802,7 @@
     "00-0036158": {
       "event_ids": [
         "news:13fe5bd5f1f2bcb8707fbc8a",
+        "news:2f49629729d65ec0590f5901",
         "news:72c0a29a900371b420f0e607",
         "news:789a1e4be877973a35fc79f1",
         "news:815136a408d88fd1c5b66063",
@@ -3816,6 +3817,7 @@
       "nfl_team": "DEN",
       "nflverse_id": "00-0036158",
       "primary_event_ids": [
+        "news:2f49629729d65ec0590f5901",
         "news:72c0a29a900371b420f0e607",
         "news:789a1e4be877973a35fc79f1",
         "news:815136a408d88fd1c5b66063",
@@ -14375,6 +14377,7 @@
         "news:19a60cd7972d7ec3cd95c9da",
         "news:1bbd8d1849fb03e2b3b56e06",
         "news:1e98b72ae12b7f7046b7372a",
+        "news:2f49629729d65ec0590f5901",
         "news:3182bf292805c57c6b992e1c",
         "news:375cfdc40d592b1472bbb160",
         "news:445d4ae17540210d728b4e00",
@@ -14396,6 +14399,7 @@
         "news:19a60cd7972d7ec3cd95c9da",
         "news:1bbd8d1849fb03e2b3b56e06",
         "news:1e98b72ae12b7f7046b7372a",
+        "news:2f49629729d65ec0590f5901",
         "news:3182bf292805c57c6b992e1c",
         "news:375cfdc40d592b1472bbb160",
         "news:445d4ae17540210d728b4e00",
