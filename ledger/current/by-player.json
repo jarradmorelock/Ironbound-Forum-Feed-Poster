@@ -5508,13 +5508,15 @@
         "news:46be7615e447d9b7e700b6c5",
         "news:90014f38488688f462774c0f",
         "news:93f38174e7d6885f96ed1064",
-        "news:e4937fe20d6150579bcafd69"
+        "news:e4937fe20d6150579bcafd69",
+        "news:e4fb3fc81002850dc698b9ba"
       ],
       "name": "Tommy Tremble",
       "nfl_team": "CAR",
       "nflverse_id": "00-0037005",
       "primary_event_ids": [
-        "news:e4937fe20d6150579bcafd69"
+        "news:e4937fe20d6150579bcafd69",
+        "news:e4fb3fc81002850dc698b9ba"
       ],
       "related_event_ids": [
         "news:3b4168d9034b1de5ba78d40a",
