@@ -927,14 +927,16 @@
     },
     "00-0032104": {
       "event_ids": [
-        "news:b8dc483d368b301a3bf5425a"
+        "news:b8dc483d368b301a3bf5425a",
+        "news:d6ae3f2e5da86eb2507a9f2c"
       ],
       "name": "Ameer Abdullah",
       "nfl_team": "JAX",
       "nflverse_id": "00-0032104",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:b8dc483d368b301a3bf5425a"
+        "news:b8dc483d368b301a3bf5425a",
+        "news:d6ae3f2e5da86eb2507a9f2c"
       ]
     },
     "00-0032268": {
@@ -3815,6 +3817,7 @@
         "news:8e1c21ea36a33d520d6416cb",
         "news:a2c1246e1acc3b0c7fe8b334",
         "news:c8754452636392d432b83335",
+        "news:d6ae3f2e5da86eb2507a9f2c",
         "news:dd230fa4b16e330e88063a21",
         "news:e2e2eedaadec1189f4206dd7",
         "news:fb096bbbe23c01ab5a79605e"
@@ -3835,6 +3838,7 @@
         "news:13fe5bd5f1f2bcb8707fbc8a",
         "news:a2c1246e1acc3b0c7fe8b334",
         "news:c8754452636392d432b83335",
+        "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e2e2eedaadec1189f4206dd7"
       ]
     },
@@ -7774,7 +7778,8 @@
         "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
-        "news:c79a0fcbb0dd03d5d0228152"
+        "news:c79a0fcbb0dd03d5d0228152",
+        "news:d6ae3f2e5da86eb2507a9f2c"
       ],
       "name": "Chris Rodriguez Jr.",
       "nfl_team": "JAX",
@@ -7794,7 +7799,8 @@
         "news:ae56118512ac797385029f32",
         "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
-        "news:ba18a8b626e2b4493b62e600"
+        "news:ba18a8b626e2b4493b62e600",
+        "news:d6ae3f2e5da86eb2507a9f2c"
       ]
     },
     "00-0038618": {
@@ -10469,6 +10475,7 @@
         "news:d3af947a78d7bb1ff36cf86e",
         "news:d51cb996b7c21548199d6cf2",
         "news:d54619e249e1073482a4c77b",
+        "news:d6ae3f2e5da86eb2507a9f2c",
         "news:d77421ff87f38be3f964f69c",
         "news:d7ab48d8bdae70a90ff03499",
         "news:db1c231cef034c581c53237e",
@@ -10719,6 +10726,7 @@
         "news:d3af947a78d7bb1ff36cf86e",
         "news:d51cb996b7c21548199d6cf2",
         "news:d54619e249e1073482a4c77b",
+        "news:d6ae3f2e5da86eb2507a9f2c",
         "news:d77421ff87f38be3f964f69c",
         "news:d7ab48d8bdae70a90ff03499",
         "news:db1c231cef034c581c53237e",
@@ -13128,6 +13136,7 @@
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
         "news:c79a0fcbb0dd03d5d0228152",
+        "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e41309749591b36db148513d",
         "news:f256e34498822c60cfa74ff0"
       ],
@@ -13154,6 +13163,7 @@
         "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
+        "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e41309749591b36db148513d",
         "news:f256e34498822c60cfa74ff0"
       ],
