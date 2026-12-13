@@ -1602,6 +1602,7 @@
         "news:c8c5d4a207b5100fe87b5c1f",
         "news:cf761b6f191e2938f4ff6804",
         "news:d041252f381bfa03a546a7fc",
+        "news:d26cf24e8156d0f17d9cdbdb",
         "news:d6f208e786b172a58244fb7a",
         "news:e90a9a6f2630d49747063230",
         "news:fac0a2d42e6b41648f7acfc1"
@@ -1630,6 +1631,7 @@
         "news:c8c5d4a207b5100fe87b5c1f",
         "news:cf761b6f191e2938f4ff6804",
         "news:d041252f381bfa03a546a7fc",
+        "news:d26cf24e8156d0f17d9cdbdb",
         "news:d6f208e786b172a58244fb7a",
         "news:e90a9a6f2630d49747063230",
         "news:fac0a2d42e6b41648f7acfc1"
@@ -1805,6 +1807,7 @@
         "news:b6747700c47fcfe3b58401cc",
         "news:c0301eedaddbd1486333f0f1",
         "news:c848823913adb46ab578bd2d",
+        "news:d26cf24e8156d0f17d9cdbdb",
         "news:da979a495bf7b05e29352e70"
       ],
       "name": "Myles Garrett",
@@ -1814,7 +1817,8 @@
         "news:422095401f0568abd0f833ec",
         "news:5914d788985684aca1d9a1bf",
         "news:85d77b8fb439d35ed4138bc2",
-        "news:c0301eedaddbd1486333f0f1"
+        "news:c0301eedaddbd1486333f0f1",
+        "news:d26cf24e8156d0f17d9cdbdb"
       ],
       "related_event_ids": [
         "news:02e10dc9e2044113a094ddfd",
