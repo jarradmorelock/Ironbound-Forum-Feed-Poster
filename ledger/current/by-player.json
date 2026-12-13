@@ -3937,6 +3937,7 @@
     },
     "00-0036223": {
       "event_ids": [
+        "news:27bac35aeb001e44fe6e9207",
         "news:2a9f5d31fc5a879c165f7958",
         "news:3c46b81fd56af8c5c5953492",
         "news:3c9c989b7f8b450611154b89",
@@ -3957,6 +3958,7 @@
       "nfl_team": "IND",
       "nflverse_id": "00-0036223",
       "primary_event_ids": [
+        "news:27bac35aeb001e44fe6e9207",
         "news:2a9f5d31fc5a879c165f7958",
         "news:3c46b81fd56af8c5c5953492",
         "news:3c9c989b7f8b450611154b89",
@@ -6150,6 +6152,7 @@
     "00-0037431": {
       "event_ids": [
         "news:239837ab85a1ad6d0d3b3a3b",
+        "news:27bac35aeb001e44fe6e9207",
         "news:3c46b81fd56af8c5c5953492",
         "news:8caaa09c2e67b5443e95b9c5",
         "news:910cb1e618c411a8af8fa967",
@@ -6169,6 +6172,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:239837ab85a1ad6d0d3b3a3b",
+        "news:27bac35aeb001e44fe6e9207",
         "news:3c46b81fd56af8c5c5953492",
         "news:8caaa09c2e67b5443e95b9c5",
         "news:910cb1e618c411a8af8fa967",
