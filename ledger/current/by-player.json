@@ -5606,6 +5606,7 @@
         "news:0fbecc0a694d130758f1055f",
         "news:3fa7fd45f01ac8bdc2a0b5e6",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7503ef900fd62834b6cf0444",
         "news:7796d6b251956d6bd0d6e852",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
@@ -5624,6 +5625,7 @@
       "related_event_ids": [
         "news:0fbecc0a694d130758f1055f",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7503ef900fd62834b6cf0444",
         "news:7796d6b251956d6bd0d6e852",
         "news:fb455b78dea45e386fb99769"
       ]
@@ -9299,6 +9301,7 @@
         "news:0241d79d697dfc845320b27e",
         "news:3fa7fd45f01ac8bdc2a0b5e6",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7503ef900fd62834b6cf0444",
         "news:7796d6b251956d6bd0d6e852",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
@@ -9309,6 +9312,7 @@
       "nfl_team": "DET",
       "nflverse_id": "00-0039364",
       "primary_event_ids": [
+        "news:7503ef900fd62834b6cf0444",
         "news:fb455b78dea45e386fb99769"
       ],
       "related_event_ids": [
