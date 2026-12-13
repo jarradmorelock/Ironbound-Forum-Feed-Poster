@@ -12507,13 +12507,15 @@
         "news:261d4d0fbe97f59e7b25ec86",
         "news:2a359f50bef122df69bffef6",
         "news:52c4bbe4441aa67811994dfd",
-        "news:c6fcd8282640881e233c2014"
+        "news:c6fcd8282640881e233c2014",
+        "news:fc7a39d7d5d01aa4ed1659b5"
       ],
       "name": "Raheim Sanders",
       "nfl_team": "CLE",
       "nflverse_id": "00-0040466",
       "primary_event_ids": [
-        "news:52c4bbe4441aa67811994dfd"
+        "news:52c4bbe4441aa67811994dfd",
+        "news:fc7a39d7d5d01aa4ed1659b5"
       ],
       "related_event_ids": [
         "news:261d4d0fbe97f59e7b25ec86",
