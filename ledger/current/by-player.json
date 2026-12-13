@@ -363,6 +363,7 @@
         "news:6c146d141dd8e18084e6efa4",
         "news:72fdce09b9649c7a25cc74f5",
         "news:73368515690ab2b81b85f148",
+        "news:7796d6b251956d6bd0d6e852",
         "news:7a27484a8892963f148f3df6",
         "news:7d01e3839a0679dd94b907cc",
         "news:81bf622ddfc7d20d1a2e6b83",
@@ -422,6 +423,7 @@
         "news:6c146d141dd8e18084e6efa4",
         "news:72fdce09b9649c7a25cc74f5",
         "news:73368515690ab2b81b85f148",
+        "news:7796d6b251956d6bd0d6e852",
         "news:7a27484a8892963f148f3df6",
         "news:7d01e3839a0679dd94b907cc",
         "news:81bf622ddfc7d20d1a2e6b83",
@@ -5581,6 +5583,7 @@
       "event_ids": [
         "news:0fbecc0a694d130758f1055f",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7796d6b251956d6bd0d6e852",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:f0c2e7a30cf11e9caaea957e",
@@ -5597,6 +5600,7 @@
       "related_event_ids": [
         "news:0fbecc0a694d130758f1055f",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7796d6b251956d6bd0d6e852",
         "news:fb455b78dea45e386fb99769"
       ]
     },
@@ -8118,6 +8122,18 @@
         "news:ae555815f3d98671c9ac95d7"
       ]
     },
+    "00-0038896": {
+      "event_ids": [
+        "news:7796d6b251956d6bd0d6e852"
+      ],
+      "name": "Jacob Saylors",
+      "nfl_team": "DET",
+      "nflverse_id": "00-0038896",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:7796d6b251956d6bd0d6e852"
+      ]
+    },
     "00-0038905": {
       "event_ids": [
         "news:42d65fa207face1190ac5368",
@@ -8692,6 +8708,7 @@
         "news:5f76cdc0e43a46092fa6372f",
         "news:62d2b283123425a50904c3d7",
         "news:7545fd3146782988e3b6f26d",
+        "news:7796d6b251956d6bd0d6e852",
         "news:7b0b66363e22262855b55abb",
         "news:7ec39a2a7880df7475334bb1",
         "news:80ddf9973f6b3343c20048fc",
@@ -8722,6 +8739,7 @@
         "news:5f76cdc0e43a46092fa6372f",
         "news:62d2b283123425a50904c3d7",
         "news:7545fd3146782988e3b6f26d",
+        "news:7796d6b251956d6bd0d6e852",
         "news:7b0b66363e22262855b55abb",
         "news:7ec39a2a7880df7475334bb1",
         "news:83586dff7605fb2327e60d6d",
@@ -9250,6 +9268,7 @@
       "event_ids": [
         "news:0241d79d697dfc845320b27e",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7796d6b251956d6bd0d6e852",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:dc71efe4e3e68b149f170b83",
@@ -9264,6 +9283,7 @@
       "related_event_ids": [
         "news:0241d79d697dfc845320b27e",
         "news:5f76cdc0e43a46092fa6372f",
+        "news:7796d6b251956d6bd0d6e852",
         "news:80ddf9973f6b3343c20048fc",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:dc71efe4e3e68b149f170b83"
