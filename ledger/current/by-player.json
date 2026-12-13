@@ -13062,6 +13062,7 @@
     "00-0040668": {
       "event_ids": [
         "news:822d7b9ccd0f3a382e2d513e",
+        "news:a2038482a8fae6cbd0df2f78",
         "news:ace47377e9c3ff0d3d929378",
         "news:ae7f25842ffae8a3caec79cc",
         "news:eaddfafcdc2b124b1c42ed9b",
@@ -13071,6 +13072,7 @@
       "nfl_team": "CLE",
       "nflverse_id": "00-0040668",
       "primary_event_ids": [
+        "news:a2038482a8fae6cbd0df2f78",
         "news:ace47377e9c3ff0d3d929378",
         "news:ae7f25842ffae8a3caec79cc",
         "news:eaddfafcdc2b124b1c42ed9b",
