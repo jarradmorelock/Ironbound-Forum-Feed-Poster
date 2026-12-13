@@ -1996,6 +1996,7 @@
     },
     "00-0033921": {
       "event_ids": [
+        "news:241f87de227fc330e74d9931",
         "news:39e1eee96896b3df3e591175",
         "news:3d9ac5280c40accda68cfb27",
         "news:970dc6c4e20427624a64c36b",
@@ -2012,6 +2013,7 @@
       "nfl_team": "TB",
       "nflverse_id": "00-0033921",
       "primary_event_ids": [
+        "news:241f87de227fc330e74d9931",
         "news:39e1eee96896b3df3e591175",
         "news:970dc6c4e20427624a64c36b",
         "news:9c0d17b8cac7cc3053b98282",
@@ -7067,6 +7069,7 @@
     },
     "00-0038129": {
       "event_ids": [
+        "news:241f87de227fc330e74d9931",
         "news:970dc6c4e20427624a64c36b"
       ],
       "name": "Cade Otton",
@@ -7074,6 +7077,7 @@
       "nflverse_id": "00-0038129",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:241f87de227fc330e74d9931",
         "news:970dc6c4e20427624a64c36b"
       ]
     },
@@ -10346,6 +10350,7 @@
         "news:206b4f9337a4e959df9f3783",
         "news:207f600049b7694e4a93e372",
         "news:23461559f94712879eeec297",
+        "news:241f87de227fc330e74d9931",
         "news:248327b803c2322b3e9e2162",
         "news:250427755c25b79de29d963c",
         "news:251e11fc799fb7090a5a40be",
@@ -10598,6 +10603,7 @@
         "news:206b4f9337a4e959df9f3783",
         "news:207f600049b7694e4a93e372",
         "news:23461559f94712879eeec297",
+        "news:241f87de227fc330e74d9931",
         "news:248327b803c2322b3e9e2162",
         "news:250427755c25b79de29d963c",
         "news:251e11fc799fb7090a5a40be",
@@ -10935,6 +10941,7 @@
     },
     "00-0039855": {
       "event_ids": [
+        "news:241f87de227fc330e74d9931",
         "news:a461fea22e6b42b24742e455"
       ],
       "name": "Jalen McMillan",
@@ -10943,7 +10950,9 @@
       "primary_event_ids": [
         "news:a461fea22e6b42b24742e455"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:241f87de227fc330e74d9931"
+      ]
     },
     "00-0039868": {
       "event_ids": [
@@ -11725,6 +11734,7 @@
         "news:106c38a139dadc891e4a5db8",
         "news:168b56f3260a44995e74a30d",
         "news:2033571d425a278ecbed4832",
+        "news:241f87de227fc330e74d9931",
         "news:250cecf26099b54b0f8a4b83",
         "news:3161e96720f270b83f2a2214",
         "news:3c0252d7515af42333c470eb",
@@ -11761,6 +11771,7 @@
         "news:f60ec2fc4b5ce88ce930616a"
       ],
       "related_event_ids": [
+        "news:241f87de227fc330e74d9931",
         "news:3d9ac5280c40accda68cfb27",
         "news:970dc6c4e20427624a64c36b",
         "news:a461fea22e6b42b24742e455",
@@ -12140,6 +12151,7 @@
     "00-0040237": {
       "event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:241f87de227fc330e74d9931",
         "news:3d9ac5280c40accda68cfb27"
       ],
       "name": "Tez Johnson",
@@ -12148,6 +12160,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:241f87de227fc330e74d9931",
         "news:3d9ac5280c40accda68cfb27"
       ]
     },
@@ -14138,6 +14151,7 @@
     "00-0041048": {
       "event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:241f87de227fc330e74d9931",
         "news:66e759e04ed5bf2150c24c98",
         "news:970dc6c4e20427624a64c36b",
         "news:a461fea22e6b42b24742e455"
@@ -14150,6 +14164,7 @@
       ],
       "related_event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:241f87de227fc330e74d9931",
         "news:970dc6c4e20427624a64c36b",
         "news:a461fea22e6b42b24742e455"
       ]
