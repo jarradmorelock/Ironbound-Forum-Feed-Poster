@@ -3291,6 +3291,7 @@
         "news:2501ba15fd8a3c62943a042c",
         "news:3330746cbd0f740ae557f0b8",
         "news:72d0c43a199c4108ee76ef5d",
+        "news:79dff701b8164edc9f56af25",
         "news:8acae58794dd5f5a4fdbbd97",
         "news:a7126b2b70c54fcb2285571f",
         "news:b57a98f2a73b7223027ab92d",
@@ -3312,6 +3313,7 @@
       ],
       "related_event_ids": [
         "news:3330746cbd0f740ae557f0b8",
+        "news:79dff701b8164edc9f56af25",
         "news:b57a98f2a73b7223027ab92d"
       ]
     },
@@ -4038,6 +4040,7 @@
     "00-0036261": {
       "event_ids": [
         "news:47d9cc7dacbbd2f6a6daa938",
+        "news:79dff701b8164edc9f56af25",
         "news:98054b2e4f8d13b9c2096ff2",
         "news:b56a02a300ca5cc2327d4adb",
         "news:b92d0fbedebbdfd719a7616c",
@@ -4060,6 +4063,7 @@
         "news:f675bf2563d04df96fa94565"
       ],
       "related_event_ids": [
+        "news:79dff701b8164edc9f56af25",
         "news:98054b2e4f8d13b9c2096ff2",
         "news:b9a51e9b338b430e970ca979"
       ]
@@ -4793,6 +4797,18 @@
         "news:4b267706ad0339056be91f7b",
         "news:ced7fa6f65d8368ec64a3ee0"
       ]
+    },
+    "00-0036626": {
+      "event_ids": [
+        "news:79dff701b8164edc9f56af25"
+      ],
+      "name": "Dyami Brown",
+      "nfl_team": "WAS",
+      "nflverse_id": "00-0036626",
+      "primary_event_ids": [
+        "news:79dff701b8164edc9f56af25"
+      ],
+      "related_event_ids": []
     },
     "00-0036646": {
       "event_ids": [
@@ -14118,6 +14134,7 @@
     "00-0041040": {
       "event_ids": [
         "news:197bd25b2e08e22adf5d2f2b",
+        "news:79dff701b8164edc9f56af25",
         "news:7a27484a8892963f148f3df6",
         "news:7d01e3839a0679dd94b907cc",
         "news:81489155414c6abf1c66d8b7",
@@ -14135,7 +14152,8 @@
         "news:b9a51e9b338b430e970ca979"
       ],
       "related_event_ids": [
-        "news:197bd25b2e08e22adf5d2f2b"
+        "news:197bd25b2e08e22adf5d2f2b",
+        "news:79dff701b8164edc9f56af25"
       ]
     },
     "00-0041041": {
