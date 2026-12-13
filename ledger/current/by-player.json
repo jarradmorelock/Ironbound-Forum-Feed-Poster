@@ -7468,6 +7468,7 @@
     "00-0038544": {
       "event_ids": [
         "news:1442fdda41eca1c16c06fc3d",
+        "news:387741c8dde363a17ae6068c",
         "news:759dac8b62bec249b282836e",
         "news:7fa453d2ef249eed23b9399e",
         "news:88f7c86eb3aec9c75aeeb1c0",
@@ -7484,6 +7485,7 @@
       ],
       "related_event_ids": [
         "news:1442fdda41eca1c16c06fc3d",
+        "news:387741c8dde363a17ae6068c",
         "news:7fa453d2ef249eed23b9399e",
         "news:88f7c86eb3aec9c75aeeb1c0",
         "news:ecb4e677e80dc4d94a534a62",
@@ -11244,6 +11246,7 @@
         "news:07ee3668cf27095724d3f9f9",
         "news:2cdfe9c3926a0fd4f96141c8",
         "news:355efb2c878848d56cce0ed0",
+        "news:387741c8dde363a17ae6068c",
         "news:467c579f29858ef0d1810d0a",
         "news:53874a7c05f5964d2725e05e",
         "news:6eafbbe4525b49afe4ec3d43",
@@ -11292,6 +11295,7 @@
         "news:fc1f1382c660ab08ade0b8c9"
       ],
       "related_event_ids": [
+        "news:387741c8dde363a17ae6068c",
         "news:759dac8b62bec249b282836e",
         "news:88f7c86eb3aec9c75aeeb1c0"
       ]
@@ -12024,6 +12028,18 @@
         "news:8caaa09c2e67b5443e95b9c5",
         "news:c935723d18fc114b33f4716e",
         "news:d3f0286d1b18bdd6fcadb4c5"
+      ]
+    },
+    "00-0040184": {
+      "event_ids": [
+        "news:387741c8dde363a17ae6068c"
+      ],
+      "name": "KeAndre Lambert-Smith",
+      "nfl_team": "LAC",
+      "nflverse_id": "00-0040184",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:387741c8dde363a17ae6068c"
       ]
     },
     "00-0040187": {
@@ -13272,6 +13288,7 @@
     },
     "00-0040727": {
       "event_ids": [
+        "news:387741c8dde363a17ae6068c",
         "news:43df6f222b1a078cc0f1f87d",
         "news:6694d21e8c9ec5386edb48a5",
         "news:6e45feb82a5876cc356d540f",
@@ -13290,6 +13307,7 @@
       "nfl_team": "LAC",
       "nflverse_id": "00-0040727",
       "primary_event_ids": [
+        "news:387741c8dde363a17ae6068c",
         "news:43df6f222b1a078cc0f1f87d",
         "news:6e45feb82a5876cc356d540f",
         "news:88f7c86eb3aec9c75aeeb1c0",
