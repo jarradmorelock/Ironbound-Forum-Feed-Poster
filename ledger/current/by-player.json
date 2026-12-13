@@ -9602,6 +9602,7 @@
     },
     "00-0039376": {
       "event_ids": [
+        "news:0fcbae375e1fb37ef6230449",
         "news:19a69ea9db041f6aefff7800",
         "news:31f06eb3627b7d687b55e603",
         "news:3f1e0be0c65439994431427d",
@@ -9613,6 +9614,7 @@
       "nfl_team": "NO",
       "nflverse_id": "00-0039376",
       "primary_event_ids": [
+        "news:0fcbae375e1fb37ef6230449",
         "news:19a69ea9db041f6aefff7800",
         "news:493bfaf494031b551a32185f"
       ],
