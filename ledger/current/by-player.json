@@ -3530,6 +3530,7 @@
         "news:ca1287a9d7fcd42e09e107ed",
         "news:d6db9404987194ab355f5b04",
         "news:f395071e7cb09c106972cb76",
+        "news:f907166966d19456f2fae30b",
         "news:fa487a7c46e9de65537ee304"
       ],
       "name": "Drew Lock",
@@ -3554,6 +3555,7 @@
         "news:9885d87be456777f0da55d84",
         "news:a2dd3a54d75f9e8d80d543b2",
         "news:a2fa5e03bedd4193180f2463",
+        "news:f907166966d19456f2fae30b",
         "news:fa487a7c46e9de65537ee304"
       ]
     },
@@ -13225,7 +13227,8 @@
         "news:c79a0fcbb0dd03d5d0228152",
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e41309749591b36db148513d",
-        "news:f256e34498822c60cfa74ff0"
+        "news:f256e34498822c60cfa74ff0",
+        "news:f907166966d19456f2fae30b"
       ],
       "name": "Bhayshul Tuten",
       "nfl_team": "JAX",
@@ -13252,7 +13255,8 @@
         "news:ba18a8b626e2b4493b62e600",
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e41309749591b36db148513d",
-        "news:f256e34498822c60cfa74ff0"
+        "news:f256e34498822c60cfa74ff0",
+        "news:f907166966d19456f2fae30b"
       ],
       "related_event_ids": [
         "news:6d47679272a75416155c19fe",
