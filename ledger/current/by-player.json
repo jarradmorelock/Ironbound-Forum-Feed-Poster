@@ -120,13 +120,15 @@
         "news:4bba91737512b377b68113cb",
         "news:a468658e7ffff9dc9359d8d5",
         "news:ad0663afbb4200ec7f6cc4a0",
-        "news:d36892507e57f5c113c6a7a5"
+        "news:d36892507e57f5c113c6a7a5",
+        "news:f51c35d0ecb6d27ea6d10dba"
       ],
       "name": "Andy Dalton",
       "nfl_team": "ATL",
       "nflverse_id": "00-0027973",
       "primary_event_ids": [
-        "news:4bba91737512b377b68113cb"
+        "news:4bba91737512b377b68113cb",
+        "news:f51c35d0ecb6d27ea6d10dba"
       ],
       "related_event_ids": [
         "news:a468658e7ffff9dc9359d8d5",
