@@ -2051,6 +2051,7 @@
     "00-0033921": {
       "event_ids": [
         "news:241f87de227fc330e74d9931",
+        "news:289328ad20a411bc027f2d65",
         "news:39e1eee96896b3df3e591175",
         "news:3d9ac5280c40accda68cfb27",
         "news:970dc6c4e20427624a64c36b",
@@ -2068,6 +2069,7 @@
       "nflverse_id": "00-0033921",
       "primary_event_ids": [
         "news:241f87de227fc330e74d9931",
+        "news:289328ad20a411bc027f2d65",
         "news:39e1eee96896b3df3e591175",
         "news:970dc6c4e20427624a64c36b",
         "news:9c0d17b8cac7cc3053b98282",
@@ -13102,6 +13104,7 @@
     "00-0040611": {
       "event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:289328ad20a411bc027f2d65",
         "news:b0ad59b6a8ac0734e4de2e51"
       ],
       "name": "Wyatt Bowles",
@@ -13110,6 +13113,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:289328ad20a411bc027f2d65",
         "news:b0ad59b6a8ac0734e4de2e51"
       ]
     },
