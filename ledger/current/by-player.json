@@ -1888,6 +1888,7 @@
     },
     "00-0033873": {
       "event_ids": [
+        "news:0bf2e6468c82cc4fbf9622ad",
         "news:0d07b00fbcc0b4fa55287889",
         "news:21365f16b4e003b9ab47afca",
         "news:44284b0e1ed23c8351ea193b",
@@ -1907,6 +1908,7 @@
       "nfl_team": "KC",
       "nflverse_id": "00-0033873",
       "primary_event_ids": [
+        "news:0bf2e6468c82cc4fbf9622ad",
         "news:0d07b00fbcc0b4fa55287889",
         "news:21365f16b4e003b9ab47afca",
         "news:44284b0e1ed23c8351ea193b",
