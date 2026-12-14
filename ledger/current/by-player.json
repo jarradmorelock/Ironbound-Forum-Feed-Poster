@@ -1142,6 +1142,7 @@
         "news:6dcc910ae387f0234a2ea8be",
         "news:7b0b66363e22262855b55abb",
         "news:7d8003a84a0ed91adfb5e24b",
+        "news:929d30a508dff693393aec37",
         "news:936a5e56a3b6a237cf0b1992",
         "news:967a082278902767213af092",
         "news:97389f5760fa0c9ce9ac661f",
@@ -1205,6 +1206,7 @@
         "news:6dcc910ae387f0234a2ea8be",
         "news:7b0b66363e22262855b55abb",
         "news:7d8003a84a0ed91adfb5e24b",
+        "news:929d30a508dff693393aec37",
         "news:936a5e56a3b6a237cf0b1992",
         "news:967a082278902767213af092",
         "news:97389f5760fa0c9ce9ac661f",
@@ -7444,6 +7446,7 @@
         "news:6694d21e8c9ec5386edb48a5",
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
+        "news:929d30a508dff693393aec37",
         "news:e70bac08437671eb546d2cba"
       ],
       "name": "Keaton Mitchell",
@@ -7459,6 +7462,7 @@
         "news:6694d21e8c9ec5386edb48a5",
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
+        "news:929d30a508dff693393aec37",
         "news:e70bac08437671eb546d2cba"
       ]
     },
@@ -9925,6 +9929,7 @@
         "news:3ef07368afb10c3e787cfbaa",
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:927f4d2cdb6a1ee11ac2c476",
+        "news:929d30a508dff693393aec37",
         "news:e70bac08437671eb546d2cba"
       ],
       "name": "Kimani Vidal",
@@ -9940,6 +9945,7 @@
         "news:2da315ae0d3ede513a842d7a",
         "news:3ef07368afb10c3e787cfbaa",
         "news:927f4d2cdb6a1ee11ac2c476",
+        "news:929d30a508dff693393aec37",
         "news:e70bac08437671eb546d2cba"
       ]
     },
@@ -10743,6 +10749,7 @@
         "news:8e1c21ea36a33d520d6416cb",
         "news:8fc4e1fe2686ae1c1742e2bf",
         "news:922b346e775a3823a4de9c64",
+        "news:929d30a508dff693393aec37",
         "news:937393f6a6cde6f381f264b0",
         "news:93ed49c887b1d6a91bc51f12",
         "news:93fb5beeec4e95fa53e4a2e3",
@@ -11002,6 +11009,7 @@
         "news:8e1c21ea36a33d520d6416cb",
         "news:8fc4e1fe2686ae1c1742e2bf",
         "news:922b346e775a3823a4de9c64",
+        "news:929d30a508dff693393aec37",
         "news:937393f6a6cde6f381f264b0",
         "news:93ed49c887b1d6a91bc51f12",
         "news:93fb5beeec4e95fa53e4a2e3",
@@ -11812,6 +11820,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:ba7d5066dbd7695a7b26b311"
+      ]
+    },
+    "00-0040039": {
+      "event_ids": [
+        "news:929d30a508dff693393aec37"
+      ],
+      "name": "Amar Johnson",
+      "nfl_team": "LAC",
+      "nflverse_id": "00-0040039",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:929d30a508dff693393aec37"
       ]
     },
     "00-0040074": {
@@ -13177,6 +13197,7 @@
         "news:727ddfd86b4cb2dceff1fd3d",
         "news:759dac8b62bec249b282836e",
         "news:927f4d2cdb6a1ee11ac2c476",
+        "news:929d30a508dff693393aec37",
         "news:9934b5c51a21952540c582b7",
         "news:af5fccb0f0b58754bd26ca84",
         "news:cf6a660feccfd9998927069c",
@@ -13193,6 +13214,7 @@
         "news:3ef07368afb10c3e787cfbaa",
         "news:4ecff04141773b985126e391",
         "news:927f4d2cdb6a1ee11ac2c476",
+        "news:929d30a508dff693393aec37",
         "news:9934b5c51a21952540c582b7",
         "news:af5fccb0f0b58754bd26ca84",
         "news:cf6a660feccfd9998927069c",
