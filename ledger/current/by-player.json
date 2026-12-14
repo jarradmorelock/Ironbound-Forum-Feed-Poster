@@ -7553,6 +7553,7 @@
       "event_ids": [
         "news:1442fdda41eca1c16c06fc3d",
         "news:387741c8dde363a17ae6068c",
+        "news:6d8e27c50f454471afed6c82",
         "news:759dac8b62bec249b282836e",
         "news:7fa453d2ef249eed23b9399e",
         "news:88f7c86eb3aec9c75aeeb1c0",
@@ -7564,6 +7565,7 @@
       "nfl_team": "LAC",
       "nflverse_id": "00-0038544",
       "primary_event_ids": [
+        "news:6d8e27c50f454471afed6c82",
         "news:759dac8b62bec249b282836e",
         "news:a6b64c57797babbb8ad5ee7d"
       ],
