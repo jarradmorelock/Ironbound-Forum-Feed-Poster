@@ -2746,6 +2746,7 @@
         "news:e6e9ca2a81cdbce886ba9b1e",
         "news:ef17e1ec9fce93c1f18c81dd",
         "news:f30dd3bb063aacfcb2f80841",
+        "news:f8570e62ce577a8acbab4512",
         "news:fc4b3703e352b13408a2fdee"
       ],
       "name": "Josh Allen",
@@ -2760,7 +2761,8 @@
         "news:d14a5b698e39828bf2447c5c",
         "news:e6e9ca2a81cdbce886ba9b1e",
         "news:ef17e1ec9fce93c1f18c81dd",
-        "news:f30dd3bb063aacfcb2f80841"
+        "news:f30dd3bb063aacfcb2f80841",
+        "news:f8570e62ce577a8acbab4512"
       ],
       "related_event_ids": [
         "news:05782586edd8681d3f632655",
@@ -4144,7 +4146,8 @@
         "news:95a002d1406b80b3ffb8706e",
         "news:c86499bb4ecd381fa8bc9a7e",
         "news:d75397f62c472e45048defe9",
-        "news:f80e65ff62ae8b3387b361ff"
+        "news:f80e65ff62ae8b3387b361ff",
+        "news:f8570e62ce577a8acbab4512"
       ],
       "name": "Jordan Love",
       "nfl_team": "GB",
@@ -4160,7 +4163,8 @@
         "news:f80e65ff62ae8b3387b361ff"
       ],
       "related_event_ids": [
-        "news:d75397f62c472e45048defe9"
+        "news:d75397f62c472e45048defe9",
+        "news:f8570e62ce577a8acbab4512"
       ]
     },
     "00-0036265": {
