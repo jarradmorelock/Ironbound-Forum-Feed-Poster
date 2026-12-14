@@ -1113,6 +1113,7 @@
       "event_ids": [
         "news:0213701c3d05aa8dfc30f55a",
         "news:0230ede58f08ec745722fd04",
+        "news:050b85e3259546503dfabcb9",
         "news:08bc4fa7692c9a7c714915b7",
         "news:09d7b91c595a77da55ec5ef2",
         "news:0b8c0bffa6dfe8c668de9451",
@@ -1175,6 +1176,7 @@
       "related_event_ids": [
         "news:0213701c3d05aa8dfc30f55a",
         "news:0230ede58f08ec745722fd04",
+        "news:050b85e3259546503dfabcb9",
         "news:08bc4fa7692c9a7c714915b7",
         "news:09d7b91c595a77da55ec5ef2",
         "news:0b8c0bffa6dfe8c668de9451",
@@ -7611,6 +7613,7 @@
     },
     "00-0038544": {
       "event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:1442fdda41eca1c16c06fc3d",
         "news:387741c8dde363a17ae6068c",
         "news:6d8e27c50f454471afed6c82",
@@ -7630,6 +7633,7 @@
         "news:a6b64c57797babbb8ad5ee7d"
       ],
       "related_event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:1442fdda41eca1c16c06fc3d",
         "news:387741c8dde363a17ae6068c",
         "news:7fa453d2ef249eed23b9399e",
@@ -7814,6 +7818,7 @@
     },
     "00-0038573": {
       "event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:7fa453d2ef249eed23b9399e",
         "news:88f7c86eb3aec9c75aeeb1c0",
         "news:fc1f1382c660ab08ade0b8c9"
@@ -7823,6 +7828,7 @@
       "nflverse_id": "00-0038573",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:7fa453d2ef249eed23b9399e",
         "news:88f7c86eb3aec9c75aeeb1c0",
         "news:fc1f1382c660ab08ade0b8c9"
@@ -11493,6 +11499,7 @@
     },
     "00-0039915": {
       "event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:07ee3668cf27095724d3f9f9",
         "news:2cdfe9c3926a0fd4f96141c8",
         "news:355efb2c878848d56cce0ed0",
@@ -11522,6 +11529,7 @@
       "nfl_team": "LAC",
       "nflverse_id": "00-0039915",
       "primary_event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:07ee3668cf27095724d3f9f9",
         "news:2cdfe9c3926a0fd4f96141c8",
         "news:355efb2c878848d56cce0ed0",
@@ -13562,6 +13570,7 @@
     },
     "00-0040727": {
       "event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:387741c8dde363a17ae6068c",
         "news:43df6f222b1a078cc0f1f87d",
         "news:6694d21e8c9ec5386edb48a5",
@@ -13592,6 +13601,7 @@
         "news:e51a791c826c062c67d8ba44"
       ],
       "related_event_ids": [
+        "news:050b85e3259546503dfabcb9",
         "news:6694d21e8c9ec5386edb48a5",
         "news:759dac8b62bec249b282836e",
         "news:7fa453d2ef249eed23b9399e",
