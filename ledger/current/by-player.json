@@ -1832,7 +1832,8 @@
     "00-0033858": {
       "event_ids": [
         "news:35bf24f82c1649595a93f433",
-        "news:9b9de5975b14a32001dc12d4"
+        "news:9b9de5975b14a32001dc12d4",
+        "news:c312c0373771347210d2c2d3"
       ],
       "name": "Jonnu Smith",
       "nfl_team": "GB",
@@ -1840,7 +1841,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:35bf24f82c1649595a93f433",
-        "news:9b9de5975b14a32001dc12d4"
+        "news:9b9de5975b14a32001dc12d4",
+        "news:c312c0373771347210d2c2d3"
       ]
     },
     "00-0033868": {
@@ -6724,6 +6726,7 @@
         "news:b79c7105df8ea40e495cdea0",
         "news:ba56e2a518a4a9eb3a833687",
         "news:bb80700d7240c9391b0b35de",
+        "news:c312c0373771347210d2c2d3",
         "news:c4a7d10464dba60d73f99799",
         "news:c8754452636392d432b83335",
         "news:c8c5d4a207b5100fe87b5c1f",
@@ -6801,6 +6804,7 @@
         "news:b79c7105df8ea40e495cdea0",
         "news:ba56e2a518a4a9eb3a833687",
         "news:bb80700d7240c9391b0b35de",
+        "news:c312c0373771347210d2c2d3",
         "news:c4a7d10464dba60d73f99799",
         "news:c8754452636392d432b83335",
         "news:c8c5d4a207b5100fe87b5c1f",
@@ -8576,6 +8580,7 @@
         "news:6bf66e807671a8236252863d",
         "news:9b9de5975b14a32001dc12d4",
         "news:a0716b6b74fa36b4ff73d6a3",
+        "news:c312c0373771347210d2c2d3",
         "news:f1c94e7891a8cb57c1f960ec",
         "news:f8e8e3976cdd0847a661fe4e"
       ],
@@ -8590,6 +8595,7 @@
         "news:6bf66e807671a8236252863d",
         "news:9b9de5975b14a32001dc12d4",
         "news:a0716b6b74fa36b4ff73d6a3",
+        "news:c312c0373771347210d2c2d3",
         "news:f1c94e7891a8cb57c1f960ec",
         "news:f8e8e3976cdd0847a661fe4e"
       ],
@@ -8997,6 +9003,18 @@
         "news:983860dc2d9a22d879f81b90",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:fb455b78dea45e386fb99769"
+      ]
+    },
+    "00-0039144": {
+      "event_ids": [
+        "news:c312c0373771347210d2c2d3"
+      ],
+      "name": "Luke Musgrave",
+      "nfl_team": "GB",
+      "nflverse_id": "00-0039144",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:c312c0373771347210d2c2d3"
       ]
     },
     "00-0039147": {
@@ -9641,6 +9659,7 @@
         "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
         "news:bbcea23fc1b69398021477aa",
+        "news:c312c0373771347210d2c2d3",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c848823913adb46ab578bd2d",
         "news:c8c5d4a207b5100fe87b5c1f",
@@ -9753,6 +9772,7 @@
         "news:b9a51e9b338b430e970ca979",
         "news:bb176924eacbb4ee65690a0b",
         "news:bbcea23fc1b69398021477aa",
+        "news:c312c0373771347210d2c2d3",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c848823913adb46ab578bd2d",
         "news:c8c5d4a207b5100fe87b5c1f",
@@ -10128,6 +10148,7 @@
         "news:9db10cf0a489f4f2a798d73c",
         "news:a0716b6b74fa36b4ff73d6a3",
         "news:b688b837220d83d01c65f75c",
+        "news:c312c0373771347210d2c2d3",
         "news:d14a5b698e39828bf2447c5c",
         "news:d75397f62c472e45048defe9",
         "news:decc826870d176be0392f4d4",
@@ -10148,6 +10169,7 @@
         "news:9db10cf0a489f4f2a798d73c",
         "news:a0716b6b74fa36b4ff73d6a3",
         "news:b688b837220d83d01c65f75c",
+        "news:c312c0373771347210d2c2d3",
         "news:d14a5b698e39828bf2447c5c",
         "news:d75397f62c472e45048defe9",
         "news:decc826870d176be0392f4d4",
@@ -10835,6 +10857,7 @@
         "news:bd062bac52c613adc05f3d8e",
         "news:c001c7ae62605a2d5bf81ffa",
         "news:c0a239e118819ba647927f76",
+        "news:c312c0373771347210d2c2d3",
         "news:c3a76898753d48a25d69bd8a",
         "news:c57b57f2c41f4e5b81366e52",
         "news:c58ac4d930b4fec037e8b4e1",
@@ -11097,6 +11120,7 @@
         "news:bd062bac52c613adc05f3d8e",
         "news:c001c7ae62605a2d5bf81ffa",
         "news:c0a239e118819ba647927f76",
+        "news:c312c0373771347210d2c2d3",
         "news:c3a76898753d48a25d69bd8a",
         "news:c57b57f2c41f4e5b81366e52",
         "news:c58ac4d930b4fec037e8b4e1",
@@ -15211,6 +15235,7 @@
         "news:69577aefeb1b8a08676bf79d",
         "news:b1893ef5f87a61b90871193d",
         "news:b2a4f8b35d2e46ccee61a16a",
+        "news:c312c0373771347210d2c2d3",
         "news:d84c6452c0fb65393a10c7d7",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
@@ -15229,6 +15254,7 @@
         "news:69577aefeb1b8a08676bf79d",
         "news:b1893ef5f87a61b90871193d",
         "news:b2a4f8b35d2e46ccee61a16a",
+        "news:c312c0373771347210d2c2d3",
         "news:d84c6452c0fb65393a10c7d7",
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
