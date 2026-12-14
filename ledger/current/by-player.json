@@ -7845,7 +7845,8 @@
     "00-0038579": {
       "event_ids": [
         "news:72b61fdccad5b6f1faa1b340",
-        "news:cba31ffa463bc2c8cff98815"
+        "news:cba31ffa463bc2c8cff98815",
+        "news:e9acc943740655961338eacb"
       ],
       "name": "Aidan O'Connell",
       "nfl_team": "LV",
@@ -7853,7 +7854,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:72b61fdccad5b6f1faa1b340",
-        "news:cba31ffa463bc2c8cff98815"
+        "news:cba31ffa463bc2c8cff98815",
+        "news:e9acc943740655961338eacb"
       ]
     },
     "00-0038590": {
@@ -8741,7 +8743,8 @@
         "news:5a04300dd162cdb97d19a817",
         "news:7ffb2d6f761930d6760933bc",
         "news:9d919f3308c00d59cd351755",
-        "news:a828c941f84db1c8a56bdc03"
+        "news:a828c941f84db1c8a56bdc03",
+        "news:e9acc943740655961338eacb"
       ],
       "name": "Michael Mayer",
       "nfl_team": "LV",
@@ -8756,7 +8759,8 @@
         "news:5a04300dd162cdb97d19a817",
         "news:7ffb2d6f761930d6760933bc",
         "news:9d919f3308c00d59cd351755",
-        "news:a828c941f84db1c8a56bdc03"
+        "news:a828c941f84db1c8a56bdc03",
+        "news:e9acc943740655961338eacb"
       ]
     },
     "00-0039067": {
@@ -9360,6 +9364,7 @@
         "news:d444611723fe6e6eaf4a7fa0",
         "news:d48bee60f3f60aa88eaff124",
         "news:dc9097aee739d98c63867dad",
+        "news:e9acc943740655961338eacb",
         "news:f16a56b714037bee16a38378"
       ],
       "name": "Brock Bowers",
@@ -9384,7 +9389,8 @@
         "news:ca200e085972368c579ddd84",
         "news:d444611723fe6e6eaf4a7fa0",
         "news:d48bee60f3f60aa88eaff124",
-        "news:dc9097aee739d98c63867dad"
+        "news:dc9097aee739d98c63867dad",
+        "news:e9acc943740655961338eacb"
       ],
       "related_event_ids": [
         "news:1c3e73c4718b35a41929bbe1",
@@ -10138,6 +10144,7 @@
         "news:a1e37c01236be19aaa16e184",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
+        "news:e9acc943740655961338eacb",
         "news:f69a9ddc67c6c93a096d3a4f"
       ],
       "name": "Willie Drew",
@@ -10153,6 +10160,7 @@
         "news:a1e37c01236be19aaa16e184",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
+        "news:e9acc943740655961338eacb",
         "news:f69a9ddc67c6c93a096d3a4f"
       ]
     },
@@ -15683,7 +15691,8 @@
         "news:b8f091131c65b6be254ee9b5",
         "news:cba31ffa463bc2c8cff98815",
         "news:e17be22e451e6584c5be8b26",
-        "news:e6331cccd5f92ad4968404d4"
+        "news:e6331cccd5f92ad4968404d4",
+        "news:e9acc943740655961338eacb"
       ],
       "name": "Fernando Mendoza",
       "nfl_team": "LV",
@@ -15701,7 +15710,8 @@
       ],
       "related_event_ids": [
         "news:b8f091131c65b6be254ee9b5",
-        "news:cba31ffa463bc2c8cff98815"
+        "news:cba31ffa463bc2c8cff98815",
+        "news:e9acc943740655961338eacb"
       ]
     }
   },
