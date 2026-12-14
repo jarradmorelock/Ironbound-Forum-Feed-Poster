@@ -2028,6 +2028,18 @@
         "news:5922f4673e0a05c7e72bcd6a"
       ]
     },
+    "00-0033908": {
+      "event_ids": [
+        "news:4067afbaf5473a667475827d"
+      ],
+      "name": "Cooper Kupp",
+      "nfl_team": "SEA",
+      "nflverse_id": "00-0033908",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:4067afbaf5473a667475827d"
+      ]
+    },
     "00-0033921": {
       "event_ids": [
         "news:241f87de227fc330e74d9931",
@@ -2756,6 +2768,7 @@
         "news:05766bb84b324c9832b34b5e",
         "news:1cc455f8863b09a6e2d086b1",
         "news:209f83c2963eaf06d6ed234d",
+        "news:4067afbaf5473a667475827d",
         "news:4a4d598d9a5c0e40a80c0760",
         "news:50299468aa0ba0c31e5e489c",
         "news:6d0c5bc89f64a6e5946e9376",
@@ -2778,6 +2791,7 @@
         "news:04a32a28f7c0167f3915bfc3",
         "news:05766bb84b324c9832b34b5e",
         "news:209f83c2963eaf06d6ed234d",
+        "news:4067afbaf5473a667475827d",
         "news:4a4d598d9a5c0e40a80c0760",
         "news:50299468aa0ba0c31e5e489c",
         "news:79b8d372d2edc792249379f7",
@@ -7543,6 +7557,7 @@
         "news:04074938589c1af80fa70675",
         "news:139b9d2f6fd3de567c63c9e4",
         "news:1cc455f8863b09a6e2d086b1",
+        "news:4067afbaf5473a667475827d",
         "news:4ef6ca358c7611c68ab0371a",
         "news:51259e47c73b594163845cea",
         "news:886b9d2f118e09a975c13c8c",
@@ -7571,6 +7586,7 @@
         "news:ec6ddb67de9521bc087d485c"
       ],
       "related_event_ids": [
+        "news:4067afbaf5473a667475827d",
         "news:9430870e9a2c9f307feccdd5",
         "news:abd57d9c76957b7c47290f1c"
       ]
@@ -9005,6 +9021,7 @@
         "news:1c447870c8cbc3dc21381426",
         "news:26298e5a81daa725af5847c8",
         "news:27b1f998edfacbb7c8903c7d",
+        "news:4067afbaf5473a667475827d",
         "news:45fd1d42414d9527bbc36bf0",
         "news:481bd12f8f93785f6dfc85c1",
         "news:4983010885eb85148c22bf3d",
@@ -9042,6 +9059,7 @@
       ],
       "related_event_ids": [
         "news:1c447870c8cbc3dc21381426",
+        "news:4067afbaf5473a667475827d",
         "news:481bd12f8f93785f6dfc85c1",
         "news:4983010885eb85148c22bf3d",
         "news:4acc5f305ba5b097d6d4da34",
@@ -9114,6 +9132,7 @@
         "news:206b4f9337a4e959df9f3783",
         "news:209f83c2963eaf06d6ed234d",
         "news:265d321d0ea7bf96f5ea6372",
+        "news:4067afbaf5473a667475827d",
         "news:50299468aa0ba0c31e5e489c",
         "news:6ac20f89a8c58d34f3ebd445",
         "news:6d0c5bc89f64a6e5946e9376",
@@ -9142,6 +9161,7 @@
         "news:206b4f9337a4e959df9f3783",
         "news:209f83c2963eaf06d6ed234d",
         "news:265d321d0ea7bf96f5ea6372",
+        "news:4067afbaf5473a667475827d",
         "news:50299468aa0ba0c31e5e489c",
         "news:6ac20f89a8c58d34f3ebd445",
         "news:6d0c5bc89f64a6e5946e9376",
