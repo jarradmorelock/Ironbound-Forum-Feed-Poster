@@ -14387,6 +14387,7 @@
     "00-0041048": {
       "event_ids": [
         "news:168b56f3260a44995e74a30d",
+        "news:1dd8f67b6b2eb0fad3807c8e",
         "news:241f87de227fc330e74d9931",
         "news:66e759e04ed5bf2150c24c98",
         "news:970dc6c4e20427624a64c36b",
@@ -14396,6 +14397,7 @@
       "nfl_team": "TB",
       "nflverse_id": "00-0041048",
       "primary_event_ids": [
+        "news:1dd8f67b6b2eb0fad3807c8e",
         "news:66e759e04ed5bf2150c24c98"
       ],
       "related_event_ids": [
