@@ -6247,6 +6247,18 @@
         "news:fa95078996a27bb7adbb40fb"
       ]
     },
+    "00-0037487": {
+      "event_ids": [
+        "news:cba31ffa463bc2c8cff98815"
+      ],
+      "name": "Deven Thompkins",
+      "nfl_team": "LV",
+      "nflverse_id": "00-0037487",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:cba31ffa463bc2c8cff98815"
+      ]
+    },
     "00-0037525": {
       "event_ids": [
         "news:1c1830b640b7b33b8b39fa44",
@@ -6688,6 +6700,7 @@
         "news:c8754452636392d432b83335",
         "news:c8c5d4a207b5100fe87b5c1f",
         "news:caa76c1d978bd1fbbece6d40",
+        "news:cba31ffa463bc2c8cff98815",
         "news:ce3e51627516baf78633b05f",
         "news:d3f0286d1b18bdd6fcadb4c5",
         "news:d48bee60f3f60aa88eaff124",
@@ -6763,6 +6776,7 @@
         "news:c8754452636392d432b83335",
         "news:c8c5d4a207b5100fe87b5c1f",
         "news:caa76c1d978bd1fbbece6d40",
+        "news:cba31ffa463bc2c8cff98815",
         "news:ce3e51627516baf78633b05f",
         "news:d3f0286d1b18bdd6fcadb4c5",
         "news:d48bee60f3f60aa88eaff124",
@@ -7779,6 +7793,7 @@
         "news:72b61fdccad5b6f1faa1b340",
         "news:7ffb2d6f761930d6760933bc",
         "news:bc67b526451804f35dde876d",
+        "news:cba31ffa463bc2c8cff98815",
         "news:e17be22e451e6584c5be8b26",
         "news:e8dae8e974a2f165f1d56e1d"
       ],
@@ -7788,6 +7803,7 @@
       "primary_event_ids": [
         "news:4bcbbf5f52b1ff63e09eae51",
         "news:bc67b526451804f35dde876d",
+        "news:cba31ffa463bc2c8cff98815",
         "news:e8dae8e974a2f165f1d56e1d"
       ],
       "related_event_ids": [
@@ -7828,14 +7844,16 @@
     },
     "00-0038579": {
       "event_ids": [
-        "news:72b61fdccad5b6f1faa1b340"
+        "news:72b61fdccad5b6f1faa1b340",
+        "news:cba31ffa463bc2c8cff98815"
       ],
       "name": "Aidan O'Connell",
       "nfl_team": "LV",
       "nflverse_id": "00-0038579",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:72b61fdccad5b6f1faa1b340"
+        "news:72b61fdccad5b6f1faa1b340",
+        "news:cba31ffa463bc2c8cff98815"
       ]
     },
     "00-0038590": {
@@ -10758,6 +10776,7 @@
         "news:c57b57f2c41f4e5b81366e52",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c70431248515b3aec6607e82",
+        "news:cba31ffa463bc2c8cff98815",
         "news:ccea94471cd7f7df6f700320",
         "news:cefb870ea8133e505c2e6714",
         "news:d19d735f7ed1849b94fbf903",
@@ -11016,6 +11035,7 @@
         "news:c57b57f2c41f4e5b81366e52",
         "news:c58ac4d930b4fec037e8b4e1",
         "news:c70431248515b3aec6607e82",
+        "news:cba31ffa463bc2c8cff98815",
         "news:ccea94471cd7f7df6f700320",
         "news:cefb870ea8133e505c2e6714",
         "news:d19d735f7ed1849b94fbf903",
@@ -13577,6 +13597,7 @@
       "event_ids": [
         "news:253cfe541bb838400006109b",
         "news:9d919f3308c00d59cd351755",
+        "news:cba31ffa463bc2c8cff98815",
         "news:f16a56b714037bee16a38378"
       ],
       "name": "Jack Bech",
@@ -13587,7 +13608,8 @@
       ],
       "related_event_ids": [
         "news:253cfe541bb838400006109b",
-        "news:9d919f3308c00d59cd351755"
+        "news:9d919f3308c00d59cd351755",
+        "news:cba31ffa463bc2c8cff98815"
       ]
     },
     "00-0040730": {
@@ -15659,6 +15681,7 @@
         "news:a4a73567b8e391efc31f3eec",
         "news:b85fc0fc1e58b439933f312d",
         "news:b8f091131c65b6be254ee9b5",
+        "news:cba31ffa463bc2c8cff98815",
         "news:e17be22e451e6584c5be8b26",
         "news:e6331cccd5f92ad4968404d4"
       ],
@@ -15677,7 +15700,8 @@
         "news:e6331cccd5f92ad4968404d4"
       ],
       "related_event_ids": [
-        "news:b8f091131c65b6be254ee9b5"
+        "news:b8f091131c65b6be254ee9b5",
+        "news:cba31ffa463bc2c8cff98815"
       ]
     }
   },
