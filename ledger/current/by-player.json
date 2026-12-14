@@ -5714,6 +5714,7 @@
     },
     "00-0037197": {
       "event_ids": [
+        "news:089869aab5203f4f4dc1d83e",
         "news:0fbecc0a694d130758f1055f",
         "news:3fa7fd45f01ac8bdc2a0b5e6",
         "news:5f76cdc0e43a46092fa6372f",
@@ -5734,6 +5735,7 @@
         "news:f0c2e7a30cf11e9caaea957e"
       ],
       "related_event_ids": [
+        "news:089869aab5203f4f4dc1d83e",
         "news:0fbecc0a694d130758f1055f",
         "news:5f76cdc0e43a46092fa6372f",
         "news:7503ef900fd62834b6cf0444",
@@ -6683,6 +6685,7 @@
       "event_ids": [
         "news:0241d79d697dfc845320b27e",
         "news:03c3a62cab4d3b425f7fe2f4",
+        "news:089869aab5203f4f4dc1d83e",
         "news:0be066d0322c1c4e569b2f60",
         "news:12a3ffcb3ac16f5f86bbb624",
         "news:1375b2c00aa0252b8a83bd10",
@@ -6766,6 +6769,7 @@
       "related_event_ids": [
         "news:0241d79d697dfc845320b27e",
         "news:03c3a62cab4d3b425f7fe2f4",
+        "news:089869aab5203f4f4dc1d83e",
         "news:0be066d0322c1c4e569b2f60",
         "news:12a3ffcb3ac16f5f86bbb624",
         "news:16780842772834a3f328d1fd",
@@ -8941,6 +8945,7 @@
         "news:0241d79d697dfc845320b27e",
         "news:0548473fd871bf5c5876fca8",
         "news:061b696cd50734246f9a04df",
+        "news:089869aab5203f4f4dc1d83e",
         "news:0fbecc0a694d130758f1055f",
         "news:1b09ac862c65473b96bc7e9b",
         "news:3fa7fd45f01ac8bdc2a0b5e6",
@@ -8998,6 +9003,7 @@
       ],
       "related_event_ids": [
         "news:0548473fd871bf5c5876fca8",
+        "news:089869aab5203f4f4dc1d83e",
         "news:3fa7fd45f01ac8bdc2a0b5e6",
         "news:80ddf9973f6b3343c20048fc",
         "news:983860dc2d9a22d879f81b90",
@@ -9542,6 +9548,7 @@
     "00-0039364": {
       "event_ids": [
         "news:0241d79d697dfc845320b27e",
+        "news:089869aab5203f4f4dc1d83e",
         "news:3fa7fd45f01ac8bdc2a0b5e6",
         "news:5f76cdc0e43a46092fa6372f",
         "news:7503ef900fd62834b6cf0444",
@@ -9555,6 +9562,7 @@
       "nfl_team": "DET",
       "nflverse_id": "00-0039364",
       "primary_event_ids": [
+        "news:089869aab5203f4f4dc1d83e",
         "news:7503ef900fd62834b6cf0444",
         "news:fb455b78dea45e386fb99769"
       ],
