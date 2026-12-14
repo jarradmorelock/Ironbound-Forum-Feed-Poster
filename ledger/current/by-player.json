@@ -871,7 +871,8 @@
         "news:90014f38488688f462774c0f",
         "news:93f38174e7d6885f96ed1064",
         "news:be6ae8dc16e5c91330663264",
-        "news:e4937fe20d6150579bcafd69"
+        "news:e4937fe20d6150579bcafd69",
+        "news:f04c7020ed06cc13f3431789"
       ],
       "name": "Darren Waller",
       "nfl_team": "CAR",
@@ -886,7 +887,8 @@
       "related_event_ids": [
         "news:303c972e64ef85754c49f9df",
         "news:83c1fbc03829c88a880dd418",
-        "news:e4937fe20d6150579bcafd69"
+        "news:e4937fe20d6150579bcafd69",
+        "news:f04c7020ed06cc13f3431789"
       ]
     },
     "00-0032052": {
@@ -5539,14 +5541,16 @@
         "news:90014f38488688f462774c0f",
         "news:93f38174e7d6885f96ed1064",
         "news:e4937fe20d6150579bcafd69",
-        "news:e4fb3fc81002850dc698b9ba"
+        "news:e4fb3fc81002850dc698b9ba",
+        "news:f04c7020ed06cc13f3431789"
       ],
       "name": "Tommy Tremble",
       "nfl_team": "CAR",
       "nflverse_id": "00-0037005",
       "primary_event_ids": [
         "news:e4937fe20d6150579bcafd69",
-        "news:e4fb3fc81002850dc698b9ba"
+        "news:e4fb3fc81002850dc698b9ba",
+        "news:f04c7020ed06cc13f3431789"
       ],
       "related_event_ids": [
         "news:3b4168d9034b1de5ba78d40a",
