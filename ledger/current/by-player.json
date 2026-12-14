@@ -4134,6 +4134,18 @@
         "news:8fda59ea86ac425566a35b93"
       ]
     },
+    "00-0036271": {
+      "event_ids": [
+        "news:222d259a0bdb8781b05e9c54"
+      ],
+      "name": "Quez Watkins",
+      "nfl_team": "IND",
+      "nflverse_id": "00-0036271",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:222d259a0bdb8781b05e9c54"
+      ]
+    },
     "00-0036275": {
       "event_ids": [
         "news:2be2dcb15dafc9c0499df221",
@@ -9111,6 +9123,7 @@
     "00-0039290": {
       "event_ids": [
         "news:19a69ea9db041f6aefff7800",
+        "news:222d259a0bdb8781b05e9c54",
         "news:3f1e0be0c65439994431427d",
         "news:493bfaf494031b551a32185f",
         "news:50d0e3e8aa107e13496a951d",
@@ -9125,6 +9138,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:19a69ea9db041f6aefff7800",
+        "news:222d259a0bdb8781b05e9c54",
         "news:3f1e0be0c65439994431427d",
         "news:493bfaf494031b551a32185f",
         "news:50d0e3e8aa107e13496a951d",
@@ -10957,6 +10971,7 @@
     },
     "00-0039816": {
       "event_ids": [
+        "news:222d259a0bdb8781b05e9c54",
         "news:71456a74061018d702825f59"
       ],
       "name": "Anthony Gould",
@@ -10964,6 +10979,7 @@
       "nflverse_id": "00-0039816",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:222d259a0bdb8781b05e9c54",
         "news:71456a74061018d702825f59"
       ]
     },
@@ -11833,6 +11849,7 @@
         "news:0568605fe9f7890035b1e66a",
         "news:09436a9d6a1808d41892c0f9",
         "news:11fcbe677e681d636203b0df",
+        "news:222d259a0bdb8781b05e9c54",
         "news:2ae86ca2f1bec9de3f2c08df",
         "news:50c3a448be04998cf69323ba",
         "news:50fb80cecfadf520a46d86ce",
@@ -11853,6 +11870,7 @@
         "news:0568605fe9f7890035b1e66a",
         "news:09436a9d6a1808d41892c0f9",
         "news:11fcbe677e681d636203b0df",
+        "news:222d259a0bdb8781b05e9c54",
         "news:50c3a448be04998cf69323ba",
         "news:54bab30f6ccd21ee50dec7e8",
         "news:5b059c842ec4391fc1eaa5e0",
