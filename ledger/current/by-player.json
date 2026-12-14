@@ -7772,6 +7772,7 @@
     "00-0038563": {
       "event_ids": [
         "news:4bcbbf5f52b1ff63e09eae51",
+        "news:72b61fdccad5b6f1faa1b340",
         "news:7ffb2d6f761930d6760933bc",
         "news:bc67b526451804f35dde876d",
         "news:e17be22e451e6584c5be8b26",
@@ -7786,6 +7787,7 @@
         "news:e8dae8e974a2f165f1d56e1d"
       ],
       "related_event_ids": [
+        "news:72b61fdccad5b6f1faa1b340",
         "news:7ffb2d6f761930d6760933bc",
         "news:e17be22e451e6584c5be8b26"
       ]
@@ -7818,6 +7820,18 @@
       "related_event_ids": [
         "news:0be066d0322c1c4e569b2f60",
         "news:e66204750d3e868e226ee6d0"
+      ]
+    },
+    "00-0038579": {
+      "event_ids": [
+        "news:72b61fdccad5b6f1faa1b340"
+      ],
+      "name": "Aidan O'Connell",
+      "nfl_team": "LV",
+      "nflverse_id": "00-0038579",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:72b61fdccad5b6f1faa1b340"
       ]
     },
     "00-0038590": {
@@ -9521,6 +9535,7 @@
         "news:6e3f6c94b4f3607bf007a5dc",
         "news:71456a74061018d702825f59",
         "news:7175a55060db7f20e8c22a05",
+        "news:72b61fdccad5b6f1faa1b340",
         "news:73953cd0f0656c03e2c9ef8f",
         "news:73a24639ea16e271530f35a8",
         "news:7c559872831dcb67748baa23",
@@ -9631,6 +9646,7 @@
         "news:6e3f6c94b4f3607bf007a5dc",
         "news:71456a74061018d702825f59",
         "news:7175a55060db7f20e8c22a05",
+        "news:72b61fdccad5b6f1faa1b340",
         "news:73953cd0f0656c03e2c9ef8f",
         "news:73a24639ea16e271530f35a8",
         "news:7c559872831dcb67748baa23",
@@ -15632,6 +15648,7 @@
         "news:4c46572edef92fa3879a354c",
         "news:58cf21271977c2bd7576fa08",
         "news:5b2695486c350ce35bc1290d",
+        "news:72b61fdccad5b6f1faa1b340",
         "news:972fa9ca9f6a41b33cb2a324",
         "news:a4a73567b8e391efc31f3eec",
         "news:b85fc0fc1e58b439933f312d",
@@ -15646,6 +15663,7 @@
         "news:4c46572edef92fa3879a354c",
         "news:58cf21271977c2bd7576fa08",
         "news:5b2695486c350ce35bc1290d",
+        "news:72b61fdccad5b6f1faa1b340",
         "news:972fa9ca9f6a41b33cb2a324",
         "news:a4a73567b8e391efc31f3eec",
         "news:b85fc0fc1e58b439933f312d",
