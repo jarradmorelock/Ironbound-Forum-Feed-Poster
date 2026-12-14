@@ -9073,6 +9073,7 @@
     "00-0039163": {
       "event_ids": [
         "news:37e02e92c6ca16fb937017bc",
+        "news:39144b1aef9dd6297b132db5",
         "news:3ad992cec6dcdcdb7da22a42",
         "news:3cb68452b8ddd73a05b0b6aa",
         "news:759c9b1610b49134722746c6",
@@ -9090,6 +9091,7 @@
       "nfl_team": "HOU",
       "nflverse_id": "00-0039163",
       "primary_event_ids": [
+        "news:39144b1aef9dd6297b132db5",
         "news:3ad992cec6dcdcdb7da22a42",
         "news:3cb68452b8ddd73a05b0b6aa",
         "news:759c9b1610b49134722746c6",
