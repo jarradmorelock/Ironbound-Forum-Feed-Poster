@@ -3930,6 +3930,7 @@
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:dd230fa4b16e330e88063a21",
         "news:e2e2eedaadec1189f4206dd7",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:fb096bbbe23c01ab5a79605e"
       ],
       "name": "J.K. Dobbins",
@@ -3949,7 +3950,8 @@
         "news:a2c1246e1acc3b0c7fe8b334",
         "news:c8754452636392d432b83335",
         "news:d6ae3f2e5da86eb2507a9f2c",
-        "news:e2e2eedaadec1189f4206dd7"
+        "news:e2e2eedaadec1189f4206dd7",
+        "news:e65aa02968e59ddfdd245b5f"
       ]
     },
     "00-0036182": {
@@ -6753,6 +6755,7 @@
         "news:d9e943bd280b4c695fce45d7",
         "news:db3e642a6c70f2809524a2c0",
         "news:e25fc6fe0048b0523bbcd494",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:e6cef634985ed6ea1477469e",
         "news:ebd5511d70c6dd1e4c9df5aa",
         "news:ec75139fc434d962c2a915be",
@@ -6830,6 +6833,7 @@
         "news:d62b03ca13773a4f85a99fa3",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d9e943bd280b4c695fce45d7",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:e6cef634985ed6ea1477469e",
         "news:ebd5511d70c6dd1e4c9df5aa",
         "news:ec75139fc434d962c2a915be",
@@ -8054,7 +8058,8 @@
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
         "news:c79a0fcbb0dd03d5d0228152",
-        "news:d6ae3f2e5da86eb2507a9f2c"
+        "news:d6ae3f2e5da86eb2507a9f2c",
+        "news:e65aa02968e59ddfdd245b5f"
       ],
       "name": "Chris Rodriguez Jr.",
       "nfl_team": "JAX",
@@ -8075,7 +8080,8 @@
         "news:b8dc483d368b301a3bf5425a",
         "news:ba12012d04eb401b28616fe1",
         "news:ba18a8b626e2b4493b62e600",
-        "news:d6ae3f2e5da86eb2507a9f2c"
+        "news:d6ae3f2e5da86eb2507a9f2c",
+        "news:e65aa02968e59ddfdd245b5f"
       ]
     },
     "00-0038618": {
@@ -10921,6 +10927,7 @@
         "news:e4937fe20d6150579bcafd69",
         "news:e55180161372c1cfaa717509",
         "news:e5ee4ff4bc4f3f283ad1a29a",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:e6cef634985ed6ea1477469e",
         "news:e74f3d83332ff25ffa366892",
         "news:e7826bd17053debee2775935",
@@ -11184,6 +11191,7 @@
         "news:e4937fe20d6150579bcafd69",
         "news:e55180161372c1cfaa717509",
         "news:e5ee4ff4bc4f3f283ad1a29a",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:e6cef634985ed6ea1477469e",
         "news:e74f3d83332ff25ffa366892",
         "news:e7826bd17053debee2775935",
@@ -12609,14 +12617,16 @@
     },
     "00-0040238": {
       "event_ids": [
-        "news:94697422354eb0b83b45bdb9"
+        "news:94697422354eb0b83b45bdb9",
+        "news:e65aa02968e59ddfdd245b5f"
       ],
       "name": "LeQuint Allen Jr.",
       "nfl_team": "JAX",
       "nflverse_id": "00-0040238",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:94697422354eb0b83b45bdb9"
+        "news:94697422354eb0b83b45bdb9",
+        "news:e65aa02968e59ddfdd245b5f"
       ]
     },
     "00-0040242": {
@@ -13658,6 +13668,7 @@
         "news:c79a0fcbb0dd03d5d0228152",
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e41309749591b36db148513d",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:f256e34498822c60cfa74ff0",
         "news:f907166966d19456f2fae30b"
       ],
@@ -13686,6 +13697,7 @@
         "news:ba18a8b626e2b4493b62e600",
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:e41309749591b36db148513d",
+        "news:e65aa02968e59ddfdd245b5f",
         "news:f256e34498822c60cfa74ff0",
         "news:f907166966d19456f2fae30b"
       ],
