@@ -3229,6 +3229,18 @@
         "news:bf9a34aeebdaccc60f26f1f0"
       ]
     },
+    "00-0035525": {
+      "event_ids": [
+        "news:3cd7da6d6e2212c82da4e7bd"
+      ],
+      "name": "Devin Bush",
+      "nfl_team": "CHI",
+      "nflverse_id": "00-0035525",
+      "primary_event_ids": [
+        "news:3cd7da6d6e2212c82da4e7bd"
+      ],
+      "related_event_ids": []
+    },
     "00-0035537": {
       "event_ids": [
         "news:828e3d49c915b104a7d7663d"
