@@ -5971,13 +5971,15 @@
     },
     "00-0037244": {
       "event_ids": [
-        "news:3c15ffccc35e0638065c1ef2"
+        "news:3c15ffccc35e0638065c1ef2",
+        "news:7cdace2a7e2564b38921b73f"
       ],
       "name": "Devin Lloyd",
       "nfl_team": "CAR",
       "nflverse_id": "00-0037244",
       "primary_event_ids": [
-        "news:3c15ffccc35e0638065c1ef2"
+        "news:3c15ffccc35e0638065c1ef2",
+        "news:7cdace2a7e2564b38921b73f"
       ],
       "related_event_ids": []
     },
@@ -10595,14 +10597,16 @@
     },
     "00-0039759": {
       "event_ids": [
-        "news:3c15ffccc35e0638065c1ef2"
+        "news:3c15ffccc35e0638065c1ef2",
+        "news:7cdace2a7e2564b38921b73f"
       ],
       "name": "Jay Person",
       "nfl_team": "TB",
       "nflverse_id": "00-0039759",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:3c15ffccc35e0638065c1ef2"
+        "news:3c15ffccc35e0638065c1ef2",
+        "news:7cdace2a7e2564b38921b73f"
       ]
     },
     "00-0039792": {
