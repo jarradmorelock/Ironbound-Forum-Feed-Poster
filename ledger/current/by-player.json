@@ -3600,6 +3600,7 @@
         "news:0e229213bea7ef0ae56120f6",
         "news:14bb00900bad46b267ae9d2b",
         "news:278e6b2e26a4c0d99ae0a009",
+        "news:3c15ffccc35e0638065c1ef2",
         "news:64b0b8be152ab1fea5afb0a2",
         "news:6d0c5bc89f64a6e5946e9376",
         "news:79b8d372d2edc792249379f7",
@@ -3630,6 +3631,7 @@
         "news:0e229213bea7ef0ae56120f6",
         "news:14bb00900bad46b267ae9d2b",
         "news:278e6b2e26a4c0d99ae0a009",
+        "news:3c15ffccc35e0638065c1ef2",
         "news:64b0b8be152ab1fea5afb0a2",
         "news:79b8d372d2edc792249379f7",
         "news:84caab201fe7e7a5274c010d",
@@ -5954,6 +5956,18 @@
       "related_event_ids": [
         "news:12bcc6dda921cf348152a193"
       ]
+    },
+    "00-0037244": {
+      "event_ids": [
+        "news:3c15ffccc35e0638065c1ef2"
+      ],
+      "name": "Devin Lloyd",
+      "nfl_team": "CAR",
+      "nflverse_id": "00-0037244",
+      "primary_event_ids": [
+        "news:3c15ffccc35e0638065c1ef2"
+      ],
+      "related_event_ids": []
     },
     "00-0037247": {
       "event_ids": [
@@ -9948,6 +9962,7 @@
         "news:058bb5fae341293acc150b06",
         "news:09e0122acbc9582226fc9c6c",
         "news:1c23398206333231d3b433fa",
+        "news:3c15ffccc35e0638065c1ef2",
         "news:5b58c75e540f50514f533d8b",
         "news:65a0aba312b6e5e595e1a067",
         "news:749cd3bf2e949ea198500053",
@@ -9963,6 +9978,7 @@
         "news:058bb5fae341293acc150b06",
         "news:09e0122acbc9582226fc9c6c",
         "news:1c23398206333231d3b433fa",
+        "news:3c15ffccc35e0638065c1ef2",
         "news:5b58c75e540f50514f533d8b",
         "news:65a0aba312b6e5e595e1a067",
         "news:749cd3bf2e949ea198500053",
@@ -10563,6 +10579,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:a8f49316ff9fdc834e34986c"
+      ]
+    },
+    "00-0039759": {
+      "event_ids": [
+        "news:3c15ffccc35e0638065c1ef2"
+      ],
+      "name": "Jay Person",
+      "nfl_team": "TB",
+      "nflverse_id": "00-0039759",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:3c15ffccc35e0638065c1ef2"
       ]
     },
     "00-0039792": {
