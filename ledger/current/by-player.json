@@ -141,6 +141,7 @@
         "news:0241d79d697dfc845320b27e",
         "news:11a993edce3943ec0de56eca",
         "news:322740cd8ad79ba067ae6dea",
+        "news:5113a5a1d5dba5189288e963",
         "news:539f223c83c7e1e635bf5698",
         "news:5efc16620a439e6739de91b1",
         "news:d9dbcc99d2dacdfdb1216a02",
@@ -155,6 +156,7 @@
         "news:0241d79d697dfc845320b27e",
         "news:11a993edce3943ec0de56eca",
         "news:322740cd8ad79ba067ae6dea",
+        "news:5113a5a1d5dba5189288e963",
         "news:539f223c83c7e1e635bf5698",
         "news:5efc16620a439e6739de91b1",
         "news:d9dbcc99d2dacdfdb1216a02",
@@ -1144,6 +1146,7 @@
         "news:3f9df04b5578ef10ec10c8db",
         "news:416e1969150511473e7b22c3",
         "news:463c5f9292e3b5af0a2cc870",
+        "news:5113a5a1d5dba5189288e963",
         "news:5a382e948d38177f1a19175e",
         "news:5b3f3588f0ca8f0a33627ddf",
         "news:5ba8ebf69f4bead029eb2f01",
@@ -1209,6 +1212,7 @@
         "news:3f9df04b5578ef10ec10c8db",
         "news:416e1969150511473e7b22c3",
         "news:463c5f9292e3b5af0a2cc870",
+        "news:5113a5a1d5dba5189288e963",
         "news:5a382e948d38177f1a19175e",
         "news:5b3f3588f0ca8f0a33627ddf",
         "news:5ba8ebf69f4bead029eb2f01",
@@ -3108,6 +3112,7 @@
         "news:2895c73454026dda022593e1",
         "news:332e45f574e5b92bde4f99c7",
         "news:372c755e1459474251e133e8",
+        "news:5113a5a1d5dba5189288e963",
         "news:54c67af945eff0eedfa01598",
         "news:5c8fb1d532efcbbb67a56728",
         "news:7f135c7a5a85681728cd6f95",
@@ -3129,6 +3134,7 @@
         "news:2895c73454026dda022593e1",
         "news:332e45f574e5b92bde4f99c7",
         "news:372c755e1459474251e133e8",
+        "news:5113a5a1d5dba5189288e963",
         "news:54c67af945eff0eedfa01598",
         "news:5c8fb1d532efcbbb67a56728",
         "news:7f135c7a5a85681728cd6f95",
@@ -4780,6 +4786,7 @@
     "00-0036501": {
       "event_ids": [
         "news:1376c87f73ad15cbe6a9d358",
+        "news:5113a5a1d5dba5189288e963",
         "news:9f3fcd183911144273d2d857"
       ],
       "name": "Michael Carter II",
@@ -4788,6 +4795,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:1376c87f73ad15cbe6a9d358",
+        "news:5113a5a1d5dba5189288e963",
         "news:9f3fcd183911144273d2d857"
       ]
     },
@@ -5341,6 +5349,7 @@
     "00-0036924": {
       "event_ids": [
         "news:1376c87f73ad15cbe6a9d358",
+        "news:5113a5a1d5dba5189288e963",
         "news:9f3fcd183911144273d2d857"
       ],
       "name": "Michael Carter",
@@ -5349,6 +5358,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:1376c87f73ad15cbe6a9d358",
+        "news:5113a5a1d5dba5189288e963",
         "news:9f3fcd183911144273d2d857"
       ]
     },
@@ -6437,6 +6447,7 @@
     },
     "00-0037594": {
       "event_ids": [
+        "news:5113a5a1d5dba5189288e963",
         "news:9f3fcd183911144273d2d857"
       ],
       "name": "Julius Chestnut",
@@ -6444,6 +6455,7 @@
       "nflverse_id": "00-0037594",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:5113a5a1d5dba5189288e963",
         "news:9f3fcd183911144273d2d857"
       ]
     },
@@ -8786,6 +8798,7 @@
         "news:1376c87f73ad15cbe6a9d358",
         "news:265b96a6d5b429b2598e9c2f",
         "news:2895c73454026dda022593e1",
+        "news:5113a5a1d5dba5189288e963",
         "news:54c67af945eff0eedfa01598",
         "news:5c3a9480de4cf85d434eeac3",
         "news:63a0c049f8b5b03cf42fb0a6",
@@ -8810,6 +8823,7 @@
       ],
       "related_event_ids": [
         "news:2895c73454026dda022593e1",
+        "news:5113a5a1d5dba5189288e963",
         "news:54c67af945eff0eedfa01598",
         "news:8afd23e15e4ef2fb269ec627",
         "news:b31aa383775f83fb74d03292"
@@ -12662,6 +12676,18 @@
         "news:1584a2ae09daf786a5443340",
         "news:801af026e66392258740e0e0",
         "news:e4565d8d56dfc35a70c7c07f"
+      ]
+    },
+    "00-0040205": {
+      "event_ids": [
+        "news:5113a5a1d5dba5189288e963"
+      ],
+      "name": "Kalel Mullings",
+      "nfl_team": "TEN",
+      "nflverse_id": "00-0040205",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:5113a5a1d5dba5189288e963"
       ]
     },
     "00-0040215": {
