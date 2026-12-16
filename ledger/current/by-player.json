@@ -1140,6 +1140,7 @@
         "news:370bb2854d0e824af06b66ab",
         "news:39429ed7142b5384d324f3e6",
         "news:3981fee372f153ad1b1595f8",
+        "news:3b7e978df9ca54415f7d92b3",
         "news:3f9df04b5578ef10ec10c8db",
         "news:416e1969150511473e7b22c3",
         "news:463c5f9292e3b5af0a2cc870",
@@ -1204,6 +1205,7 @@
         "news:370bb2854d0e824af06b66ab",
         "news:39429ed7142b5384d324f3e6",
         "news:3981fee372f153ad1b1595f8",
+        "news:3b7e978df9ca54415f7d92b3",
         "news:3f9df04b5578ef10ec10c8db",
         "news:416e1969150511473e7b22c3",
         "news:463c5f9292e3b5af0a2cc870",
@@ -11506,6 +11508,7 @@
     "00-0039874": {
       "event_ids": [
         "news:1584a2ae09daf786a5443340",
+        "news:3b7e978df9ca54415f7d92b3",
         "news:6bd1d680376dddbb910484f6",
         "news:801af026e66392258740e0e0",
         "news:8b7cba3b703c77e2ca9e62c8",
@@ -11527,6 +11530,7 @@
         "news:e4565d8d56dfc35a70c7c07f"
       ],
       "related_event_ids": [
+        "news:3b7e978df9ca54415f7d92b3",
         "news:6bd1d680376dddbb910484f6",
         "news:8b7cba3b703c77e2ca9e62c8",
         "news:a1e3f34e8dba0339ea2159cc",
@@ -12611,6 +12615,7 @@
         "news:1584a2ae09daf786a5443340",
         "news:18bb358676faf126c3d7c530",
         "news:2df5b2859053d798cc9459ee",
+        "news:3b7e978df9ca54415f7d92b3",
         "news:56b946fd49bb132c4a0c63af",
         "news:587112a154a8a9f76f970113",
         "news:6bd1d680376dddbb910484f6",
@@ -12634,6 +12639,7 @@
         "news:10b551c26736b61868aeaa06",
         "news:18bb358676faf126c3d7c530",
         "news:2df5b2859053d798cc9459ee",
+        "news:3b7e978df9ca54415f7d92b3",
         "news:56b946fd49bb132c4a0c63af",
         "news:587112a154a8a9f76f970113",
         "news:6bd1d680376dddbb910484f6",
@@ -15005,6 +15011,7 @@
     "00-0041096": {
       "event_ids": [
         "news:15436cfd15b2f098cbf4e1e3",
+        "news:3b7e978df9ca54415f7d92b3",
         "news:7073141c792180dfa9f3c2ca",
         "news:a1e3f34e8dba0339ea2159cc",
         "news:ac348e7833a5f1cdbf04dd60",
@@ -15020,6 +15027,7 @@
         "news:ac348e7833a5f1cdbf04dd60"
       ],
       "related_event_ids": [
+        "news:3b7e978df9ca54415f7d92b3",
         "news:a1e3f34e8dba0339ea2159cc",
         "news:bbcea23fc1b69398021477aa",
         "news:f7f90f97c76807e006dbcc2f"
