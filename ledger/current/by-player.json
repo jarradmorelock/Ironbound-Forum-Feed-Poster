@@ -608,6 +608,7 @@
       "event_ids": [
         "news:300b75527cd31896998252fc",
         "news:507b0882018e176dc1e4d711",
+        "news:8e627b44eb01c5ef55fe95cf",
         "news:93bce5eb947aabcf5cd03fbb",
         "news:c9ef0b7feb36ab9d70f92392"
       ],
@@ -618,6 +619,7 @@
       "related_event_ids": [
         "news:300b75527cd31896998252fc",
         "news:507b0882018e176dc1e4d711",
+        "news:8e627b44eb01c5ef55fe95cf",
         "news:93bce5eb947aabcf5cd03fbb",
         "news:c9ef0b7feb36ab9d70f92392"
       ]
@@ -10411,14 +10413,16 @@
         "news:000f41396785370e8e910be3",
         "news:2428d06dac0d34870cb216c7",
         "news:34bcd4692d8ebbd77745b30b",
-        "news:4e1d79a30dcd7b6060743c35"
+        "news:4e1d79a30dcd7b6060743c35",
+        "news:8e627b44eb01c5ef55fe95cf"
       ],
       "name": "Kedon Slovis",
       "nfl_team": "GB",
       "nflverse_id": "00-0039577",
       "primary_event_ids": [
         "news:000f41396785370e8e910be3",
-        "news:4e1d79a30dcd7b6060743c35"
+        "news:4e1d79a30dcd7b6060743c35",
+        "news:8e627b44eb01c5ef55fe95cf"
       ],
       "related_event_ids": [
         "news:2428d06dac0d34870cb216c7",
