@@ -6623,6 +6623,7 @@
     },
     "00-0037746": {
       "event_ids": [
+        "news:0633aaa8a3033c290f63942b",
         "news:1b4958d2900deb0d24d6ad1e",
         "news:4c0bbd9c88f4be6ce7f30ead",
         "news:578c3bdd73c20d4460bcf8d5",
@@ -6634,6 +6635,7 @@
       "nfl_team": "ATL",
       "nflverse_id": "00-0037746",
       "primary_event_ids": [
+        "news:0633aaa8a3033c290f63942b",
         "news:1b4958d2900deb0d24d6ad1e",
         "news:4c0bbd9c88f4be6ce7f30ead",
         "news:578c3bdd73c20d4460bcf8d5",
@@ -7680,6 +7682,7 @@
     },
     "00-0038542": {
       "event_ids": [
+        "news:0633aaa8a3033c290f63942b",
         "news:1b4958d2900deb0d24d6ad1e",
         "news:31ce11138b261d4058da93a6",
         "news:3ee980249f53a8fa31d9247e",
@@ -7719,6 +7722,7 @@
         "news:fcb7d254a6696f766d9c16d2"
       ],
       "related_event_ids": [
+        "news:0633aaa8a3033c290f63942b",
         "news:1b4958d2900deb0d24d6ad1e",
         "news:31ce11138b261d4058da93a6",
         "news:4c0bbd9c88f4be6ce7f30ead",
@@ -10473,6 +10477,7 @@
     },
     "00-0039652": {
       "event_ids": [
+        "news:0633aaa8a3033c290f63942b",
         "news:93ed49c887b1d6a91bc51f12",
         "news:ab924f02731aaab57f566449",
         "news:cb2b08e35a5f2829bcc03acf"
@@ -10482,6 +10487,7 @@
       "nflverse_id": "00-0039652",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:0633aaa8a3033c290f63942b",
         "news:93ed49c887b1d6a91bc51f12",
         "news:ab924f02731aaab57f566449",
         "news:cb2b08e35a5f2829bcc03acf"
@@ -10497,6 +10503,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:31f06eb3627b7d687b55e603"
+      ]
+    },
+    "00-0039658": {
+      "event_ids": [
+        "news:0633aaa8a3033c290f63942b"
+      ],
+      "name": "Akeem Dent",
+      "nfl_team": "LAC",
+      "nflverse_id": "00-0039658",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:0633aaa8a3033c290f63942b"
       ]
     },
     "00-0039710": {
@@ -15495,6 +15513,7 @@
     "00-0041406": {
       "event_ids": [
         "news:05782586edd8681d3f632655",
+        "news:0633aaa8a3033c290f63942b",
         "news:203d67698f81c51d890cc342",
         "news:35bf24f82c1649595a93f433",
         "news:50d0e3e8aa107e13496a951d",
@@ -15516,6 +15535,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:05782586edd8681d3f632655",
+        "news:0633aaa8a3033c290f63942b",
         "news:203d67698f81c51d890cc342",
         "news:35bf24f82c1649595a93f433",
         "news:50d0e3e8aa107e13496a951d",
