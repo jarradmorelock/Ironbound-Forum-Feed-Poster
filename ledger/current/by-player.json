@@ -10857,6 +10857,7 @@
         "news:2a11b3acf9923cc7e9416b2e",
         "news:2a83b09d5e3c62f608369157",
         "news:2d8616eedc8a1dab5d08dc5e",
+        "news:2e2defe5387248b5af0b10bd",
         "news:2f2fc744229b93b3be615803",
         "news:30c9c2af901ee2562303e7ac",
         "news:31ce11138b261d4058da93a6",
@@ -11123,6 +11124,7 @@
         "news:2a11b3acf9923cc7e9416b2e",
         "news:2a83b09d5e3c62f608369157",
         "news:2d8616eedc8a1dab5d08dc5e",
+        "news:2e2defe5387248b5af0b10bd",
         "news:2f2fc744229b93b3be615803",
         "news:30c9c2af901ee2562303e7ac",
         "news:31ce11138b261d4058da93a6",
@@ -13061,6 +13063,18 @@
         "news:316b4dd4d719cdc7015b080d",
         "news:821fa70416ef2e08c5645b5d"
       ]
+    },
+    "00-0040530": {
+      "event_ids": [
+        "news:2e2defe5387248b5af0b10bd"
+      ],
+      "name": "Ben Sauls",
+      "nfl_team": "NYG",
+      "nflverse_id": "00-0040530",
+      "primary_event_ids": [
+        "news:2e2defe5387248b5af0b10bd"
+      ],
+      "related_event_ids": []
     },
     "00-0040547": {
       "event_ids": [
@@ -15167,6 +15181,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:71456a74061018d702825f59"
+      ]
+    },
+    "00-0041145": {
+      "event_ids": [
+        "news:2e2defe5387248b5af0b10bd"
+      ],
+      "name": "Dominic Zvada",
+      "nfl_team": "NYG",
+      "nflverse_id": "00-0041145",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:2e2defe5387248b5af0b10bd"
       ]
     },
     "00-0041153": {
