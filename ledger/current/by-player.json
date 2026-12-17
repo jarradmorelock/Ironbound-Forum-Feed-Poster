@@ -5251,6 +5251,7 @@
         "news:539f223c83c7e1e635bf5698",
         "news:5c9d6f1da561a0376369bec7",
         "news:5eaeb2f03aa2806ea3fa0bff",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:63d4ea991506ec0fa2304c65",
         "news:64154dc95e33a4c602675a2d",
         "news:75c729e2909b2695469c436d",
@@ -5309,6 +5310,7 @@
         "news:3cee59ea0f35ec0b4ae11eab",
         "news:4ef5c77f9830f2656c79cc32",
         "news:536395cc5c2f30b9af7087fd",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:7dd859216b3bba49d57c92ab",
         "news:7f53a50357d9ece821871fb0",
         "news:9b95f4f13afa501db06b4b02",
@@ -5572,6 +5574,7 @@
     },
     "00-0036980": {
       "event_ids": [
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:fac0c1ec37a88fbbd9c5500c"
       ],
       "name": "Elijah Moore",
@@ -5579,6 +5582,7 @@
       "nflverse_id": "00-0036980",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:fac0c1ec37a88fbbd9c5500c"
       ]
     },
@@ -12093,6 +12097,7 @@
         "news:375b767eee92ddd8472b67ec",
         "news:4216eeb422639790f5e7e748",
         "news:5c9d6f1da561a0376369bec7",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:75c729e2909b2695469c436d",
         "news:a5170c5864dea718adc86fc4",
         "news:ad4cc201db13372eeddc520e",
@@ -12108,6 +12113,7 @@
       "nflverse_id": "00-0040024",
       "primary_event_ids": [
         "news:00c503483783fa1ebca89065",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:c9e38a1e6bb17df529d73207"
       ],
       "related_event_ids": [
@@ -14371,6 +14377,7 @@
         "news:49951f62639582588c9f44ff",
         "news:4e9d9031ae5c8e7ac6c7abcb",
         "news:5c9d6f1da561a0376369bec7",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:75c729e2909b2695469c436d",
         "news:7d010be232bf7d702334b3e9",
         "news:962ec5d6fb79c98b21adba3a",
@@ -14401,6 +14408,7 @@
         "news:375b767eee92ddd8472b67ec",
         "news:4216eeb422639790f5e7e748",
         "news:5c9d6f1da561a0376369bec7",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:75c729e2909b2695469c436d",
         "news:ad4cc201db13372eeddc520e",
         "news:d9dbcc99d2dacdfdb1216a02",
@@ -15356,6 +15364,7 @@
         "news:539f223c83c7e1e635bf5698",
         "news:5c9d6f1da561a0376369bec7",
         "news:5eaeb2f03aa2806ea3fa0bff",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:63d4ea991506ec0fa2304c65",
         "news:64154dc95e33a4c602675a2d",
         "news:75c729e2909b2695469c436d",
@@ -15403,6 +15412,7 @@
         "news:539f223c83c7e1e635bf5698",
         "news:5c9d6f1da561a0376369bec7",
         "news:5eaeb2f03aa2806ea3fa0bff",
+        "news:5fe480e7d6bae95cd943ecf2",
         "news:63d4ea991506ec0fa2304c65",
         "news:64154dc95e33a4c602675a2d",
         "news:75c729e2909b2695469c436d",
