@@ -8622,6 +8622,7 @@
         "news:2a11b3acf9923cc7e9416b2e",
         "news:4310348df99c73936b308aae",
         "news:54c5bb83b779f6e3600f6268",
+        "news:68fcc609e09c6a3209d88a1e",
         "news:69577aefeb1b8a08676bf79d",
         "news:e14211cc79107fe2eca035da",
         "news:ec3fb719b4ca5131873e0e9e"
@@ -8632,6 +8633,7 @@
       "primary_event_ids": [
         "news:2a11b3acf9923cc7e9416b2e",
         "news:4310348df99c73936b308aae",
+        "news:68fcc609e09c6a3209d88a1e",
         "news:e14211cc79107fe2eca035da"
       ],
       "related_event_ids": [
@@ -9361,6 +9363,7 @@
         "news:52f42566e5c66bcbe7484ffe",
         "news:54c5bb83b779f6e3600f6268",
         "news:56d51f01cb689b2f4e7fa5f2",
+        "news:68fcc609e09c6a3209d88a1e",
         "news:69577aefeb1b8a08676bf79d",
         "news:6b48dd3d387c2eeaa4e9d2da",
         "news:7dda0269bbe040f81762fbe9",
@@ -9384,6 +9387,7 @@
         "news:52f42566e5c66bcbe7484ffe",
         "news:54c5bb83b779f6e3600f6268",
         "news:56d51f01cb689b2f4e7fa5f2",
+        "news:68fcc609e09c6a3209d88a1e",
         "news:69577aefeb1b8a08676bf79d",
         "news:6b48dd3d387c2eeaa4e9d2da",
         "news:7dda0269bbe040f81762fbe9",
@@ -13064,6 +13068,18 @@
       "related_event_ids": [
         "news:a1b1077de91a3dee0f0c9a2c",
         "news:a49488e797b7ea7e7959a485"
+      ]
+    },
+    "00-0040429": {
+      "event_ids": [
+        "news:68fcc609e09c6a3209d88a1e"
+      ],
+      "name": "Josh Williams",
+      "nfl_team": "TB",
+      "nflverse_id": "00-0040429",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:68fcc609e09c6a3209d88a1e"
       ]
     },
     "00-0040464": {
