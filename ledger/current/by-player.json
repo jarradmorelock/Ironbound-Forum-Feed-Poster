@@ -5761,6 +5761,7 @@
         "news:bc7ef8afb92fd69a90adb6c8",
         "news:c0b6293cb2538eb44f40d88b",
         "news:d348a973539ed4794a253993",
+        "news:e676e80b3d31ef83fa5d8f0f",
         "news:fb301a942a3427c84dae8dca"
       ],
       "name": "Bam Knight",
@@ -5778,7 +5779,8 @@
       ],
       "related_event_ids": [
         "news:118d7c64477a0af9d8c4d94d",
-        "news:18b2f3883cb10f76bd7659b9"
+        "news:18b2f3883cb10f76bd7659b9",
+        "news:e676e80b3d31ef83fa5d8f0f"
       ]
     },
     "00-0037190": {
@@ -14601,6 +14603,7 @@
         "news:d348a973539ed4794a253993",
         "news:d3af947a78d7bb1ff36cf86e",
         "news:e54c2dbb508b79240a754253",
+        "news:e676e80b3d31ef83fa5d8f0f",
         "news:fdb76c7cc006322288f24f91",
         "news:fe90082e9170c4da8f585130"
       ],
@@ -14625,6 +14628,7 @@
         "news:d0b67ad80d76f1dd27c3e776",
         "news:d3af947a78d7bb1ff36cf86e",
         "news:e54c2dbb508b79240a754253",
+        "news:e676e80b3d31ef83fa5d8f0f",
         "news:fe90082e9170c4da8f585130"
       ],
       "related_event_ids": [
