@@ -353,6 +353,7 @@
         "news:1533e5a565ecdee93171c572",
         "news:167e4084e2ee9adca6ab8874",
         "news:28b7361c13bd494daded084d",
+        "news:293292e785eaee16d341839e",
         "news:295835421173cbeb80a5b1d4",
         "news:29ae953892ce9de6f582aaca",
         "news:2bacdaaf8e1cbc9208f782d2",
@@ -416,6 +417,7 @@
         "news:1533e5a565ecdee93171c572",
         "news:167e4084e2ee9adca6ab8874",
         "news:28b7361c13bd494daded084d",
+        "news:293292e785eaee16d341839e",
         "news:295835421173cbeb80a5b1d4",
         "news:29ae953892ce9de6f582aaca",
         "news:2bacdaaf8e1cbc9208f782d2",
@@ -4056,6 +4058,7 @@
     "00-0036223": {
       "event_ids": [
         "news:27bac35aeb001e44fe6e9207",
+        "news:293292e785eaee16d341839e",
         "news:2a9f5d31fc5a879c165f7958",
         "news:3c46b81fd56af8c5c5953492",
         "news:3c9c989b7f8b450611154b89",
@@ -4093,6 +4096,7 @@
         "news:df9f2289d18b57c7eadb5d61"
       ],
       "related_event_ids": [
+        "news:293292e785eaee16d341839e",
         "news:5443eb8ddcee14d3fe062a3b",
         "news:910cb1e618c411a8af8fa967",
         "news:d3f0286d1b18bdd6fcadb4c5"
@@ -6372,6 +6376,7 @@
       "event_ids": [
         "news:239837ab85a1ad6d0d3b3a3b",
         "news:27bac35aeb001e44fe6e9207",
+        "news:293292e785eaee16d341839e",
         "news:3c46b81fd56af8c5c5953492",
         "news:5443eb8ddcee14d3fe062a3b",
         "news:8caaa09c2e67b5443e95b9c5",
@@ -6393,6 +6398,7 @@
       "related_event_ids": [
         "news:239837ab85a1ad6d0d3b3a3b",
         "news:27bac35aeb001e44fe6e9207",
+        "news:293292e785eaee16d341839e",
         "news:3c46b81fd56af8c5c5953492",
         "news:5443eb8ddcee14d3fe062a3b",
         "news:8caaa09c2e67b5443e95b9c5",
@@ -15256,6 +15262,7 @@
     },
     "00-0041125": {
       "event_ids": [
+        "news:293292e785eaee16d341839e",
         "news:5443eb8ddcee14d3fe062a3b",
         "news:57a6f9bb324339bfb3af60d7",
         "news:8caaa09c2e67b5443e95b9c5",
@@ -15269,6 +15276,7 @@
       "nfl_team": "IND",
       "nflverse_id": "00-0041125",
       "primary_event_ids": [
+        "news:293292e785eaee16d341839e",
         "news:5443eb8ddcee14d3fe062a3b",
         "news:57a6f9bb324339bfb3af60d7",
         "news:910cb1e618c411a8af8fa967",
