@@ -5491,6 +5491,7 @@
         "news:8ff816c6080717e00d78e6c9",
         "news:a7b13977fee7edff1744812f",
         "news:b0b8011419e433e4de61ca5f",
+        "news:b62f3c7ae6243172107656d5",
         "news:b91c05d65cd9e192b57fcd46",
         "news:bdef85129e4f89e2b0210a2a",
         "news:e3b70d217a5a655cedb9ffbf",
@@ -5511,6 +5512,7 @@
         "news:822a6216da81a9142b967a7a",
         "news:a7b13977fee7edff1744812f",
         "news:b0b8011419e433e4de61ca5f",
+        "news:b62f3c7ae6243172107656d5",
         "news:bdef85129e4f89e2b0210a2a",
         "news:e3b70d217a5a655cedb9ffbf",
         "news:f41fbd7e98f23b904a40ddd2"
@@ -12786,6 +12788,7 @@
       "event_ids": [
         "news:32ce392359c9e4607b257463",
         "news:49048d9f1fb646fb7bebf8e0",
+        "news:b62f3c7ae6243172107656d5",
         "news:b91c05d65cd9e192b57fcd46"
       ],
       "name": "Quinn Ewers",
@@ -12795,6 +12798,7 @@
       "related_event_ids": [
         "news:32ce392359c9e4607b257463",
         "news:49048d9f1fb646fb7bebf8e0",
+        "news:b62f3c7ae6243172107656d5",
         "news:b91c05d65cd9e192b57fcd46"
       ]
     },
@@ -14518,6 +14522,7 @@
         "news:518a4a093ea8a8a221ecdcf7",
         "news:6718c3dc26deb047e7d7030e",
         "news:ade9d8326066f2a16b61faa4",
+        "news:b62f3c7ae6243172107656d5",
         "news:b91c05d65cd9e192b57fcd46",
         "news:baab3b21eec6beb687b52f88",
         "news:e6011991f9fbe0d2e8be7f08"
@@ -14532,6 +14537,7 @@
         "news:518a4a093ea8a8a221ecdcf7",
         "news:6718c3dc26deb047e7d7030e",
         "news:ade9d8326066f2a16b61faa4",
+        "news:b62f3c7ae6243172107656d5",
         "news:b91c05d65cd9e192b57fcd46",
         "news:baab3b21eec6beb687b52f88",
         "news:e6011991f9fbe0d2e8be7f08"
