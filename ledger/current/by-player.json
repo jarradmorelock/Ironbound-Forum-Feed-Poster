@@ -4354,12 +4354,14 @@
     "00-0036309": {
       "event_ids": [
         "news:4bc8684eeb60bdcfe2a37890",
+        "news:73e4fa74a09529c67062fe54",
         "news:e66204750d3e868e226ee6d0"
       ],
       "name": "Darnell Mooney",
       "nfl_team": "NYG",
       "nflverse_id": "00-0036309",
       "primary_event_ids": [
+        "news:73e4fa74a09529c67062fe54",
         "news:e66204750d3e868e226ee6d0"
       ],
       "related_event_ids": [
@@ -11090,6 +11092,7 @@
         "news:729c7878f0d986d81ed3cb2e",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
+        "news:73e4fa74a09529c67062fe54",
         "news:752e82ec9f204a38e36b4db6",
         "news:757cd80a3e651e721f110b16",
         "news:764186049292531c24cf982c",
@@ -11358,6 +11361,7 @@
         "news:729c7878f0d986d81ed3cb2e",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
+        "news:73e4fa74a09529c67062fe54",
         "news:752e82ec9f204a38e36b4db6",
         "news:757cd80a3e651e721f110b16",
         "news:764186049292531c24cf982c",
