@@ -12832,13 +12832,16 @@
       "event_ids": [
         "news:32ce392359c9e4607b257463",
         "news:49048d9f1fb646fb7bebf8e0",
+        "news:929e1362af09c1e54aed1179",
         "news:b62f3c7ae6243172107656d5",
         "news:b91c05d65cd9e192b57fcd46"
       ],
       "name": "Quinn Ewers",
       "nfl_team": "JAX",
       "nflverse_id": "00-0040234",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:929e1362af09c1e54aed1179"
+      ],
       "related_event_ids": [
         "news:32ce392359c9e4607b257463",
         "news:49048d9f1fb646fb7bebf8e0",
