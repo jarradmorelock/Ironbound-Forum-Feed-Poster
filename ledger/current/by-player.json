@@ -3,6 +3,7 @@
     "00-0022531": {
       "event_ids": [
         "news:1c1830b640b7b33b8b39fa44",
+        "news:99499a8237efaacda21ce8e6",
         "news:b2e0fa8cb758ee3ca2445dbb"
       ],
       "name": "Jason Peters",
@@ -11,6 +12,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:1c1830b640b7b33b8b39fa44",
+        "news:99499a8237efaacda21ce8e6",
         "news:b2e0fa8cb758ee3ca2445dbb"
       ]
     },
@@ -854,6 +856,7 @@
         "news:43e563bc0de7a7d020311949",
         "news:512328134e86f5e4f728c2fe",
         "news:793b434a9f32abab1f8f25ed",
+        "news:99499a8237efaacda21ce8e6",
         "news:a61f4cd6af556475f634c077",
         "news:ade9d8326066f2a16b61faa4",
         "news:b9a51e9b338b430e970ca979",
@@ -881,6 +884,7 @@
       ],
       "related_event_ids": [
         "news:197bd25b2e08e22adf5d2f2b",
+        "news:99499a8237efaacda21ce8e6",
         "news:b9a51e9b338b430e970ca979"
       ]
     },
@@ -1174,6 +1178,7 @@
         "news:936a5e56a3b6a237cf0b1992",
         "news:967a082278902767213af092",
         "news:97389f5760fa0c9ce9ac661f",
+        "news:99499a8237efaacda21ce8e6",
         "news:997c9b83441ddc406347ca71",
         "news:a02e426ec298548e06adab2a",
         "news:a55118587f3fe963c96df05e",
@@ -1240,6 +1245,7 @@
         "news:936a5e56a3b6a237cf0b1992",
         "news:967a082278902767213af092",
         "news:97389f5760fa0c9ce9ac661f",
+        "news:99499a8237efaacda21ce8e6",
         "news:997c9b83441ddc406347ca71",
         "news:a02e426ec298548e06adab2a",
         "news:a55118587f3fe963c96df05e",
@@ -4212,6 +4218,7 @@
         "news:47d9cc7dacbbd2f6a6daa938",
         "news:79dff701b8164edc9f56af25",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:99499a8237efaacda21ce8e6",
         "news:b56a02a300ca5cc2327d4adb",
         "news:b92d0fbedebbdfd719a7616c",
         "news:b9a51e9b338b430e970ca979",
@@ -4235,6 +4242,7 @@
       "related_event_ids": [
         "news:79dff701b8164edc9f56af25",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:99499a8237efaacda21ce8e6",
         "news:b9a51e9b338b430e970ca979"
       ]
     },
@@ -5013,7 +5021,8 @@
     },
     "00-0036626": {
       "event_ids": [
-        "news:79dff701b8164edc9f56af25"
+        "news:79dff701b8164edc9f56af25",
+        "news:99499a8237efaacda21ce8e6"
       ],
       "name": "Dyami Brown",
       "nfl_team": "WAS",
@@ -5021,7 +5030,9 @@
       "primary_event_ids": [
         "news:79dff701b8164edc9f56af25"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:99499a8237efaacda21ce8e6"
+      ]
     },
     "00-0036646": {
       "event_ids": [
@@ -6764,7 +6775,8 @@
     "00-0037809": {
       "event_ids": [
         "news:2ec4678a58c489157798989a",
-        "news:3330746cbd0f740ae557f0b8"
+        "news:3330746cbd0f740ae557f0b8",
+        "news:99499a8237efaacda21ce8e6"
       ],
       "name": "Chig Okonkwo",
       "nfl_team": "WAS",
@@ -6773,7 +6785,9 @@
         "news:2ec4678a58c489157798989a",
         "news:3330746cbd0f740ae557f0b8"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:99499a8237efaacda21ce8e6"
+      ]
     },
     "00-0037816": {
       "event_ids": [
@@ -14972,6 +14986,7 @@
         "news:7d01e3839a0679dd94b907cc",
         "news:81489155414c6abf1c66d8b7",
         "news:8296154d70081bacc8442b22",
+        "news:99499a8237efaacda21ce8e6",
         "news:b9a51e9b338b430e970ca979",
         "news:baab3b21eec6beb687b52f88"
       ],
@@ -14983,6 +14998,7 @@
         "news:7d01e3839a0679dd94b907cc",
         "news:81489155414c6abf1c66d8b7",
         "news:8296154d70081bacc8442b22",
+        "news:99499a8237efaacda21ce8e6",
         "news:b9a51e9b338b430e970ca979",
         "news:baab3b21eec6beb687b52f88"
       ],
