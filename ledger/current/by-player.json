@@ -476,6 +476,7 @@
       "event_ids": [
         "news:1424e16c6e03bb908413b725",
         "news:25fbe22dd68d1fb8a0994eea",
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:4e6946a88520dd637faedf58",
         "news:50fb80cecfadf520a46d86ce",
         "news:6c938f124ba297c9726fa3b2",
@@ -495,6 +496,7 @@
       "primary_event_ids": [
         "news:1424e16c6e03bb908413b725",
         "news:25fbe22dd68d1fb8a0994eea",
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:4e6946a88520dd637faedf58",
         "news:6c938f124ba297c9726fa3b2",
         "news:79fa7956360c84c38d59aa9e",
@@ -740,6 +742,7 @@
         "news:25cf6f8b080b1ffa1dbe8f43",
         "news:295835421173cbeb80a5b1d4",
         "news:303afde0ec557bedd7766c14",
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:54c672d52b0ea565aa5ce8f3",
         "news:57271c233f7079bd228f10a0",
@@ -801,6 +804,7 @@
         "news:f84b9d09908cda13b523c2a7"
       ],
       "related_event_ids": [
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:98054b2e4f8d13b9c2096ff2"
       ]
     },
@@ -3748,6 +3752,7 @@
         "news:203d67698f81c51d890cc342",
         "news:2401c85df362ec0d31e71b65",
         "news:25729d4744039812c50081f4",
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:553487d58c33c934c5a0316e",
         "news:56b0c7fc71d66b0589f3adea",
@@ -3795,6 +3800,7 @@
         "news:d62b03ca13773a4f85a99fa3"
       ],
       "related_event_ids": [
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:514e56ea8fcae8b5d8ed18e9",
         "news:8b2c79ca023c65073f8acdd4",
         "news:94fa663aa3ef96665fdeb7d3",
@@ -16091,6 +16097,7 @@
     "00-0041534": {
       "event_ids": [
         "news:25fbe22dd68d1fb8a0994eea",
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:4e6946a88520dd637faedf58",
         "news:50fb80cecfadf520a46d86ce",
         "news:6c938f124ba297c9726fa3b2",
@@ -16107,6 +16114,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:25fbe22dd68d1fb8a0994eea",
+        "news:4cd696d9a3ce956126f3c2b8",
         "news:4e6946a88520dd637faedf58",
         "news:50fb80cecfadf520a46d86ce",
         "news:6c938f124ba297c9726fa3b2",
