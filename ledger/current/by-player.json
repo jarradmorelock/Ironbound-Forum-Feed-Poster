@@ -1721,6 +1721,7 @@
     },
     "00-0033526": {
       "event_ids": [
+        "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55",
         "news:b41e96a12017c8b29af9e56d"
       ],
@@ -1728,6 +1729,7 @@
       "nfl_team": "CIN",
       "nflverse_id": "00-0033526",
       "primary_event_ids": [
+        "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55"
       ],
       "related_event_ids": [
@@ -3664,6 +3666,7 @@
         "news:79b8d372d2edc792249379f7",
         "news:84caab201fe7e7a5274c010d",
         "news:862ba75bf952e53c4c71f35e",
+        "news:9325d6225538eea7d9fbdfa3",
         "news:9430870e9a2c9f307feccdd5",
         "news:9885d87be456777f0da55d84",
         "news:a2dd3a54d75f9e8d80d543b2",
@@ -3694,6 +3697,7 @@
         "news:79b8d372d2edc792249379f7",
         "news:84caab201fe7e7a5274c010d",
         "news:862ba75bf952e53c4c71f35e",
+        "news:9325d6225538eea7d9fbdfa3",
         "news:9885d87be456777f0da55d84",
         "news:a2dd3a54d75f9e8d80d543b2",
         "news:a2fa5e03bedd4193180f2463",
@@ -5210,6 +5214,7 @@
         "news:62412e325cec7110f38f3f90",
         "news:65261ebb894254ff8454eed0",
         "news:8ffe4f919fababb3ef77f819",
+        "news:9325d6225538eea7d9fbdfa3",
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
         "news:b41e96a12017c8b29af9e56d",
@@ -5234,6 +5239,7 @@
       "related_event_ids": [
         "news:65261ebb894254ff8454eed0",
         "news:8ffe4f919fababb3ef77f819",
+        "news:9325d6225538eea7d9fbdfa3",
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
         "news:b41e96a12017c8b29af9e56d",
@@ -8113,6 +8119,7 @@
         "news:4111d97c2c9df4a251e8933b",
         "news:8e549771df7d6e6fa580867b",
         "news:8ffe4f919fababb3ef77f819",
+        "news:9325d6225538eea7d9fbdfa3",
         "news:972e2bb1ade13ada0e79bcb5",
         "news:a135e7d577efa0f833d3450b",
         "news:a56559875d9edfa1cb8342ef",
@@ -8139,7 +8146,9 @@
         "news:e15c83fe47868356e29f5851",
         "news:e9f92bb976c914554ca83493"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:9325d6225538eea7d9fbdfa3"
+      ]
     },
     "00-0038606": {
       "event_ids": [
