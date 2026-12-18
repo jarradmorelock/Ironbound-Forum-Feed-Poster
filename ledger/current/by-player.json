@@ -14201,12 +14201,14 @@
         "news:253cfe541bb838400006109b",
         "news:9d919f3308c00d59cd351755",
         "news:cba31ffa463bc2c8cff98815",
+        "news:db795350eca20a62f667e533",
         "news:f16a56b714037bee16a38378"
       ],
       "name": "Jack Bech",
       "nfl_team": "LV",
       "nflverse_id": "00-0040729",
       "primary_event_ids": [
+        "news:db795350eca20a62f667e533",
         "news:f16a56b714037bee16a38378"
       ],
       "related_event_ids": [
