@@ -614,6 +614,18 @@
         "news:f578056da7a35ecc5c91839e"
       ]
     },
+    "00-0031136": {
+      "event_ids": [
+        "news:ee34aca0617dca5c3b3cbd98"
+      ],
+      "name": "Chris Boswell",
+      "nfl_team": "PIT",
+      "nflverse_id": "00-0031136",
+      "primary_event_ids": [
+        "news:ee34aca0617dca5c3b3cbd98"
+      ],
+      "related_event_ids": []
+    },
     "00-0031177": {
       "event_ids": [
         "news:300b75527cd31896998252fc",
@@ -2154,6 +2166,18 @@
         "news:f0d388577310e8c9fb22ca0e"
       ],
       "related_event_ids": []
+    },
+    "00-0034084": {
+      "event_ids": [
+        "news:ee34aca0617dca5c3b3cbd98"
+      ],
+      "name": "Mike Badgley",
+      "nfl_team": "BUF",
+      "nflverse_id": "00-0034084",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:ee34aca0617dca5c3b3cbd98"
+      ]
     },
     "00-0034177": {
       "event_ids": [
@@ -11243,6 +11267,7 @@
         "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
         "news:eda0d4d2d41bdd1014c41c4d",
+        "news:ee34aca0617dca5c3b3cbd98",
         "news:efbc025b69db0ba73653584f",
         "news:f08fe2bb9baba85b1f0f3d19",
         "news:f16a56b714037bee16a38378",
@@ -11512,6 +11537,7 @@
         "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
         "news:eda0d4d2d41bdd1014c41c4d",
+        "news:ee34aca0617dca5c3b3cbd98",
         "news:efbc025b69db0ba73653584f",
         "news:f08fe2bb9baba85b1f0f3d19",
         "news:f16a56b714037bee16a38378",
