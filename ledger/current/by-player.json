@@ -5096,6 +5096,18 @@
         "news:64355f6f1ee34bf11b527855"
       ]
     },
+    "00-0036816": {
+      "event_ids": [
+        "news:d04e04486fcc8aa46b74df87"
+      ],
+      "name": "Riley Patterson",
+      "nfl_team": "BAL",
+      "nflverse_id": "00-0036816",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:d04e04486fcc8aa46b74df87"
+      ]
+    },
     "00-0036844": {
       "event_ids": [
         "news:defca7d570f7bbced0253c45"
@@ -9597,6 +9609,7 @@
         "news:50d0e3e8aa107e13496a951d",
         "news:62355e32a3ca2780d16ddf2c",
         "news:aa815059a60cb1ed57c3fd52",
+        "news:d04e04486fcc8aa46b74df87",
         "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ],
@@ -9612,6 +9625,7 @@
         "news:50d0e3e8aa107e13496a951d",
         "news:62355e32a3ca2780d16ddf2c",
         "news:aa815059a60cb1ed57c3fd52",
+        "news:d04e04486fcc8aa46b74df87",
         "news:f715918b676584bc7618cc53",
         "news:fb301a942a3427c84dae8dca"
       ]
@@ -12313,13 +12327,15 @@
     "00-0040074": {
       "event_ids": [
         "news:6e855cd134e010a6540c795e",
-        "news:937393f6a6cde6f381f264b0"
+        "news:937393f6a6cde6f381f264b0",
+        "news:d04e04486fcc8aa46b74df87"
       ],
       "name": "Tyler Loop",
       "nfl_team": "BAL",
       "nflverse_id": "00-0040074",
       "primary_event_ids": [
-        "news:937393f6a6cde6f381f264b0"
+        "news:937393f6a6cde6f381f264b0",
+        "news:d04e04486fcc8aa46b74df87"
       ],
       "related_event_ids": [
         "news:6e855cd134e010a6540c795e"
