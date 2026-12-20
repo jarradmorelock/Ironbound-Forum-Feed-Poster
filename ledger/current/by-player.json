@@ -8764,6 +8764,18 @@
         "news:bcabf8b8fd9d8fdbd300d510"
       ]
     },
+    "00-0038930": {
+      "event_ids": [
+        "news:46a81da6797284c68bb00a75"
+      ],
+      "name": "Carlos Washington",
+      "nfl_team": "MIA",
+      "nflverse_id": "00-0038930",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:46a81da6797284c68bb00a75"
+      ]
+    },
     "00-0038933": {
       "event_ids": [
         "news:0020f103421756f4cce41adf",
@@ -11889,6 +11901,7 @@
       "event_ids": [
         "news:1584a2ae09daf786a5443340",
         "news:3b7e978df9ca54415f7d92b3",
+        "news:46a81da6797284c68bb00a75",
         "news:6bd1d680376dddbb910484f6",
         "news:801af026e66392258740e0e0",
         "news:8b7cba3b703c77e2ca9e62c8",
@@ -11905,6 +11918,7 @@
       "nflverse_id": "00-0039874",
       "primary_event_ids": [
         "news:1584a2ae09daf786a5443340",
+        "news:46a81da6797284c68bb00a75",
         "news:801af026e66392258740e0e0",
         "news:c50f1bac7b008b7223c89a18",
         "news:e4565d8d56dfc35a70c7c07f"
@@ -15501,6 +15515,7 @@
       "event_ids": [
         "news:15436cfd15b2f098cbf4e1e3",
         "news:3b7e978df9ca54415f7d92b3",
+        "news:46a81da6797284c68bb00a75",
         "news:7073141c792180dfa9f3c2ca",
         "news:a1e3f34e8dba0339ea2159cc",
         "news:ac348e7833a5f1cdbf04dd60",
@@ -15517,6 +15532,7 @@
       ],
       "related_event_ids": [
         "news:3b7e978df9ca54415f7d92b3",
+        "news:46a81da6797284c68bb00a75",
         "news:a1e3f34e8dba0339ea2159cc",
         "news:bbcea23fc1b69398021477aa",
         "news:f7f90f97c76807e006dbcc2f"
