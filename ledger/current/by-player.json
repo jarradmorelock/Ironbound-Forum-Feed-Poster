@@ -2100,12 +2100,15 @@
     },
     "00-0033908": {
       "event_ids": [
-        "news:4067afbaf5473a667475827d"
+        "news:4067afbaf5473a667475827d",
+        "news:cbb10bdb104ef866839ef861"
       ],
       "name": "Cooper Kupp",
       "nfl_team": "SEA",
       "nflverse_id": "00-0033908",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:cbb10bdb104ef866839ef861"
+      ],
       "related_event_ids": [
         "news:4067afbaf5473a667475827d"
       ]
@@ -9616,6 +9619,7 @@
         "news:a2fa5e03bedd4193180f2463",
         "news:b7aa0de411bf28ad2816a22c",
         "news:bd3e52586f63f7c9c73f7842",
+        "news:cbb10bdb104ef866839ef861",
         "news:da6f454fba23ed8ea5a169dd",
         "news:e8f397286bf04cf60f8b9fdb",
         "news:ec75139fc434d962c2a915be",
@@ -9645,6 +9649,7 @@
         "news:a2fa5e03bedd4193180f2463",
         "news:b7aa0de411bf28ad2816a22c",
         "news:bd3e52586f63f7c9c73f7842",
+        "news:cbb10bdb104ef866839ef861",
         "news:da6f454fba23ed8ea5a169dd",
         "news:e8f397286bf04cf60f8b9fdb",
         "news:ec75139fc434d962c2a915be",
