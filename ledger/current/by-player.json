@@ -5593,6 +5593,7 @@
         "news:49569b3cbf4535d2e3c7e99d",
         "news:6664710e887bcdeb0ac9db32",
         "news:71e326f9afa3a63c50e679a2",
+        "news:8864a5a6c86cb4f920e18d74",
         "news:8bfcc5f42e63e50c195b278e",
         "news:db1c231cef034c581c53237e",
         "news:dc6eadbe5996cabaad6f8279"
@@ -5610,7 +5611,8 @@
         "news:dc6eadbe5996cabaad6f8279"
       ],
       "related_event_ids": [
-        "news:31ce11138b261d4058da93a6"
+        "news:31ce11138b261d4058da93a6",
+        "news:8864a5a6c86cb4f920e18d74"
       ]
     },
     "00-0036971": {
@@ -6099,6 +6101,7 @@
         "news:415d97a4ff115ac16406c61a",
         "news:4842cedec233a1ee1c2771bb",
         "news:726e112382538833d1d0e011",
+        "news:8864a5a6c86cb4f920e18d74",
         "news:97dd9eb775c69fc468e31631",
         "news:b7cb0471ff3457d0f1867be8",
         "news:be7c2b26fd2b99b67a558435",
@@ -6114,6 +6117,7 @@
         "news:415d97a4ff115ac16406c61a",
         "news:4842cedec233a1ee1c2771bb",
         "news:726e112382538833d1d0e011",
+        "news:8864a5a6c86cb4f920e18d74",
         "news:97dd9eb775c69fc468e31631",
         "news:b7cb0471ff3457d0f1867be8",
         "news:be7c2b26fd2b99b67a558435",
@@ -6713,7 +6717,8 @@
     "00-0037741": {
       "event_ids": [
         "news:09d7b91c595a77da55ec5ef2",
-        "news:31ce11138b261d4058da93a6"
+        "news:31ce11138b261d4058da93a6",
+        "news:8864a5a6c86cb4f920e18d74"
       ],
       "name": "Jahan Dotson",
       "nfl_team": "ATL",
@@ -6722,7 +6727,9 @@
         "news:09d7b91c595a77da55ec5ef2",
         "news:31ce11138b261d4058da93a6"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:8864a5a6c86cb4f920e18d74"
+      ]
     },
     "00-0037742": {
       "event_ids": [
@@ -15317,6 +15324,7 @@
     "00-0041044": {
       "event_ids": [
         "news:31ce11138b261d4058da93a6",
+        "news:8864a5a6c86cb4f920e18d74",
         "news:f16e219b9a6ae8de1c3ac64b"
       ],
       "name": "Zachariah Branch",
@@ -15326,7 +15334,8 @@
         "news:f16e219b9a6ae8de1c3ac64b"
       ],
       "related_event_ids": [
-        "news:31ce11138b261d4058da93a6"
+        "news:31ce11138b261d4058da93a6",
+        "news:8864a5a6c86cb4f920e18d74"
       ]
     },
     "00-0041046": {
