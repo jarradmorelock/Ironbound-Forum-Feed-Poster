@@ -7765,6 +7765,7 @@
         "news:539f223c83c7e1e635bf5698",
         "news:78d44510f6398460ffda354e",
         "news:7b117c7c1e057da5673f9e93",
+        "news:7f3c604c09677572a815f4d7",
         "news:a68251fe5b8edd6bf58c73ec",
         "news:bee5aad2cf2d2a3a1968e6b3",
         "news:d6760e8af9e40a12ba8f88c4",
@@ -7787,6 +7788,7 @@
         "news:51adea6fc5a54078c4320956",
         "news:539f223c83c7e1e635bf5698",
         "news:7b117c7c1e057da5673f9e93",
+        "news:7f3c604c09677572a815f4d7",
         "news:d6760e8af9e40a12ba8f88c4",
         "news:d9298aba647019266bcb6de0",
         "news:e0d55bc3c67cfa976d72d9cd"
@@ -10518,6 +10520,7 @@
         "news:5e09d78c7212d0337938b59f",
         "news:62e1edc5d164129f3a4a397c",
         "news:7b117c7c1e057da5673f9e93",
+        "news:7f3c604c09677572a815f4d7",
         "news:a5170c5864dea718adc86fc4",
         "news:be1e28c1ac7ff51a6cd68dc8",
         "news:d6760e8af9e40a12ba8f88c4",
@@ -10538,6 +10541,7 @@
         "news:5e09d78c7212d0337938b59f",
         "news:62e1edc5d164129f3a4a397c",
         "news:7b117c7c1e057da5673f9e93",
+        "news:7f3c604c09677572a815f4d7",
         "news:be1e28c1ac7ff51a6cd68dc8",
         "news:d6760e8af9e40a12ba8f88c4"
       ],
@@ -11360,6 +11364,7 @@
         "news:7d01e3839a0679dd94b907cc",
         "news:7da5570fc20cd0e9dbecdcb8",
         "news:7ec39a2a7880df7475334bb1",
+        "news:7f3c604c09677572a815f4d7",
         "news:7fa453d2ef249eed23b9399e",
         "news:7fb1aa0f28a38219c472c28a",
         "news:8233edc43b0a760bf3e7fd24",
@@ -11638,6 +11643,7 @@
         "news:7d01e3839a0679dd94b907cc",
         "news:7da5570fc20cd0e9dbecdcb8",
         "news:7ec39a2a7880df7475334bb1",
+        "news:7f3c604c09677572a815f4d7",
         "news:7fa453d2ef249eed23b9399e",
         "news:7fb1aa0f28a38219c472c28a",
         "news:8233edc43b0a760bf3e7fd24",
@@ -14908,6 +14914,7 @@
     },
     "00-0040891": {
       "event_ids": [
+        "news:7f3c604c09677572a815f4d7",
         "news:d6760e8af9e40a12ba8f88c4"
       ],
       "name": "Cole Payton",
@@ -14915,6 +14922,7 @@
       "nflverse_id": "00-0040891",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:7f3c604c09677572a815f4d7",
         "news:d6760e8af9e40a12ba8f88c4"
       ]
     },
