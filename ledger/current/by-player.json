@@ -6769,6 +6769,7 @@
     "00-0037745": {
       "event_ids": [
         "news:0e931cb92b103231188e94c2",
+        "news:2436b3bf19d7123405202ff1",
         "news:8ed71a1053ce0713f164456e"
       ],
       "name": "Velus Jones Jr.",
@@ -6778,7 +6779,8 @@
         "news:8ed71a1053ce0713f164456e"
       ],
       "related_event_ids": [
-        "news:0e931cb92b103231188e94c2"
+        "news:0e931cb92b103231188e94c2",
+        "news:2436b3bf19d7123405202ff1"
       ]
     },
     "00-0037746": {
@@ -8587,6 +8589,7 @@
         "news:0cba4010bfc64a90787f0a48",
         "news:0e931cb92b103231188e94c2",
         "news:1c447870c8cbc3dc21381426",
+        "news:2436b3bf19d7123405202ff1",
         "news:3ba3d056866048364035421f",
         "news:4634d633b5345ed8cbf250d4",
         "news:4983010885eb85148c22bf3d",
@@ -8607,6 +8610,7 @@
       "nflverse_id": "00-0038797",
       "primary_event_ids": [
         "news:0cba4010bfc64a90787f0a48",
+        "news:2436b3bf19d7123405202ff1",
         "news:3ba3d056866048364035421f",
         "news:4634d633b5345ed8cbf250d4",
         "news:81649ea69ee16a01a008368c",
@@ -9488,6 +9492,7 @@
       "event_ids": [
         "news:0e931cb92b103231188e94c2",
         "news:1c447870c8cbc3dc21381426",
+        "news:2436b3bf19d7123405202ff1",
         "news:26298e5a81daa725af5847c8",
         "news:27b1f998edfacbb7c8903c7d",
         "news:4067afbaf5473a667475827d",
@@ -9537,6 +9542,7 @@
       ],
       "related_event_ids": [
         "news:1c447870c8cbc3dc21381426",
+        "news:2436b3bf19d7123405202ff1",
         "news:4067afbaf5473a667475827d",
         "news:481bd12f8f93785f6dfc85c1",
         "news:4983010885eb85148c22bf3d",
@@ -9987,6 +9993,7 @@
         "news:215a662b508f4ea648a92711",
         "news:22cf10b23740edde6974e2e4",
         "news:22fa6a88705064ecf7935aec",
+        "news:2436b3bf19d7123405202ff1",
         "news:250cecf26099b54b0f8a4b83",
         "news:25cf6f8b080b1ffa1dbe8f43",
         "news:278e6b2e26a4c0d99ae0a009",
@@ -10109,6 +10116,7 @@
         "news:215a662b508f4ea648a92711",
         "news:22cf10b23740edde6974e2e4",
         "news:22fa6a88705064ecf7935aec",
+        "news:2436b3bf19d7123405202ff1",
         "news:250cecf26099b54b0f8a4b83",
         "news:25cf6f8b080b1ffa1dbe8f43",
         "news:278e6b2e26a4c0d99ae0a009",
