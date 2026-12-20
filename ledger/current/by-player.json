@@ -7704,7 +7704,8 @@
         "news:bee5aad2cf2d2a3a1968e6b3",
         "news:d6760e8af9e40a12ba8f88c4",
         "news:d9298aba647019266bcb6de0",
-        "news:e0d55bc3c67cfa976d72d9cd"
+        "news:e0d55bc3c67cfa976d72d9cd",
+        "news:e2fd78d0d16893c5fc188778"
       ],
       "name": "Tanner McKee",
       "nfl_team": "PHI",
@@ -7712,7 +7713,8 @@
       "primary_event_ids": [
         "news:78d44510f6398460ffda354e",
         "news:a68251fe5b8edd6bf58c73ec",
-        "news:bee5aad2cf2d2a3a1968e6b3"
+        "news:bee5aad2cf2d2a3a1968e6b3",
+        "news:e2fd78d0d16893c5fc188778"
       ],
       "related_event_ids": [
         "news:1b5f9d5fd60c8427596f3279",
@@ -10415,7 +10417,8 @@
         "news:7b117c7c1e057da5673f9e93",
         "news:a5170c5864dea718adc86fc4",
         "news:d6760e8af9e40a12ba8f88c4",
-        "news:e0d55bc3c67cfa976d72d9cd"
+        "news:e0d55bc3c67cfa976d72d9cd",
+        "news:e2fd78d0d16893c5fc188778"
       ],
       "name": "Joe Milton III",
       "nfl_team": "PHI",
@@ -10435,7 +10438,8 @@
       ],
       "related_event_ids": [
         "news:a5170c5864dea718adc86fc4",
-        "news:e0d55bc3c67cfa976d72d9cd"
+        "news:e0d55bc3c67cfa976d72d9cd",
+        "news:e2fd78d0d16893c5fc188778"
       ]
     },
     "00-0039405": {
