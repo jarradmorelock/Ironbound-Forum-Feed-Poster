@@ -1751,7 +1751,8 @@
       "event_ids": [
         "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55",
-        "news:b41e96a12017c8b29af9e56d"
+        "news:b41e96a12017c8b29af9e56d",
+        "news:d973209200745e13846b7482"
       ],
       "name": "Samaje Perine",
       "nfl_team": "CIN",
@@ -1761,7 +1762,8 @@
         "news:a951cbea35bc12bca594ac55"
       ],
       "related_event_ids": [
-        "news:b41e96a12017c8b29af9e56d"
+        "news:b41e96a12017c8b29af9e56d",
+        "news:d973209200745e13846b7482"
       ]
     },
     "00-0033537": {
@@ -5305,6 +5307,7 @@
         "news:a5d9739ec393c9c96799a3e7",
         "news:b41e96a12017c8b29af9e56d",
         "news:c23df21e55212d4cac0be5c9",
+        "news:d973209200745e13846b7482",
         "news:e15c83fe47868356e29f5851",
         "news:edcc6e97cc2d3e76efb28f60",
         "news:fa1c6ec308dfd5d14580640c"
@@ -5329,6 +5332,7 @@
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
         "news:b41e96a12017c8b29af9e56d",
+        "news:d973209200745e13846b7482",
         "news:e15c83fe47868356e29f5851"
       ]
     },
@@ -8280,6 +8284,7 @@
         "news:a5d9739ec393c9c96799a3e7",
         "news:b1b0b61bf67ac8fe63c90218",
         "news:b41e96a12017c8b29af9e56d",
+        "news:d973209200745e13846b7482",
         "news:e15c83fe47868356e29f5851",
         "news:e9f92bb976c914554ca83493"
       ],
@@ -8297,6 +8302,7 @@
         "news:a5d9739ec393c9c96799a3e7",
         "news:b1b0b61bf67ac8fe63c90218",
         "news:b41e96a12017c8b29af9e56d",
+        "news:d973209200745e13846b7482",
         "news:e15c83fe47868356e29f5851",
         "news:e9f92bb976c914554ca83493"
       ],
