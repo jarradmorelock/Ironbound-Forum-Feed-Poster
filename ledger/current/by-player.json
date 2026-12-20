@@ -5843,7 +5843,8 @@
     "00-0037075": {
       "event_ids": [
         "news:004dc6e9f8c0b3f91ddf3791",
-        "news:0a8579df28626c6a8fcc2a33"
+        "news:0a8579df28626c6a8fcc2a33",
+        "news:1339592930da1781b06b80c4"
       ],
       "name": "Devonte Wyatt",
       "nfl_team": "GB",
@@ -5851,7 +5852,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:004dc6e9f8c0b3f91ddf3791",
-        "news:0a8579df28626c6a8fcc2a33"
+        "news:0a8579df28626c6a8fcc2a33",
+        "news:1339592930da1781b06b80c4"
       ]
     },
     "00-0037085": {
@@ -16006,6 +16008,7 @@
         "news:00bd12b9553e68c48ab79ca9",
         "news:01549e8af838842f0dfe8f67",
         "news:0a8579df28626c6a8fcc2a33",
+        "news:1339592930da1781b06b80c4",
         "news:16780842772834a3f328d1fd",
         "news:2191a9981cb427c7f1b8fcfd",
         "news:2e78d5089b68d762b8813b72",
@@ -16040,6 +16043,7 @@
       "primary_event_ids": [
         "news:01549e8af838842f0dfe8f67",
         "news:0a8579df28626c6a8fcc2a33",
+        "news:1339592930da1781b06b80c4",
         "news:16780842772834a3f328d1fd",
         "news:2191a9981cb427c7f1b8fcfd",
         "news:2e78d5089b68d762b8813b72",
