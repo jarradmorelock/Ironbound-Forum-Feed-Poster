@@ -6828,7 +6828,8 @@
         "news:7bb678350c28c8de509442d2",
         "news:ce81510c172743a547d8a3bb",
         "news:e0d0d494710005492fa32811",
-        "news:e5e8c67918fb6a1fe3d97403"
+        "news:e5e8c67918fb6a1fe3d97403",
+        "news:f12a97657230b5e90fb4fe8a"
       ],
       "name": "Brian Robinson",
       "nfl_team": "ATL",
@@ -6844,7 +6845,8 @@
         "news:e5e8c67918fb6a1fe3d97403"
       ],
       "related_event_ids": [
-        "news:e0d0d494710005492fa32811"
+        "news:e0d0d494710005492fa32811",
+        "news:f12a97657230b5e90fb4fe8a"
       ]
     },
     "00-0037747": {
@@ -7941,6 +7943,7 @@
         "news:e0d0d494710005492fa32811",
         "news:e120f2c3d63692f390bacfac",
         "news:eca0ac72a0fc69d861da744f",
+        "news:f12a97657230b5e90fb4fe8a",
         "news:fcb7d254a6696f766d9c16d2"
       ],
       "name": "Bijan Robinson",
@@ -7961,6 +7964,7 @@
         "news:e0d0d494710005492fa32811",
         "news:e120f2c3d63692f390bacfac",
         "news:eca0ac72a0fc69d861da744f",
+        "news:f12a97657230b5e90fb4fe8a",
         "news:fcb7d254a6696f766d9c16d2"
       ],
       "related_event_ids": [
@@ -11482,6 +11486,7 @@
         "news:ee34aca0617dca5c3b3cbd98",
         "news:efbc025b69db0ba73653584f",
         "news:f08fe2bb9baba85b1f0f3d19",
+        "news:f12a97657230b5e90fb4fe8a",
         "news:f16a56b714037bee16a38378",
         "news:f1d41083d5143d00c18f8953",
         "news:f1d9483082614076b9023f0a",
@@ -11759,6 +11764,7 @@
         "news:ee34aca0617dca5c3b3cbd98",
         "news:efbc025b69db0ba73653584f",
         "news:f08fe2bb9baba85b1f0f3d19",
+        "news:f12a97657230b5e90fb4fe8a",
         "news:f16a56b714037bee16a38378",
         "news:f1d41083d5143d00c18f8953",
         "news:f1d9483082614076b9023f0a",
@@ -16042,6 +16048,7 @@
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:dde000b970f57b9fb8499fb7",
+        "news:f12a97657230b5e90fb4fe8a",
         "news:f66a646e85dfd5a2bb3a7887",
         "news:fe90082e9170c4da8f585130"
       ],
@@ -16067,6 +16074,7 @@
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:dde000b970f57b9fb8499fb7",
+        "news:f12a97657230b5e90fb4fe8a",
         "news:f66a646e85dfd5a2bb3a7887",
         "news:fe90082e9170c4da8f585130"
       ]
