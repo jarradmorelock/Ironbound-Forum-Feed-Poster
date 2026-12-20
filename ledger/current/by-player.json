@@ -7000,6 +7000,7 @@
         "news:d3f0286d1b18bdd6fcadb4c5",
         "news:d48bee60f3f60aa88eaff124",
         "news:d62b03ca13773a4f85a99fa3",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d9e943bd280b4c695fce45d7",
         "news:db3e642a6c70f2809524a2c0",
@@ -7086,6 +7087,7 @@
         "news:d3f0286d1b18bdd6fcadb4c5",
         "news:d48bee60f3f60aa88eaff124",
         "news:d62b03ca13773a4f85a99fa3",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d9e943bd280b4c695fce45d7",
         "news:dd63896f21b258077183a2ae",
@@ -7696,6 +7698,7 @@
         "news:7b117c7c1e057da5673f9e93",
         "news:a68251fe5b8edd6bf58c73ec",
         "news:bee5aad2cf2d2a3a1968e6b3",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:d9298aba647019266bcb6de0",
         "news:e0d55bc3c67cfa976d72d9cd"
       ],
@@ -7713,6 +7716,7 @@
         "news:51adea6fc5a54078c4320956",
         "news:539f223c83c7e1e635bf5698",
         "news:7b117c7c1e057da5673f9e93",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:d9298aba647019266bcb6de0",
         "news:e0d55bc3c67cfa976d72d9cd"
       ]
@@ -10042,6 +10046,7 @@
         "news:d23c6c68650a00383c4d67dc",
         "news:d2e36a547f55ad080dea8909",
         "news:d47dbb2dfb6968575fcfe2d4",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d8b6331c93cfd902c116075b",
         "news:dc9097aee739d98c63867dad",
@@ -10163,6 +10168,7 @@
         "news:d23c6c68650a00383c4d67dc",
         "news:d2e36a547f55ad080dea8909",
         "news:d47dbb2dfb6968575fcfe2d4",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:d7ab48d8bdae70a90ff03499",
         "news:d8b6331c93cfd902c116075b",
         "news:dc9097aee739d98c63867dad",
@@ -10398,6 +10404,7 @@
         "news:62e1edc5d164129f3a4a397c",
         "news:7b117c7c1e057da5673f9e93",
         "news:a5170c5864dea718adc86fc4",
+        "news:d6760e8af9e40a12ba8f88c4",
         "news:e0d55bc3c67cfa976d72d9cd"
       ],
       "name": "Joe Milton III",
@@ -10413,7 +10420,8 @@
         "news:5a891e04c381e6b18aa97a05",
         "news:5e09d78c7212d0337938b59f",
         "news:62e1edc5d164129f3a4a397c",
-        "news:7b117c7c1e057da5673f9e93"
+        "news:7b117c7c1e057da5673f9e93",
+        "news:d6760e8af9e40a12ba8f88c4"
       ],
       "related_event_ids": [
         "news:a5170c5864dea718adc86fc4",
@@ -14735,6 +14743,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:0d07b00fbcc0b4fa55287889"
+      ]
+    },
+    "00-0040891": {
+      "event_ids": [
+        "news:d6760e8af9e40a12ba8f88c4"
+      ],
+      "name": "Cole Payton",
+      "nfl_team": "PHI",
+      "nflverse_id": "00-0040891",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:d6760e8af9e40a12ba8f88c4"
       ]
     },
     "00-0040947": {
