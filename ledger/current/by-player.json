@@ -261,6 +261,7 @@
     },
     "00-0029604": {
       "event_ids": [
+        "news:0c646f53b4ff2233614d3855",
         "news:0f79d4d82343b5c5109a524b",
         "news:178b7c9c4172e9664dd6e712",
         "news:253cfe541bb838400006109b",
@@ -284,6 +285,7 @@
       "nfl_team": "LV",
       "nflverse_id": "00-0029604",
       "primary_event_ids": [
+        "news:0c646f53b4ff2233614d3855",
         "news:3114b09ec7c4c083372c469d",
         "news:5a04300dd162cdb97d19a817",
         "news:7340c3cd2b8707a8b0eef676",
