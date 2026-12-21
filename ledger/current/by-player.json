@@ -6811,7 +6811,8 @@
         "news:b457898c706d76d02923def9",
         "news:c46654db7977124d4c9ceaca",
         "news:dd9f111d60978f25ece66441",
-        "news:e06da0ba1bf709b77824619c"
+        "news:e06da0ba1bf709b77824619c",
+        "news:e80261e9ba41ee7a249f0c81"
       ],
       "name": "Trey McBride",
       "nfl_team": "ARI",
@@ -6829,7 +6830,8 @@
         "news:b457898c706d76d02923def9",
         "news:c46654db7977124d4c9ceaca",
         "news:dd9f111d60978f25ece66441",
-        "news:e06da0ba1bf709b77824619c"
+        "news:e06da0ba1bf709b77824619c",
+        "news:e80261e9ba41ee7a249f0c81"
       ],
       "related_event_ids": [
         "news:000f41396785370e8e910be3",
@@ -10216,6 +10218,7 @@
         "news:e64dcb5a5997838f7c452f8b",
         "news:e697eb7758d94acaec5c2b60",
         "news:e6cef634985ed6ea1477469e",
+        "news:e80261e9ba41ee7a249f0c81",
         "news:e8f397286bf04cf60f8b9fdb",
         "news:ea51dbc83506a6560b64db48",
         "news:ec70a4001b4a0f57bcf3721d",
@@ -10339,6 +10342,7 @@
         "news:e64dcb5a5997838f7c452f8b",
         "news:e697eb7758d94acaec5c2b60",
         "news:e6cef634985ed6ea1477469e",
+        "news:e80261e9ba41ee7a249f0c81",
         "news:e8f397286bf04cf60f8b9fdb",
         "news:ea51dbc83506a6560b64db48",
         "news:ec70a4001b4a0f57bcf3721d",
@@ -10497,6 +10501,7 @@
         "news:de58f26a8c0920ad63acfbf5",
         "news:e06da0ba1bf709b77824619c",
         "news:e5895bf19e27c967de0506e2",
+        "news:e80261e9ba41ee7a249f0c81",
         "news:f6bb28c9e3b84eb587e0a47a"
       ],
       "name": "Caelen Carson",
@@ -10524,6 +10529,7 @@
         "news:de58f26a8c0920ad63acfbf5",
         "news:e06da0ba1bf709b77824619c",
         "news:e5895bf19e27c967de0506e2",
+        "news:e80261e9ba41ee7a249f0c81",
         "news:f6bb28c9e3b84eb587e0a47a"
       ]
     },
@@ -10872,7 +10878,8 @@
         "news:4e1d79a30dcd7b6060743c35",
         "news:5e9376eb0e0c2e919539a1d0",
         "news:8302e9d689e602c648f43596",
-        "news:8e627b44eb01c5ef55fe95cf"
+        "news:8e627b44eb01c5ef55fe95cf",
+        "news:e80261e9ba41ee7a249f0c81"
       ],
       "name": "Kedon Slovis",
       "nfl_team": "GB",
@@ -10886,7 +10893,8 @@
       "related_event_ids": [
         "news:2428d06dac0d34870cb216c7",
         "news:34bcd4692d8ebbd77745b30b",
-        "news:5e9376eb0e0c2e919539a1d0"
+        "news:5e9376eb0e0c2e919539a1d0",
+        "news:e80261e9ba41ee7a249f0c81"
       ]
     },
     "00-0039633": {
@@ -16699,6 +16707,7 @@
         "news:ccea94471cd7f7df6f700320",
         "news:de58f26a8c0920ad63acfbf5",
         "news:e06da0ba1bf709b77824619c",
+        "news:e80261e9ba41ee7a249f0c81",
         "news:f6bb28c9e3b84eb587e0a47a"
       ],
       "name": "Carson Beck",
@@ -16723,7 +16732,8 @@
         "news:ba7d5066dbd7695a7b26b311",
         "news:ccea94471cd7f7df6f700320",
         "news:de58f26a8c0920ad63acfbf5",
-        "news:e06da0ba1bf709b77824619c"
+        "news:e06da0ba1bf709b77824619c",
+        "news:e80261e9ba41ee7a249f0c81"
       ]
     },
     "00-0041562": {
