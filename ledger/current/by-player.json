@@ -120,6 +120,7 @@
     "00-0027973": {
       "event_ids": [
         "news:4bba91737512b377b68113cb",
+        "news:68cec001407e6806d36d1e8e",
         "news:a468658e7ffff9dc9359d8d5",
         "news:ad0663afbb4200ec7f6cc4a0",
         "news:d36892507e57f5c113c6a7a5",
@@ -130,6 +131,7 @@
       "nflverse_id": "00-0027973",
       "primary_event_ids": [
         "news:4bba91737512b377b68113cb",
+        "news:68cec001407e6806d36d1e8e",
         "news:f51c35d0ecb6d27ea6d10dba"
       ],
       "related_event_ids": [
@@ -4898,6 +4900,18 @@
         "news:8ffe4f919fababb3ef77f819",
         "news:a56559875d9edfa1cb8342ef",
         "news:e15c83fe47868356e29f5851"
+      ]
+    },
+    "00-0036463": {
+      "event_ids": [
+        "news:68cec001407e6806d36d1e8e"
+      ],
+      "name": "Chris Blair",
+      "nfl_team": "ATL",
+      "nflverse_id": "00-0036463",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:68cec001407e6806d36d1e8e"
       ]
     },
     "00-0036501": {
@@ -15389,6 +15403,7 @@
     "00-0041044": {
       "event_ids": [
         "news:31ce11138b261d4058da93a6",
+        "news:68cec001407e6806d36d1e8e",
         "news:8864a5a6c86cb4f920e18d74",
         "news:f16e219b9a6ae8de1c3ac64b"
       ],
@@ -15400,6 +15415,7 @@
       ],
       "related_event_ids": [
         "news:31ce11138b261d4058da93a6",
+        "news:68cec001407e6806d36d1e8e",
         "news:8864a5a6c86cb4f920e18d74"
       ]
     },
