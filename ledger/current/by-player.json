@@ -5853,6 +5853,7 @@
       "event_ids": [
         "news:3b4168d9034b1de5ba78d40a",
         "news:46be7615e447d9b7e700b6c5",
+        "news:4a1e131f2a32678b0689cfa9",
         "news:8f7589e0e3a61fd20a0998d6",
         "news:90014f38488688f462774c0f",
         "news:93f38174e7d6885f96ed1064",
@@ -5865,6 +5866,7 @@
       "nfl_team": "CAR",
       "nflverse_id": "00-0037005",
       "primary_event_ids": [
+        "news:4a1e131f2a32678b0689cfa9",
         "news:e4937fe20d6150579bcafd69",
         "news:e4fb3fc81002850dc698b9ba",
         "news:f04c7020ed06cc13f3431789"
