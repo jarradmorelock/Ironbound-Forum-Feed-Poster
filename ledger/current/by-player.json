@@ -2285,6 +2285,7 @@
         "news:4b267706ad0339056be91f7b",
         "news:adf1b78e07ae7ea4134fb35f",
         "news:bfef908a7224c11eddc917fe",
+        "news:c3c56c46303ced14cc4fcf15",
         "news:ced7fa6f65d8368ec64a3ee0",
         "news:f85a7193edf775b92015a222",
         "news:fe306a2820df3bd86b1acbea"
@@ -2302,7 +2303,8 @@
       "related_event_ids": [
         "news:4281fa92655ba6ab420c23ee",
         "news:4b267706ad0339056be91f7b",
-        "news:bfef908a7224c11eddc917fe"
+        "news:bfef908a7224c11eddc917fe",
+        "news:c3c56c46303ced14cc4fcf15"
       ]
     },
     "00-0034351": {
@@ -5084,6 +5086,7 @@
         "news:6f2aae3b9a3bdb75fa02f552",
         "news:999c9b5c45d48ae97e1622d7",
         "news:bfef908a7224c11eddc917fe",
+        "news:c3c56c46303ced14cc4fcf15",
         "news:c70431248515b3aec6607e82",
         "news:ced7fa6f65d8368ec64a3ee0",
         "news:e06a2a06f6cf4a9813eb432f",
@@ -5119,6 +5122,7 @@
         "news:328e6807e1740fc2e13d034f",
         "news:4281fa92655ba6ab420c23ee",
         "news:4b267706ad0339056be91f7b",
+        "news:c3c56c46303ced14cc4fcf15",
         "news:ced7fa6f65d8368ec64a3ee0"
       ]
     },
@@ -12962,6 +12966,7 @@
         "news:66ff91dcb51a2bc41d12646a",
         "news:6bb5a3020fbf11817b26a471",
         "news:ac0b108a1a3d5dab472362e2",
+        "news:c3c56c46303ced14cc4fcf15",
         "news:ced7fa6f65d8368ec64a3ee0",
         "news:e163afad5ae2d9cf3654659a"
       ],
@@ -12977,6 +12982,7 @@
         "news:66ff91dcb51a2bc41d12646a",
         "news:6bb5a3020fbf11817b26a471",
         "news:ac0b108a1a3d5dab472362e2",
+        "news:c3c56c46303ced14cc4fcf15",
         "news:e163afad5ae2d9cf3654659a"
       ],
       "related_event_ids": [
