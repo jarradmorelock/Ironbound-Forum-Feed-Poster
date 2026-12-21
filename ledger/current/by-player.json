@@ -4963,6 +4963,7 @@
     },
     "00-0036554": {
       "event_ids": [
+        "news:151766f0d271f488e19707f3",
         "news:1533e5a565ecdee93171c572",
         "news:4663ba36d2455ae5cd0ef638",
         "news:4e279ea65b9630a86016748f",
@@ -4980,6 +4981,7 @@
       "nfl_team": "HOU",
       "nflverse_id": "00-0036554",
       "primary_event_ids": [
+        "news:151766f0d271f488e19707f3",
         "news:4e279ea65b9630a86016748f",
         "news:50abf7f2a55655511461741a",
         "news:550e8093f1c3242820690563",
