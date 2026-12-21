@@ -10390,6 +10390,7 @@
         "news:493bfaf494031b551a32185f",
         "news:50d0e3e8aa107e13496a951d",
         "news:aa815059a60cb1ed57c3fd52",
+        "news:af309ac1ab50340bceea1d2d",
         "news:d2c7a7201f8fff59113ebc3b"
       ],
       "name": "Spencer Rattler",
@@ -10398,7 +10399,8 @@
       "primary_event_ids": [
         "news:0fcbae375e1fb37ef6230449",
         "news:19a69ea9db041f6aefff7800",
-        "news:493bfaf494031b551a32185f"
+        "news:493bfaf494031b551a32185f",
+        "news:af309ac1ab50340bceea1d2d"
       ],
       "related_event_ids": [
         "news:31f06eb3627b7d687b55e603",
