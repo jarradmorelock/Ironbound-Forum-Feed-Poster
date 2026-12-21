@@ -22,6 +22,7 @@
         "news:07bd2e88765ed5335aadd849",
         "news:5544671ddecd220994b1d73b",
         "news:6167936e865d2331a8e3fbd4",
+        "news:86be6f2efe5bb94c768de1d6",
         "news:9f876872776cb105a58682a7",
         "news:a7d15214b3de94a4ebe22998",
         "news:a86accd335e269532da0f8ea",
@@ -42,6 +43,7 @@
       ],
       "related_event_ids": [
         "news:6167936e865d2331a8e3fbd4",
+        "news:86be6f2efe5bb94c768de1d6",
         "news:9f876872776cb105a58682a7",
         "news:a7d15214b3de94a4ebe22998",
         "news:cb48c657f478ed8f2a77eb54"
@@ -2459,6 +2461,7 @@
         "news:503676cc54b2c9e93f60acae",
         "news:6167936e865d2331a8e3fbd4",
         "news:76958354e72af3796bf42351",
+        "news:86be6f2efe5bb94c768de1d6",
         "news:9f876872776cb105a58682a7",
         "news:be665b76ad778ec696756d57",
         "news:d407a832a099015b1ef20484"
@@ -2471,6 +2474,7 @@
         "news:503676cc54b2c9e93f60acae",
         "news:6167936e865d2331a8e3fbd4",
         "news:76958354e72af3796bf42351",
+        "news:86be6f2efe5bb94c768de1d6",
         "news:9f876872776cb105a58682a7"
       ],
       "related_event_ids": [
@@ -12613,6 +12617,7 @@
         "news:763439aaadfe38a0d21ab332",
         "news:77a3f6cc0169cad50cb7021a",
         "news:862ba75bf952e53c4c71f35e",
+        "news:86be6f2efe5bb94c768de1d6",
         "news:8c467bcd904f634d171326e0",
         "news:8fdc7480656de08d1291dc6e",
         "news:97f1d0f9e0ce3f01ef3d9a6e",
@@ -12641,6 +12646,7 @@
         "news:3bc51ab6efac3d2572b86e63",
         "news:5544671ddecd220994b1d73b",
         "news:763439aaadfe38a0d21ab332",
+        "news:86be6f2efe5bb94c768de1d6",
         "news:8c467bcd904f634d171326e0",
         "news:8fdc7480656de08d1291dc6e",
         "news:e528f25814b3c5542b10d122",
@@ -13375,6 +13381,18 @@
         "news:1584a2ae09daf786a5443340",
         "news:801af026e66392258740e0e0",
         "news:e4565d8d56dfc35a70c7c07f"
+      ]
+    },
+    "00-0040203": {
+      "event_ids": [
+        "news:86be6f2efe5bb94c768de1d6"
+      ],
+      "name": "Will Howard",
+      "nfl_team": "PIT",
+      "nflverse_id": "00-0040203",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:86be6f2efe5bb94c768de1d6"
       ]
     },
     "00-0040205": {
