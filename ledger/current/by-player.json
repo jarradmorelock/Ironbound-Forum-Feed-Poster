@@ -7726,12 +7726,15 @@
     "00-0038129": {
       "event_ids": [
         "news:241f87de227fc330e74d9931",
+        "news:95fb83c7e8a8785f7580ae42",
         "news:970dc6c4e20427624a64c36b"
       ],
       "name": "Cade Otton",
       "nfl_team": "TB",
       "nflverse_id": "00-0038129",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:95fb83c7e8a8785f7580ae42"
+      ],
       "related_event_ids": [
         "news:241f87de227fc330e74d9931",
         "news:970dc6c4e20427624a64c36b"
