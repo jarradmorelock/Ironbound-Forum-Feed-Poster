@@ -11427,6 +11427,7 @@
         "news:0ef9d36257970a0cb09eabb8",
         "news:0fa8b0ed8c59a39b8db59dd4",
         "news:10dd1749ad26347216c79efe",
+        "news:1207fa56ce4b506d58902055",
         "news:126f451c5589baa18070897c",
         "news:12a51c2387660bdf1bc7a399",
         "news:12eed5a68c5f8caed9ea27f1",
@@ -11717,6 +11718,7 @@
         "news:0ef9d36257970a0cb09eabb8",
         "news:0fa8b0ed8c59a39b8db59dd4",
         "news:10dd1749ad26347216c79efe",
+        "news:1207fa56ce4b506d58902055",
         "news:126f451c5589baa18070897c",
         "news:12a51c2387660bdf1bc7a399",
         "news:12eed5a68c5f8caed9ea27f1",
@@ -13188,6 +13190,7 @@
     },
     "00-0040170": {
       "event_ids": [
+        "news:1207fa56ce4b506d58902055",
         "news:5eeee4ff394aa729205765c0",
         "news:6e3f6c94b4f3607bf007a5dc",
         "news:a7b2398b76216af22a046d50",
@@ -13205,6 +13208,7 @@
         "news:cbe668d497c9da5f26396393"
       ],
       "related_event_ids": [
+        "news:1207fa56ce4b506d58902055",
         "news:6e3f6c94b4f3607bf007a5dc",
         "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ceb52b707132734d5d90f661",
@@ -13813,6 +13817,18 @@
         "news:821fa70416ef2e08c5645b5d"
       ]
     },
+    "00-0040522": {
+      "event_ids": [
+        "news:1207fa56ce4b506d58902055"
+      ],
+      "name": "Xavier Restrepo",
+      "nfl_team": "TEN",
+      "nflverse_id": "00-0040522",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:1207fa56ce4b506d58902055"
+      ]
+    },
     "00-0040530": {
       "event_ids": [
         "news:2e2defe5387248b5af0b10bd"
@@ -13985,6 +14001,7 @@
     },
     "00-0040584": {
       "event_ids": [
+        "news:1207fa56ce4b506d58902055",
         "news:5220b4941d60a500a7d625b9",
         "news:6f818678c225a065752692f8"
       ],
@@ -13995,6 +14012,7 @@
         "news:5220b4941d60a500a7d625b9"
       ],
       "related_event_ids": [
+        "news:1207fa56ce4b506d58902055",
         "news:6f818678c225a065752692f8"
       ]
     },
@@ -16346,6 +16364,7 @@
         "news:00bd12b9553e68c48ab79ca9",
         "news:01549e8af838842f0dfe8f67",
         "news:0a8579df28626c6a8fcc2a33",
+        "news:1207fa56ce4b506d58902055",
         "news:1339592930da1781b06b80c4",
         "news:16780842772834a3f328d1fd",
         "news:2191a9981cb427c7f1b8fcfd",
@@ -16382,6 +16401,7 @@
       "primary_event_ids": [
         "news:01549e8af838842f0dfe8f67",
         "news:0a8579df28626c6a8fcc2a33",
+        "news:1207fa56ce4b506d58902055",
         "news:1339592930da1781b06b80c4",
         "news:16780842772834a3f328d1fd",
         "news:2191a9981cb427c7f1b8fcfd",
