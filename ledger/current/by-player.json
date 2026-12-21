@@ -1087,6 +1087,7 @@
         "news:601e498fd6ffea3e82eaeb65",
         "news:6213a9bafc990d3c21f66ab4",
         "news:8062d95a4c59975437276aca",
+        "news:a9b930422a86da7054ff4d0c",
         "news:ba80e6a1f76ae68f9c532cf7",
         "news:d938bff7db28de7e84279193",
         "news:ddd9c00e37ccd3ccc05262b1",
@@ -1110,7 +1111,8 @@
         "news:f91cd6e6bad4863f7506a249"
       ],
       "related_event_ids": [
-        "news:4e16ba7d9610528fb7d4b7a1"
+        "news:4e16ba7d9610528fb7d4b7a1",
+        "news:a9b930422a86da7054ff4d0c"
       ]
     },
     "00-0032775": {
@@ -3002,6 +3004,7 @@
         "news:4e16ba7d9610528fb7d4b7a1",
         "news:5dbc62ef2a41b97f68d61c94",
         "news:6547c64715da004f4aad2fd1",
+        "news:a9b930422a86da7054ff4d0c",
         "news:f7d10df353ebf23f6733d86a"
       ],
       "name": "Justice Hill",
@@ -3010,6 +3013,7 @@
       "primary_event_ids": [
         "news:4e16ba7d9610528fb7d4b7a1",
         "news:6547c64715da004f4aad2fd1",
+        "news:a9b930422a86da7054ff4d0c",
         "news:f7d10df353ebf23f6733d86a"
       ],
       "related_event_ids": [
@@ -10851,6 +10855,7 @@
         "news:8afd23e15e4ef2fb269ec627",
         "news:970dc6c4e20427624a64c36b",
         "news:a1e37c01236be19aaa16e184",
+        "news:a9b930422a86da7054ff4d0c",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
         "news:e9acc943740655961338eacb",
@@ -10869,6 +10874,7 @@
         "news:8afd23e15e4ef2fb269ec627",
         "news:970dc6c4e20427624a64c36b",
         "news:a1e37c01236be19aaa16e184",
+        "news:a9b930422a86da7054ff4d0c",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
         "news:e9acc943740655961338eacb",
