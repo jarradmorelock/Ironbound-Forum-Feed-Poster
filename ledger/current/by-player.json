@@ -15602,12 +15602,15 @@
       "event_ids": [
         "news:26abdde5171014dfc5159e07",
         "news:76425c77f1803d8b130dab7b",
+        "news:799a60e9ef76310d8cd91742",
         "news:83d617efa24a34fc6e66221d"
       ],
       "name": "Reggie Virgil",
       "nfl_team": "ARI",
       "nflverse_id": "00-0041070",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:799a60e9ef76310d8cd91742"
+      ],
       "related_event_ids": [
         "news:26abdde5171014dfc5159e07",
         "news:76425c77f1803d8b130dab7b",
