@@ -12916,6 +12916,7 @@
     "00-0040134": {
       "event_ids": [
         "news:0fc715cd580046ffde8c9d55",
+        "news:2a9412068b201f43cb43b3a8",
         "news:3801fdb89a26fc166dacffe7",
         "news:4281fa92655ba6ab420c23ee",
         "news:4b267706ad0339056be91f7b",
@@ -12931,6 +12932,7 @@
       "nflverse_id": "00-0040134",
       "primary_event_ids": [
         "news:0fc715cd580046ffde8c9d55",
+        "news:2a9412068b201f43cb43b3a8",
         "news:3801fdb89a26fc166dacffe7",
         "news:4281fa92655ba6ab420c23ee",
         "news:63abb5d15628648abdf49068",
