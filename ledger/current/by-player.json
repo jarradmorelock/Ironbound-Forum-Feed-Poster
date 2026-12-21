@@ -9011,6 +9011,7 @@
         "news:68fcc609e09c6a3209d88a1e",
         "news:69577aefeb1b8a08676bf79d",
         "news:7204c36d6fd900969d5ff61d",
+        "news:aef0caed587ed7a10b6635f6",
         "news:e14211cc79107fe2eca035da",
         "news:ec3fb719b4ca5131873e0e9e"
       ],
@@ -9021,6 +9022,7 @@
         "news:2a11b3acf9923cc7e9416b2e",
         "news:4310348df99c73936b308aae",
         "news:68fcc609e09c6a3209d88a1e",
+        "news:aef0caed587ed7a10b6635f6",
         "news:e14211cc79107fe2eca035da"
       ],
       "related_event_ids": [
@@ -10901,6 +10903,7 @@
         "news:970dc6c4e20427624a64c36b",
         "news:a1e37c01236be19aaa16e184",
         "news:a9b930422a86da7054ff4d0c",
+        "news:aef0caed587ed7a10b6635f6",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
         "news:e9acc943740655961338eacb",
@@ -10921,6 +10924,7 @@
         "news:970dc6c4e20427624a64c36b",
         "news:a1e37c01236be19aaa16e184",
         "news:a9b930422a86da7054ff4d0c",
+        "news:aef0caed587ed7a10b6635f6",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
         "news:e9acc943740655961338eacb",
@@ -11594,6 +11598,7 @@
         "news:aa53a7b5683715d09ac647be",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:acc84a98f15da5b98d8d10c8",
+        "news:aef0caed587ed7a10b6635f6",
         "news:affc5d29224b634797589eb5",
         "news:b00fe500928b6ba176035c17",
         "news:b0817cdc22f8c12b2e0278e2",
@@ -11883,6 +11888,7 @@
         "news:aa53a7b5683715d09ac647be",
         "news:abc06edd48cbeaa571c0bbb7",
         "news:acc84a98f15da5b98d8d10c8",
+        "news:aef0caed587ed7a10b6635f6",
         "news:affc5d29224b634797589eb5",
         "news:b00fe500928b6ba176035c17",
         "news:b0817cdc22f8c12b2e0278e2",
@@ -13690,7 +13696,8 @@
     "00-0040429": {
       "event_ids": [
         "news:68fcc609e09c6a3209d88a1e",
-        "news:7204c36d6fd900969d5ff61d"
+        "news:7204c36d6fd900969d5ff61d",
+        "news:aef0caed587ed7a10b6635f6"
       ],
       "name": "Josh Williams",
       "nfl_team": "TB",
@@ -13698,7 +13705,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:68fcc609e09c6a3209d88a1e",
-        "news:7204c36d6fd900969d5ff61d"
+        "news:7204c36d6fd900969d5ff61d",
+        "news:aef0caed587ed7a10b6635f6"
       ]
     },
     "00-0040464": {
