@@ -13793,12 +13793,15 @@
     },
     "00-0040584": {
       "event_ids": [
+        "news:5220b4941d60a500a7d625b9",
         "news:6f818678c225a065752692f8"
       ],
       "name": "Gunnar Helm",
       "nfl_team": "TEN",
       "nflverse_id": "00-0040584",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:5220b4941d60a500a7d625b9"
+      ],
       "related_event_ids": [
         "news:6f818678c225a065752692f8"
       ]
