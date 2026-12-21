@@ -6952,14 +6952,16 @@
         "news:0c4b5ca74eb1a9251d9f4acb",
         "news:2ec4678a58c489157798989a",
         "news:3330746cbd0f740ae557f0b8",
-        "news:99499a8237efaacda21ce8e6"
+        "news:99499a8237efaacda21ce8e6",
+        "news:c2e6755454ab47f9638933b2"
       ],
       "name": "Chig Okonkwo",
       "nfl_team": "WAS",
       "nflverse_id": "00-0037809",
       "primary_event_ids": [
         "news:2ec4678a58c489157798989a",
-        "news:3330746cbd0f740ae557f0b8"
+        "news:3330746cbd0f740ae557f0b8",
+        "news:c2e6755454ab47f9638933b2"
       ],
       "related_event_ids": [
         "news:0c4b5ca74eb1a9251d9f4acb",
