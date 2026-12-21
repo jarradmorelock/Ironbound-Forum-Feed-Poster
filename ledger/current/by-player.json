@@ -10471,6 +10471,7 @@
         "news:390415f6479a8f070cd9c487",
         "news:4ae44921a8f66483e954b2a8",
         "news:538e5db6edbcfabc5d207986",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:601ab7c107ea636b1c972f56",
         "news:6f354d5a9d71cc2842d7a2e8",
         "news:8302e9d689e602c648f43596",
@@ -10497,6 +10498,7 @@
         "news:390415f6479a8f070cd9c487",
         "news:4ae44921a8f66483e954b2a8",
         "news:538e5db6edbcfabc5d207986",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:601ab7c107ea636b1c972f56",
         "news:6f354d5a9d71cc2842d7a2e8",
         "news:8302e9d689e602c648f43596",
@@ -10856,6 +10858,7 @@
         "news:2428d06dac0d34870cb216c7",
         "news:34bcd4692d8ebbd77745b30b",
         "news:4e1d79a30dcd7b6060743c35",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:8302e9d689e602c648f43596",
         "news:8e627b44eb01c5ef55fe95cf"
       ],
@@ -10870,7 +10873,8 @@
       ],
       "related_event_ids": [
         "news:2428d06dac0d34870cb216c7",
-        "news:34bcd4692d8ebbd77745b30b"
+        "news:34bcd4692d8ebbd77745b30b",
+        "news:5e9376eb0e0c2e919539a1d0"
       ]
     },
     "00-0039633": {
@@ -16038,6 +16042,7 @@
       "event_ids": [
         "news:26abdde5171014dfc5159e07",
         "news:2a83b09d5e3c62f608369157",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:76425c77f1803d8b130dab7b"
       ],
       "name": "Harrison Wallace III",
@@ -16045,6 +16050,7 @@
       "nflverse_id": "00-0041368",
       "primary_event_ids": [
         "news:2a83b09d5e3c62f608369157",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:76425c77f1803d8b130dab7b"
       ],
       "related_event_ids": [
@@ -16666,6 +16672,7 @@
         "news:412bcf2b0d44e5b3a7a42921",
         "news:507b0882018e176dc1e4d711",
         "news:589dd6e08b7924e15963456f",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:7811463f86a3b51970a3152c",
         "news:8302e9d689e602c648f43596",
         "news:b339fe2f6f1b03e42c4a59b6",
@@ -16693,6 +16700,7 @@
         "news:000f41396785370e8e910be3",
         "news:19e2b04a3c04550c4c11d5b2",
         "news:390415f6479a8f070cd9c487",
+        "news:5e9376eb0e0c2e919539a1d0",
         "news:8302e9d689e602c648f43596",
         "news:ba7d5066dbd7695a7b26b311",
         "news:ccea94471cd7f7df6f700320",
