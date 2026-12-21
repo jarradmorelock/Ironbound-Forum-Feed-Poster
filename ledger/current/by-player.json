@@ -3727,6 +3727,7 @@
         "news:a494b59eb7aafdf48c752702",
         "news:ac5a6e6fcff183d8b037e1b0",
         "news:b00fe500928b6ba176035c17",
+        "news:b27f0ede14e274be0e5da5f2",
         "news:b688b837220d83d01c65f75c",
         "news:e40110b140d8064bb84a2fbd",
         "news:ea51dbc83506a6560b64db48",
@@ -3756,6 +3757,7 @@
         "news:a494b59eb7aafdf48c752702",
         "news:ac5a6e6fcff183d8b037e1b0",
         "news:b00fe500928b6ba176035c17",
+        "news:b27f0ede14e274be0e5da5f2",
         "news:b688b837220d83d01c65f75c",
         "news:e40110b140d8064bb84a2fbd",
         "news:ea51dbc83506a6560b64db48",
@@ -15277,6 +15279,18 @@
         "news:8d86f027438a359736c9ada0",
         "news:a07e75b5a85d0035430cf6ad",
         "news:e41309749591b36db148513d"
+      ]
+    },
+    "00-0040987": {
+      "event_ids": [
+        "news:b27f0ede14e274be0e5da5f2"
+      ],
+      "name": "Diego Pounds",
+      "nfl_team": "KC",
+      "nflverse_id": "00-0040987",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:b27f0ede14e274be0e5da5f2"
       ]
     },
     "00-0041013": {

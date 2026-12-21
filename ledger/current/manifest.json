@@ -1,9 +1,9 @@
 {
-  "event_count": 2650,
-  "events_sha256": "997d4f8db63bc1cf6f4e9a8ec946f0bdd809e5ffef66e81b3c9945b290926a98",
-  "generated_at": "2026-12-21T17:00:43.821008+00:00",
+  "event_count": 2651,
+  "events_sha256": "f54e6a4464eedf8af6f667f47f189e32a07a0c8b3d45e0dc53823967639b5158",
+  "generated_at": "2026-12-21T17:30:38.310777+00:00",
   "ledger_type": "weekly_news_inbox",
-  "player_count": 595,
+  "player_count": 596,
   "schema_version": 2,
   "week_key": "2026-09-29",
   "window_end": "2026-10-06T00:00:00-04:00",
