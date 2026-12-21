@@ -14172,6 +14172,7 @@
     },
     "00-0040676": {
       "event_ids": [
+        "news:0e6b4db0ff019fab2169e529",
         "news:1915061299ad0e15b625a434",
         "news:20345e123c2090de701d48e4",
         "news:2c0f2f3da2fcf5fcd678fc91",
@@ -14192,6 +14193,7 @@
       "nfl_team": "TEN",
       "nflverse_id": "00-0040676",
       "primary_event_ids": [
+        "news:0e6b4db0ff019fab2169e529",
         "news:1915061299ad0e15b625a434",
         "news:20345e123c2090de701d48e4",
         "news:2c0f2f3da2fcf5fcd678fc91",
