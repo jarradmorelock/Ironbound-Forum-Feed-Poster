@@ -10839,6 +10839,7 @@
     },
     "00-0039493": {
       "event_ids": [
+        "news:4fd49c8d1f986e5e54a103be",
         "news:552dfda3571e33b4df2792e3",
         "news:5c525068d521ed58f1260192",
         "news:6d0c5bc89f64a6e5946e9376",
@@ -10856,6 +10857,7 @@
       "nflverse_id": "00-0039493",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:4fd49c8d1f986e5e54a103be",
         "news:552dfda3571e33b4df2792e3",
         "news:5c525068d521ed58f1260192",
         "news:6d0c5bc89f64a6e5946e9376",
@@ -11425,6 +11427,7 @@
         "news:4de7b483ed967484671f85f3",
         "news:4e1d79a30dcd7b6060743c35",
         "news:4e279ea65b9630a86016748f",
+        "news:4fd49c8d1f986e5e54a103be",
         "news:4fd9cf01a31cff8269afbc22",
         "news:4fe7896225aaf6af26585acd",
         "news:50601319dd6c4364a1ff9139",
@@ -11709,6 +11712,7 @@
         "news:4de7b483ed967484671f85f3",
         "news:4e1d79a30dcd7b6060743c35",
         "news:4e279ea65b9630a86016748f",
+        "news:4fd49c8d1f986e5e54a103be",
         "news:4fd9cf01a31cff8269afbc22",
         "news:4fe7896225aaf6af26585acd",
         "news:50601319dd6c4364a1ff9139",
@@ -12718,6 +12722,7 @@
         "news:39429ed7142b5384d324f3e6",
         "news:4adc5c0d2eb3d9d9d7b7222b",
         "news:4de13d5fad769f0f70628730",
+        "news:4fd49c8d1f986e5e54a103be",
         "news:64e82a8ec1eae802d572f82e",
         "news:8a0171673d7d3350ca95b432",
         "news:946c5dd0a5f544c7301257da",
@@ -12739,6 +12744,7 @@
         "news:39429ed7142b5384d324f3e6",
         "news:4adc5c0d2eb3d9d9d7b7222b",
         "news:4de13d5fad769f0f70628730",
+        "news:4fd49c8d1f986e5e54a103be",
         "news:64e82a8ec1eae802d572f82e",
         "news:8a0171673d7d3350ca95b432",
         "news:946c5dd0a5f544c7301257da",
@@ -14995,6 +15001,7 @@
     "00-0040878": {
       "event_ids": [
         "news:39429ed7142b5384d324f3e6",
+        "news:4fd49c8d1f986e5e54a103be",
         "news:64e82a8ec1eae802d572f82e",
         "news:8bf16d134c698ef79975663b",
         "news:a6e41c1e1883a0d0c0bf7337",
@@ -15009,6 +15016,7 @@
       ],
       "related_event_ids": [
         "news:39429ed7142b5384d324f3e6",
+        "news:4fd49c8d1f986e5e54a103be",
         "news:64e82a8ec1eae802d572f82e",
         "news:a6e41c1e1883a0d0c0bf7337"
       ]
