@@ -5497,6 +5497,7 @@
         "news:a5170c5864dea718adc86fc4",
         "news:ad4cc201db13372eeddc520e",
         "news:ae471a7775cb297acb4c58a8",
+        "news:b2564b14cc60b16a025f954d",
         "news:c9a77856d3d382d0988ad751",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:df961307e44472ca92b54032",
@@ -5554,6 +5555,7 @@
         "news:9b95f4f13afa501db06b4b02",
         "news:a5170c5864dea718adc86fc4",
         "news:ad4cc201db13372eeddc520e",
+        "news:b2564b14cc60b16a025f954d",
         "news:c9a77856d3d382d0988ad751",
         "news:ef706e029e8f7f5b8b5edb8d",
         "news:f002b7f6df24de72644ccbd0",
@@ -7914,6 +7916,7 @@
         "news:7b117c7c1e057da5673f9e93",
         "news:7f3c604c09677572a815f4d7",
         "news:a68251fe5b8edd6bf58c73ec",
+        "news:b2564b14cc60b16a025f954d",
         "news:bee5aad2cf2d2a3a1968e6b3",
         "news:d6760e8af9e40a12ba8f88c4",
         "news:d9298aba647019266bcb6de0",
@@ -7926,6 +7929,7 @@
       "primary_event_ids": [
         "news:78d44510f6398460ffda354e",
         "news:a68251fe5b8edd6bf58c73ec",
+        "news:b2564b14cc60b16a025f954d",
         "news:bee5aad2cf2d2a3a1968e6b3",
         "news:e2fd78d0d16893c5fc188778"
       ],
@@ -15239,6 +15243,7 @@
     "00-0040891": {
       "event_ids": [
         "news:7f3c604c09677572a815f4d7",
+        "news:b2564b14cc60b16a025f954d",
         "news:d6760e8af9e40a12ba8f88c4"
       ],
       "name": "Cole Payton",
@@ -15247,6 +15252,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:7f3c604c09677572a815f4d7",
+        "news:b2564b14cc60b16a025f954d",
         "news:d6760e8af9e40a12ba8f88c4"
       ]
     },
@@ -16174,6 +16180,7 @@
         "news:a5170c5864dea718adc86fc4",
         "news:ad4cc201db13372eeddc520e",
         "news:ae471a7775cb297acb4c58a8",
+        "news:b2564b14cc60b16a025f954d",
         "news:c9a77856d3d382d0988ad751",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:df961307e44472ca92b54032",
@@ -16224,6 +16231,7 @@
         "news:a5170c5864dea718adc86fc4",
         "news:ad4cc201db13372eeddc520e",
         "news:ae471a7775cb297acb4c58a8",
+        "news:b2564b14cc60b16a025f954d",
         "news:c9a77856d3d382d0988ad751",
         "news:d9dbcc99d2dacdfdb1216a02",
         "news:df961307e44472ca92b54032",
