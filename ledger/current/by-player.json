@@ -1621,6 +1621,7 @@
     "00-0033293": {
       "event_ids": [
         "news:154e0f1a33d510aa5c79701c",
+        "news:180582bb46970e6ca085020c",
         "news:1a30d471e2de5e85169bd1d7",
         "news:1c1830b640b7b33b8b39fa44",
         "news:5a35a11f40883efc2deda1c3",
@@ -1641,6 +1642,7 @@
       "nflverse_id": "00-0033293",
       "primary_event_ids": [
         "news:154e0f1a33d510aa5c79701c",
+        "news:180582bb46970e6ca085020c",
         "news:1a30d471e2de5e85169bd1d7",
         "news:7b3dfe8ed2ed141c05e9cdc7",
         "news:80cf64acdbd9a7576e54f450",
