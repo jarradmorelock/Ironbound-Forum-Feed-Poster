@@ -2386,7 +2386,8 @@
         "news:753e14e6e3a4a5c10f50c66d",
         "news:af55d8f8727f260f6031e745",
         "news:b56a02a300ca5cc2327d4adb",
-        "news:bb4e97f85bdcb9b1cfb12380"
+        "news:bb4e97f85bdcb9b1cfb12380",
+        "news:f5b2afe2705ce5f42c693476"
       ],
       "name": "Dalton Schultz",
       "nfl_team": "HOU",
@@ -2398,7 +2399,8 @@
       "related_event_ids": [
         "news:753e14e6e3a4a5c10f50c66d",
         "news:af55d8f8727f260f6031e745",
-        "news:b56a02a300ca5cc2327d4adb"
+        "news:b56a02a300ca5cc2327d4adb",
+        "news:f5b2afe2705ce5f42c693476"
       ]
     },
     "00-0034431": {
@@ -3853,7 +3855,8 @@
         "news:ac0f5b783e106fa472ccb883",
         "news:c6fd516e467b8f96471c7f56",
         "news:ce1e9abd54a18b133acda32a",
-        "news:e95843dbba719fa986e464b4"
+        "news:e95843dbba719fa986e464b4",
+        "news:f5b2afe2705ce5f42c693476"
       ],
       "name": "Daniel Jones",
       "nfl_team": "IND",
@@ -3868,7 +3871,8 @@
         "news:ac0f5b783e106fa472ccb883",
         "news:c6fd516e467b8f96471c7f56",
         "news:ce1e9abd54a18b133acda32a",
-        "news:e95843dbba719fa986e464b4"
+        "news:e95843dbba719fa986e464b4",
+        "news:f5b2afe2705ce5f42c693476"
       ],
       "related_event_ids": [
         "news:2ae86ca2f1bec9de3f2c08df",
