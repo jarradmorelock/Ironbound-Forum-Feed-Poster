@@ -1777,6 +1777,7 @@
     },
     "00-0033526": {
       "event_ids": [
+        "news:7d7cd19e596156437fa50ce9",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55",
         "news:b41e96a12017c8b29af9e56d",
@@ -1790,6 +1791,7 @@
         "news:a951cbea35bc12bca594ac55"
       ],
       "related_event_ids": [
+        "news:7d7cd19e596156437fa50ce9",
         "news:b41e96a12017c8b29af9e56d",
         "news:d973209200745e13846b7482"
       ]
@@ -5409,6 +5411,7 @@
         "news:4d3cb0ad781914f355c1ca95",
         "news:62412e325cec7110f38f3f90",
         "news:65261ebb894254ff8454eed0",
+        "news:7d7cd19e596156437fa50ce9",
         "news:8ffe4f919fababb3ef77f819",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a56559875d9edfa1cb8342ef",
@@ -5435,6 +5438,7 @@
       ],
       "related_event_ids": [
         "news:65261ebb894254ff8454eed0",
+        "news:7d7cd19e596156437fa50ce9",
         "news:8ffe4f919fababb3ef77f819",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a56559875d9edfa1cb8342ef",
@@ -8457,6 +8461,7 @@
       "event_ids": [
         "news:29ff6acd7588e038488472fc",
         "news:4111d97c2c9df4a251e8933b",
+        "news:7d7cd19e596156437fa50ce9",
         "news:82640e9a3e5366750d6ab75f",
         "news:8e549771df7d6e6fa580867b",
         "news:8ffe4f919fababb3ef77f819",
@@ -8477,6 +8482,7 @@
       "primary_event_ids": [
         "news:29ff6acd7588e038488472fc",
         "news:4111d97c2c9df4a251e8933b",
+        "news:7d7cd19e596156437fa50ce9",
         "news:82640e9a3e5366750d6ab75f",
         "news:8e549771df7d6e6fa580867b",
         "news:8ffe4f919fababb3ef77f819",
@@ -13435,6 +13441,18 @@
         "news:5113a5a1d5dba5189288e963"
       ]
     },
+    "00-0040208": {
+      "event_ids": [
+        "news:7d7cd19e596156437fa50ce9"
+      ],
+      "name": "Tahj Brooks",
+      "nfl_team": "CIN",
+      "nflverse_id": "00-0040208",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:7d7cd19e596156437fa50ce9"
+      ]
+    },
     "00-0040215": {
       "event_ids": [
         "news:316b4dd4d719cdc7015b080d"
@@ -16410,6 +16428,7 @@
         "news:50d0e3e8aa107e13496a951d",
         "news:646b7dfb7ac3ac12949ad4c5",
         "news:69577aefeb1b8a08676bf79d",
+        "news:7d7cd19e596156437fa50ce9",
         "news:8890bfd84eed4757d452c646",
         "news:a7eb9986edb39a3279e393c5",
         "news:b1893ef5f87a61b90871193d",
@@ -16437,6 +16456,7 @@
         "news:50d0e3e8aa107e13496a951d",
         "news:646b7dfb7ac3ac12949ad4c5",
         "news:69577aefeb1b8a08676bf79d",
+        "news:7d7cd19e596156437fa50ce9",
         "news:8890bfd84eed4757d452c646",
         "news:a7eb9986edb39a3279e393c5",
         "news:b1893ef5f87a61b90871193d",
