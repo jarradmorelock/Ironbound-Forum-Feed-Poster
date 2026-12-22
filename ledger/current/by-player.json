@@ -16357,14 +16357,16 @@
         "news:251e11fc799fb7090a5a40be",
         "news:3079c7e5a9c9886bf9c846e4",
         "news:49da654c343bad4666b597c4",
-        "news:8c9d46d73d345daa122f8abe"
+        "news:8c9d46d73d345daa122f8abe",
+        "news:c1146683834f97998941b06e"
       ],
       "name": "Eli Raridon",
       "nfl_team": "NE",
       "nflverse_id": "00-0041395",
       "primary_event_ids": [
         "news:21518e626002568c747fc321",
-        "news:251e11fc799fb7090a5a40be"
+        "news:251e11fc799fb7090a5a40be",
+        "news:c1146683834f97998941b06e"
       ],
       "related_event_ids": [
         "news:3079c7e5a9c9886bf9c846e4",
