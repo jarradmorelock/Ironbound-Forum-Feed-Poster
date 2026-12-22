@@ -123,6 +123,7 @@
     },
     "00-0027973": {
       "event_ids": [
+        "news:2e9631530a410c919f8e9f8b",
         "news:4bba91737512b377b68113cb",
         "news:68cec001407e6806d36d1e8e",
         "news:a468658e7ffff9dc9359d8d5",
@@ -134,6 +135,7 @@
       "nfl_team": "ATL",
       "nflverse_id": "00-0027973",
       "primary_event_ids": [
+        "news:2e9631530a410c919f8e9f8b",
         "news:4bba91737512b377b68113cb",
         "news:68cec001407e6806d36d1e8e",
         "news:f51c35d0ecb6d27ea6d10dba"
@@ -3842,6 +3844,7 @@
       "event_ids": [
         "news:03ca5c7837e80185095a4d8d",
         "news:2ae86ca2f1bec9de3f2c08df",
+        "news:2e9631530a410c919f8e9f8b",
         "news:4afe722e67552b9f69f229fa",
         "news:4e25cb368a8430bb0033e84c",
         "news:50fb80cecfadf520a46d86ce",
@@ -3876,6 +3879,7 @@
       ],
       "related_event_ids": [
         "news:2ae86ca2f1bec9de3f2c08df",
+        "news:2e9631530a410c919f8e9f8b",
         "news:50fb80cecfadf520a46d86ce",
         "news:5b059c842ec4391fc1eaa5e0",
         "news:692f47608006799d05ea5f15",
