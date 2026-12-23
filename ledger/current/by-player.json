@@ -15496,6 +15496,7 @@
     },
     "00-0041027": {
       "event_ids": [
+        "news:053776fd81d664795a70b15d",
         "news:118d7c64477a0af9d8c4d94d",
         "news:17c551fda1a7fb40e2eb8696",
         "news:1864197da8d2538477fcc554",
@@ -15526,6 +15527,7 @@
       "nfl_team": "ARI",
       "nflverse_id": "00-0041027",
       "primary_event_ids": [
+        "news:053776fd81d664795a70b15d",
         "news:118d7c64477a0af9d8c4d94d",
         "news:18b2f3883cb10f76bd7659b9",
         "news:20aad95aa5e1b84b1026d26b",
