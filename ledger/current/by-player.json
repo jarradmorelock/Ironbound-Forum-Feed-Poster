@@ -2795,6 +2795,7 @@
         "news:6986cc8e6c232e7cdb4bbd25",
         "news:6b7b654adc53580c22eadb29",
         "news:7c4d367c082e39cc6293451d",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:90e907c56b0d70cb7c14aa26",
         "news:9f55f776822a352d4bd43130",
         "news:a5cf1fb57a89a12aff190dd4",
@@ -2848,6 +2849,7 @@
         "news:1cecbe2bad37d4b4c5885800",
         "news:215a662b508f4ea648a92711",
         "news:3cee59ea0f35ec0b4ae11eab",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:fad1b76546c6e6614f4830ae"
       ]
     },
@@ -4443,6 +4445,7 @@
     },
     "00-0036265": {
       "event_ids": [
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:8fda59ea86ac425566a35b93"
       ],
       "name": "AJ Dillon",
@@ -4450,6 +4453,7 @@
       "nflverse_id": "00-0036265",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:8fda59ea86ac425566a35b93"
       ]
     },
@@ -8341,6 +8345,7 @@
         "news:215a662b508f4ea648a92711",
         "news:51726962d68e91bb2fda2ca6",
         "news:64b0b8be152ab1fea5afb0a2",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:c121e82ecd6dfd9d4d1c276b",
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
@@ -8359,6 +8364,7 @@
         "news:169a17bb9a2fb0774de2f48d",
         "news:51726962d68e91bb2fda2ca6",
         "news:64b0b8be152ab1fea5afb0a2",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:c121e82ecd6dfd9d4d1c276b",
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
@@ -10060,6 +10066,7 @@
     },
     "00-0039325": {
       "event_ids": [
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:e5895bf19e27c967de0506e2"
       ],
       "name": "Carson Steele",
@@ -10067,6 +10074,7 @@
       "nflverse_id": "00-0039325",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:e5895bf19e27c967de0506e2"
       ]
     },
@@ -10718,6 +10726,7 @@
         "news:6f354d5a9d71cc2842d7a2e8",
         "news:8302e9d689e602c648f43596",
         "news:89c839b2bee424de14f9e01a",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:a7cc68606e80733c87f2949d",
         "news:b339fe2f6f1b03e42c4a59b6",
         "news:ba7d5066dbd7695a7b26b311",
@@ -10746,6 +10755,7 @@
         "news:6f354d5a9d71cc2842d7a2e8",
         "news:8302e9d689e602c648f43596",
         "news:89c839b2bee424de14f9e01a",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:a7cc68606e80733c87f2949d",
         "news:b339fe2f6f1b03e42c4a59b6",
         "news:ba7d5066dbd7695a7b26b311",
@@ -11332,6 +11342,7 @@
         "news:5fbc1f767c41c4b3eff6ae14",
         "news:64b0b8be152ab1fea5afb0a2",
         "news:809af7a4c39de795b2d0ffc8",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:c121e82ecd6dfd9d4d1c276b",
         "news:d9298aba647019266bcb6de0",
         "news:ded630e561fbc4a793ada303",
@@ -11345,6 +11356,7 @@
       "primary_event_ids": [
         "news:4f242df15ff3d758675796d5",
         "news:809af7a4c39de795b2d0ffc8",
+        "news:8ef1af05e2d363ee9d73ac9b",
         "news:e5895bf19e27c967de0506e2",
         "news:fad1b76546c6e6614f4830ae"
       ],
