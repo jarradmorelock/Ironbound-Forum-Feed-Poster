@@ -942,6 +942,7 @@
     },
     "00-0031610": {
       "event_ids": [
+        "news:2141228c5c617768c46d9830",
         "news:303c972e64ef85754c49f9df",
         "news:3b4168d9034b1de5ba78d40a",
         "news:46be7615e447d9b7e700b6c5",
@@ -959,6 +960,7 @@
       "nfl_team": "CAR",
       "nflverse_id": "00-0031610",
       "primary_event_ids": [
+        "news:2141228c5c617768c46d9830",
         "news:3b4168d9034b1de5ba78d40a",
         "news:46be7615e447d9b7e700b6c5",
         "news:49476d01d5deb23fc14cf171",
@@ -5990,6 +5992,7 @@
     },
     "00-0037005": {
       "event_ids": [
+        "news:2141228c5c617768c46d9830",
         "news:3b4168d9034b1de5ba78d40a",
         "news:46be7615e447d9b7e700b6c5",
         "news:4a1e131f2a32678b0689cfa9",
@@ -6011,6 +6014,7 @@
         "news:f04c7020ed06cc13f3431789"
       ],
       "related_event_ids": [
+        "news:2141228c5c617768c46d9830",
         "news:3b4168d9034b1de5ba78d40a",
         "news:46be7615e447d9b7e700b6c5",
         "news:8f7589e0e3a61fd20a0998d6",
