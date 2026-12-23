@@ -2491,7 +2491,8 @@
         "news:86be6f2efe5bb94c768de1d6",
         "news:9f876872776cb105a58682a7",
         "news:be665b76ad778ec696756d57",
-        "news:d407a832a099015b1ef20484"
+        "news:d407a832a099015b1ef20484",
+        "news:f2e26ee7633cfbacf9cbd392"
       ],
       "name": "Mason Rudolph",
       "nfl_team": "PIT",
@@ -2506,7 +2507,8 @@
       ],
       "related_event_ids": [
         "news:be665b76ad778ec696756d57",
-        "news:d407a832a099015b1ef20484"
+        "news:d407a832a099015b1ef20484",
+        "news:f2e26ee7633cfbacf9cbd392"
       ]
     },
     "00-0034775": {
@@ -13482,12 +13484,15 @@
     },
     "00-0040203": {
       "event_ids": [
-        "news:86be6f2efe5bb94c768de1d6"
+        "news:86be6f2efe5bb94c768de1d6",
+        "news:f2e26ee7633cfbacf9cbd392"
       ],
       "name": "Will Howard",
       "nfl_team": "PIT",
       "nflverse_id": "00-0040203",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:f2e26ee7633cfbacf9cbd392"
+      ],
       "related_event_ids": [
         "news:86be6f2efe5bb94c768de1d6"
       ]
