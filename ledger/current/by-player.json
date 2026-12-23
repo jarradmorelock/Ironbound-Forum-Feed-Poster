@@ -11336,6 +11336,7 @@
         "news:13bec1a2f988f9d87dcf58ae",
         "news:169a17bb9a2fb0774de2f48d",
         "news:1cecbe2bad37d4b4c5885800",
+        "news:2dc5b49c86b96ff13c32deaa",
         "news:4f242df15ff3d758675796d5",
         "news:51726962d68e91bb2fda2ca6",
         "news:59625ea62a0c18cab50ecae3",
@@ -11354,6 +11355,7 @@
       "nfl_team": "PHI",
       "nflverse_id": "00-0039746",
       "primary_event_ids": [
+        "news:2dc5b49c86b96ff13c32deaa",
         "news:4f242df15ff3d758675796d5",
         "news:809af7a4c39de795b2d0ffc8",
         "news:8ef1af05e2d363ee9d73ac9b",
