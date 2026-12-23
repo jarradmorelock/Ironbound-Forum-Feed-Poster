@@ -6258,6 +6258,7 @@
     "00-0037238": {
       "event_ids": [
         "news:09d7b91c595a77da55ec5ef2",
+        "news:2a03ef5521b7437339622193",
         "news:31ce11138b261d4058da93a6",
         "news:3c8976c67f20cc4e5801d235",
         "news:3d0fd96fc7a3340c5e74e797",
@@ -6275,6 +6276,7 @@
       "nfl_team": "ATL",
       "nflverse_id": "00-0037238",
       "primary_event_ids": [
+        "news:2a03ef5521b7437339622193",
         "news:3c8976c67f20cc4e5801d235",
         "news:3d0fd96fc7a3340c5e74e797",
         "news:415d97a4ff115ac16406c61a",
