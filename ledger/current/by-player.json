@@ -1794,6 +1794,7 @@
     "00-0033526": {
       "event_ids": [
         "news:2acaa970e5d6343c97b7d7c8",
+        "news:7186bea20e2517d232e80364",
         "news:7d7cd19e596156437fa50ce9",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55",
@@ -1804,6 +1805,7 @@
       "nfl_team": "CIN",
       "nflverse_id": "00-0033526",
       "primary_event_ids": [
+        "news:7186bea20e2517d232e80364",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55"
       ],
