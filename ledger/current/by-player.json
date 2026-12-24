@@ -8658,6 +8658,7 @@
         "news:aed804b10c32b2a1075ec7ad",
         "news:b120ac5d3ae41ec2c6d23a73",
         "news:b1e40788b17357179b647f92",
+        "news:d5f306d1ba7bfe3a05051b93",
         "news:f0d890b142950085e33607d3"
       ],
       "name": "Kayshon Boutte",
@@ -8672,7 +8673,8 @@
       "related_event_ids": [
         "news:0ecf7fbd21593de6030f34fd",
         "news:aed804b10c32b2a1075ec7ad",
-        "news:b1e40788b17357179b647f92"
+        "news:b1e40788b17357179b647f92",
+        "news:d5f306d1ba7bfe3a05051b93"
       ]
     },
     "00-0038611": {
@@ -9195,6 +9197,7 @@
         "news:b120ac5d3ae41ec2c6d23a73",
         "news:b1e40788b17357179b647f92",
         "news:d5051843b8dab93714386be4",
+        "news:d5f306d1ba7bfe3a05051b93",
         "news:e8b20af7ca1f9bd7dc0337f0",
         "news:eae832cb642745efc7b25afa",
         "news:ee828cd8a0e1b6638e777a2d",
@@ -9210,6 +9213,7 @@
         "news:8e786023e82f7db64ab8220f",
         "news:a4bb14d1c5aaf2cb12fd8ba4",
         "news:d5051843b8dab93714386be4",
+        "news:d5f306d1ba7bfe3a05051b93",
         "news:e8b20af7ca1f9bd7dc0337f0",
         "news:eae832cb642745efc7b25afa",
         "news:ee828cd8a0e1b6638e777a2d",
@@ -11821,6 +11825,7 @@
         "news:d3af947a78d7bb1ff36cf86e",
         "news:d51cb996b7c21548199d6cf2",
         "news:d54619e249e1073482a4c77b",
+        "news:d5f306d1ba7bfe3a05051b93",
         "news:d6228c66e5bcfd79f8e23054",
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:d77421ff87f38be3f964f69c",
@@ -12115,6 +12120,7 @@
         "news:d3af947a78d7bb1ff36cf86e",
         "news:d51cb996b7c21548199d6cf2",
         "news:d54619e249e1073482a4c77b",
+        "news:d5f306d1ba7bfe3a05051b93",
         "news:d6228c66e5bcfd79f8e23054",
         "news:d6ae3f2e5da86eb2507a9f2c",
         "news:d77421ff87f38be3f964f69c",
@@ -12221,6 +12227,7 @@
         "news:b120ac5d3ae41ec2c6d23a73",
         "news:b1e40788b17357179b647f92",
         "news:d5051843b8dab93714386be4",
+        "news:d5f306d1ba7bfe3a05051b93",
         "news:e55180161372c1cfaa717509",
         "news:f559d299870d8094e2503bf4",
         "news:fa95078996a27bb7adbb40fb"
@@ -12248,7 +12255,8 @@
         "news:4663ba36d2455ae5cd0ef638",
         "news:83d617efa24a34fc6e66221d",
         "news:b120ac5d3ae41ec2c6d23a73",
-        "news:d5051843b8dab93714386be4"
+        "news:d5051843b8dab93714386be4",
+        "news:d5f306d1ba7bfe3a05051b93"
       ]
     },
     "00-0039850": {
