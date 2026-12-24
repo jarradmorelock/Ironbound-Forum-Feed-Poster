@@ -6701,6 +6701,7 @@
     },
     "00-0037381": {
       "event_ids": [
+        "news:bf4b5a3d243664b0ad3bd63e",
         "news:d1ae23f5c6f5c8e54932111d"
       ],
       "name": "Sebastian Gutierrez",
@@ -6708,6 +6709,7 @@
       "nflverse_id": "00-0037381",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:bf4b5a3d243664b0ad3bd63e",
         "news:d1ae23f5c6f5c8e54932111d"
       ]
     },
@@ -10184,6 +10186,7 @@
         "news:9d919f3308c00d59cd351755",
         "news:9ef519f354c568791da191c9",
         "news:a55118587f3fe963c96df05e",
+        "news:bf4b5a3d243664b0ad3bd63e",
         "news:ca200e085972368c579ddd84",
         "news:d444611723fe6e6eaf4a7fa0",
         "news:d48bee60f3f60aa88eaff124",
@@ -10211,6 +10214,7 @@
         "news:9d919f3308c00d59cd351755",
         "news:9ef519f354c568791da191c9",
         "news:a55118587f3fe963c96df05e",
+        "news:bf4b5a3d243664b0ad3bd63e",
         "news:ca200e085972368c579ddd84",
         "news:d444611723fe6e6eaf4a7fa0",
         "news:d48bee60f3f60aa88eaff124",
