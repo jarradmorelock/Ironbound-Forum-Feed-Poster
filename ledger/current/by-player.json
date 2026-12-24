@@ -11025,6 +11025,7 @@
         "news:25a113166d1f7423953de8a9",
         "news:2f06543a95c101a1c0928478",
         "news:303c972e64ef85754c49f9df",
+        "news:6c4409ead6a482fd3ade5892",
         "news:90f3e46a061e47d59110bd23",
         "news:9bb61a78855417793d3d3b24",
         "news:9e65e49a5297f21db4bc8217",
@@ -11041,6 +11042,7 @@
         "news:25a113166d1f7423953de8a9",
         "news:2f06543a95c101a1c0928478",
         "news:303c972e64ef85754c49f9df",
+        "news:6c4409ead6a482fd3ade5892",
         "news:90f3e46a061e47d59110bd23",
         "news:9e65e49a5297f21db4bc8217",
         "news:e6f786ad4580a35b4f92cc6b",
@@ -11413,6 +11415,7 @@
       "event_ids": [
         "news:3c15ffccc35e0638065c1ef2",
         "news:49476d01d5deb23fc14cf171",
+        "news:6c4409ead6a482fd3ade5892",
         "news:7cdace2a7e2564b38921b73f"
       ],
       "name": "Jay Person",
@@ -11422,6 +11425,7 @@
       "related_event_ids": [
         "news:3c15ffccc35e0638065c1ef2",
         "news:49476d01d5deb23fc14cf171",
+        "news:6c4409ead6a482fd3ade5892",
         "news:7cdace2a7e2564b38921b73f"
       ]
     },
