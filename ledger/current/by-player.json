@@ -13377,6 +13377,7 @@
         "news:1207fa56ce4b506d58902055",
         "news:5eeee4ff394aa729205765c0",
         "news:6e3f6c94b4f3607bf007a5dc",
+        "news:8e66f4cadb54cd62f5c42cd7",
         "news:a7b2398b76216af22a046d50",
         "news:cbe668d497c9da5f26396393",
         "news:cbfae1bbfe8a78df66ea4ca1",
@@ -13394,6 +13395,7 @@
       "related_event_ids": [
         "news:1207fa56ce4b506d58902055",
         "news:6e3f6c94b4f3607bf007a5dc",
+        "news:8e66f4cadb54cd62f5c42cd7",
         "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ceb52b707132734d5d90f661",
         "news:d5bcd852c216310af951697e"
@@ -14034,14 +14036,16 @@
     },
     "00-0040522": {
       "event_ids": [
-        "news:1207fa56ce4b506d58902055"
+        "news:1207fa56ce4b506d58902055",
+        "news:8e66f4cadb54cd62f5c42cd7"
       ],
       "name": "Xavier Restrepo",
       "nfl_team": "TEN",
       "nflverse_id": "00-0040522",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:1207fa56ce4b506d58902055"
+        "news:1207fa56ce4b506d58902055",
+        "news:8e66f4cadb54cd62f5c42cd7"
       ]
     },
     "00-0040530": {
@@ -14218,7 +14222,8 @@
       "event_ids": [
         "news:1207fa56ce4b506d58902055",
         "news:5220b4941d60a500a7d625b9",
-        "news:6f818678c225a065752692f8"
+        "news:6f818678c225a065752692f8",
+        "news:8e66f4cadb54cd62f5c42cd7"
       ],
       "name": "Gunnar Helm",
       "nfl_team": "TEN",
@@ -14228,7 +14233,8 @@
       ],
       "related_event_ids": [
         "news:1207fa56ce4b506d58902055",
-        "news:6f818678c225a065752692f8"
+        "news:6f818678c225a065752692f8",
+        "news:8e66f4cadb54cd62f5c42cd7"
       ]
     },
     "00-0040586": {
@@ -16629,6 +16635,7 @@
         "news:6f818678c225a065752692f8",
         "news:76e7b47db814a4e5a52ae9bb",
         "news:77a7f3be3a4ffd5cbcdb00cc",
+        "news:8e66f4cadb54cd62f5c42cd7",
         "news:a4bac224229053ea2a3f814c",
         "news:a6d7489d14b4723be23feba9",
         "news:a7b2398b76216af22a046d50",
@@ -16663,6 +16670,7 @@
         "news:64d92af70cf0b424a49a602c",
         "news:69bde6b7a9fee09008eb5bba",
         "news:76e7b47db814a4e5a52ae9bb",
+        "news:8e66f4cadb54cd62f5c42cd7",
         "news:a4bac224229053ea2a3f814c",
         "news:a6d7489d14b4723be23feba9",
         "news:b1893ef5f87a61b90871193d",
