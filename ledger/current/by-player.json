@@ -654,12 +654,14 @@
     },
     "00-0031136": {
       "event_ids": [
+        "news:88c963aa76f2dbeccc291fe4",
         "news:ee34aca0617dca5c3b3cbd98"
       ],
       "name": "Chris Boswell",
       "nfl_team": "PIT",
       "nflverse_id": "00-0031136",
       "primary_event_ids": [
+        "news:88c963aa76f2dbeccc291fe4",
         "news:ee34aca0617dca5c3b3cbd98"
       ],
       "related_event_ids": []
