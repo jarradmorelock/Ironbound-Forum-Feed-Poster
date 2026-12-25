@@ -4466,7 +4466,8 @@
     "00-0036265": {
       "event_ids": [
         "news:8ef1af05e2d363ee9d73ac9b",
-        "news:8fda59ea86ac425566a35b93"
+        "news:8fda59ea86ac425566a35b93",
+        "news:d6cb38c74e12c542c1ea6d14"
       ],
       "name": "AJ Dillon",
       "nfl_team": "CAR",
@@ -4474,7 +4475,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:8ef1af05e2d363ee9d73ac9b",
-        "news:8fda59ea86ac425566a35b93"
+        "news:8fda59ea86ac425566a35b93",
+        "news:d6cb38c74e12c542c1ea6d14"
       ]
     },
     "00-0036271": {
@@ -11014,6 +11016,7 @@
         "news:b6b623b27b0cea09780139e4",
         "news:c312c0373771347210d2c2d3",
         "news:d14a5b698e39828bf2447c5c",
+        "news:d6cb38c74e12c542c1ea6d14",
         "news:d75397f62c472e45048defe9",
         "news:decc826870d176be0392f4d4",
         "news:e5cd63bed6245e2915932ec7",
@@ -11043,6 +11046,7 @@
         "news:b6b623b27b0cea09780139e4",
         "news:c312c0373771347210d2c2d3",
         "news:d14a5b698e39828bf2447c5c",
+        "news:d6cb38c74e12c542c1ea6d14",
         "news:d75397f62c472e45048defe9",
         "news:decc826870d176be0392f4d4",
         "news:e5cd63bed6245e2915932ec7",
@@ -17125,6 +17129,18 @@
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2"
       ]
+    },
+    "00-0041538": {
+      "event_ids": [
+        "news:d6cb38c74e12c542c1ea6d14"
+      ],
+      "name": "Dillon Thieneman",
+      "nfl_team": "CHI",
+      "nflverse_id": "00-0041538",
+      "primary_event_ids": [
+        "news:d6cb38c74e12c542c1ea6d14"
+      ],
+      "related_event_ids": []
     },
     "00-0041547": {
       "event_ids": [
