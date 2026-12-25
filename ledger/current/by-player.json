@@ -9189,7 +9189,8 @@
         "news:7204c36d6fd900969d5ff61d",
         "news:aef0caed587ed7a10b6635f6",
         "news:e14211cc79107fe2eca035da",
-        "news:ec3fb719b4ca5131873e0e9e"
+        "news:ec3fb719b4ca5131873e0e9e",
+        "news:f1e01111c9007631e3828999"
       ],
       "name": "Sean Tucker",
       "nfl_team": "TB",
@@ -9206,7 +9207,8 @@
         "news:54c5bb83b779f6e3600f6268",
         "news:69577aefeb1b8a08676bf79d",
         "news:7204c36d6fd900969d5ff61d",
-        "news:ec3fb719b4ca5131873e0e9e"
+        "news:ec3fb719b4ca5131873e0e9e",
+        "news:f1e01111c9007631e3828999"
       ]
     },
     "00-0038977": {
@@ -9981,6 +9983,7 @@
         "news:8a04d508618a5eb5e4a0227d",
         "news:8d69c5547eb3adff08c43d61",
         "news:e2f8dba728d97e6cb30e0a73",
+        "news:f1e01111c9007631e3828999",
         "news:f50f5640f44606d2c091f163"
       ],
       "name": "T.J. Tampa",
@@ -10006,6 +10009,7 @@
         "news:8a04d508618a5eb5e4a0227d",
         "news:8d69c5547eb3adff08c43d61",
         "news:e2f8dba728d97e6cb30e0a73",
+        "news:f1e01111c9007631e3828999",
         "news:f50f5640f44606d2c091f163"
       ]
     },
@@ -10311,6 +10315,7 @@
         "news:e953be366c75b752a6fa60b1",
         "news:eb0465ec6865fb4e66321cd8",
         "news:ec3fb719b4ca5131873e0e9e",
+        "news:f1e01111c9007631e3828999",
         "news:ff19e19c13dc68b481541f68"
       ],
       "name": "Bucky Irving",
@@ -10334,6 +10339,7 @@
         "news:e953be366c75b752a6fa60b1",
         "news:eb0465ec6865fb4e66321cd8",
         "news:ec3fb719b4ca5131873e0e9e",
+        "news:f1e01111c9007631e3828999",
         "news:ff19e19c13dc68b481541f68"
       ],
       "related_event_ids": [
