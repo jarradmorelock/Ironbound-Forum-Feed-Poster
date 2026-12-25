@@ -4,7 +4,8 @@
       "event_ids": [
         "news:1c1830b640b7b33b8b39fa44",
         "news:99499a8237efaacda21ce8e6",
-        "news:b2e0fa8cb758ee3ca2445dbb"
+        "news:b2e0fa8cb758ee3ca2445dbb",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ],
       "name": "Jason Peters",
       "nfl_team": "SEA",
@@ -13,7 +14,8 @@
       "related_event_ids": [
         "news:1c1830b640b7b33b8b39fa44",
         "news:99499a8237efaacda21ce8e6",
-        "news:b2e0fa8cb758ee3ca2445dbb"
+        "news:b2e0fa8cb758ee3ca2445dbb",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ]
     },
     "00-0023459": {
@@ -917,6 +919,7 @@
         "news:d325ec7d47c3e75d934cf65b",
         "news:db38960359056f5128b2b51c",
         "news:e5209cafe52575e4ae467799",
+        "news:ee2acca5b6ec7ce1fe4217a0",
         "news:fae09d9c983e2d0bca1bf60e"
       ],
       "name": "Stefon Diggs",
@@ -941,7 +944,8 @@
         "news:0c4b5ca74eb1a9251d9f4acb",
         "news:197bd25b2e08e22adf5d2f2b",
         "news:99499a8237efaacda21ce8e6",
-        "news:b9a51e9b338b430e970ca979"
+        "news:b9a51e9b338b430e970ca979",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ]
     },
     "00-0031610": {
@@ -4401,6 +4405,7 @@
         "news:d84c6452c0fb65393a10c7d7",
         "news:d98d0ae223aa9265508d8d02",
         "news:e6cef634985ed6ea1477469e",
+        "news:ee2acca5b6ec7ce1fe4217a0",
         "news:f675bf2563d04df96fa94565"
       ],
       "name": "Brandon Aiyuk",
@@ -4419,7 +4424,8 @@
         "news:79dff701b8164edc9f56af25",
         "news:98054b2e4f8d13b9c2096ff2",
         "news:99499a8237efaacda21ce8e6",
-        "news:b9a51e9b338b430e970ca979"
+        "news:b9a51e9b338b430e970ca979",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ]
     },
     "00-0036264": {
@@ -4843,7 +4849,8 @@
     "00-0036415": {
       "event_ids": [
         "news:348f6c1166ff3c768c54d609",
-        "news:b9a51e9b338b430e970ca979"
+        "news:b9a51e9b338b430e970ca979",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ],
       "name": "Van Jefferson",
       "nfl_team": "WAS",
@@ -4852,7 +4859,8 @@
         "news:348f6c1166ff3c768c54d609"
       ],
       "related_event_ids": [
-        "news:b9a51e9b338b430e970ca979"
+        "news:b9a51e9b338b430e970ca979",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ]
     },
     "00-0036418": {
@@ -6944,7 +6952,8 @@
         "news:44db150b523cf63fa7a5283e",
         "news:b57a98f2a73b7223027ab92d",
         "news:b9a51e9b338b430e970ca979",
-        "news:db38960359056f5128b2b51c"
+        "news:db38960359056f5128b2b51c",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ],
       "name": "Treylon Burks",
       "nfl_team": "WAS",
@@ -6952,7 +6961,8 @@
       "primary_event_ids": [
         "news:22fcac5976efef0eba937736",
         "news:44db150b523cf63fa7a5283e",
-        "news:b57a98f2a73b7223027ab92d"
+        "news:b57a98f2a73b7223027ab92d",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ],
       "related_event_ids": [
         "news:b9a51e9b338b430e970ca979",
@@ -15829,7 +15839,8 @@
         "news:8296154d70081bacc8442b22",
         "news:99499a8237efaacda21ce8e6",
         "news:b9a51e9b338b430e970ca979",
-        "news:baab3b21eec6beb687b52f88"
+        "news:baab3b21eec6beb687b52f88",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ],
       "name": "Antonio Williams",
       "nfl_team": "WAS",
@@ -15847,7 +15858,8 @@
       ],
       "related_event_ids": [
         "news:197bd25b2e08e22adf5d2f2b",
-        "news:79dff701b8164edc9f56af25"
+        "news:79dff701b8164edc9f56af25",
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ]
     },
     "00-0041041": {
@@ -16431,6 +16443,18 @@
         "news:fa98c3a4d37de2dc41931a57",
         "news:fac0c1ec37a88fbbd9c5500c",
         "news:fe5411b39259748b1ff193c9"
+      ]
+    },
+    "00-0041176": {
+      "event_ids": [
+        "news:ee2acca5b6ec7ce1fe4217a0"
+      ],
+      "name": "Jaden Bradley",
+      "nfl_team": "WAS",
+      "nflverse_id": "00-0041176",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:ee2acca5b6ec7ce1fe4217a0"
       ]
     },
     "00-0041178": {
