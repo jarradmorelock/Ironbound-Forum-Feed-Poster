@@ -6055,7 +6055,8 @@
       "event_ids": [
         "news:004dc6e9f8c0b3f91ddf3791",
         "news:0a8579df28626c6a8fcc2a33",
-        "news:1339592930da1781b06b80c4"
+        "news:1339592930da1781b06b80c4",
+        "news:d398a4bf2708d156cfb47de5"
       ],
       "name": "Devonte Wyatt",
       "nfl_team": "GB",
@@ -6064,7 +6065,8 @@
       "related_event_ids": [
         "news:004dc6e9f8c0b3f91ddf3791",
         "news:0a8579df28626c6a8fcc2a33",
-        "news:1339592930da1781b06b80c4"
+        "news:1339592930da1781b06b80c4",
+        "news:d398a4bf2708d156cfb47de5"
       ]
     },
     "00-0037085": {
@@ -13440,6 +13442,7 @@
         "news:cbe668d497c9da5f26396393",
         "news:cbfae1bbfe8a78df66ea4ca1",
         "news:ceb52b707132734d5d90f661",
+        "news:d398a4bf2708d156cfb47de5",
         "news:d5bcd852c216310af951697e"
       ],
       "name": "Elic Ayomanor",
@@ -13448,7 +13451,8 @@
       "primary_event_ids": [
         "news:5eeee4ff394aa729205765c0",
         "news:a7b2398b76216af22a046d50",
-        "news:cbe668d497c9da5f26396393"
+        "news:cbe668d497c9da5f26396393",
+        "news:d398a4bf2708d156cfb47de5"
       ],
       "related_event_ids": [
         "news:1207fa56ce4b506d58902055",
@@ -16721,6 +16725,7 @@
         "news:c3818a9638b1d84c57e4124e",
         "news:cbfae1bbfe8a78df66ea4ca1",
         "news:cefb870ea8133e505c2e6714",
+        "news:d398a4bf2708d156cfb47de5",
         "news:d5bcd852c216310af951697e",
         "news:dd06e944b1d3fbb897146211",
         "news:f0cbe45634ab9a37ddc80338",
@@ -16768,7 +16773,8 @@
         "news:5eeee4ff394aa729205765c0",
         "news:6f818678c225a065752692f8",
         "news:77a7f3be3a4ffd5cbcdb00cc",
-        "news:a7b2398b76216af22a046d50"
+        "news:a7b2398b76216af22a046d50",
+        "news:d398a4bf2708d156cfb47de5"
       ]
     },
     "00-0041443": {
