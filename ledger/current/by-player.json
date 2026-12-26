@@ -8527,6 +8527,7 @@
         "news:4bcbbf5f52b1ff63e09eae51",
         "news:72b61fdccad5b6f1faa1b340",
         "news:7ffb2d6f761930d6760933bc",
+        "news:b7648c29fe29a8d9271e2541",
         "news:bc67b526451804f35dde876d",
         "news:cba31ffa463bc2c8cff98815",
         "news:e17be22e451e6584c5be8b26",
@@ -8544,6 +8545,7 @@
       "related_event_ids": [
         "news:72b61fdccad5b6f1faa1b340",
         "news:7ffb2d6f761930d6760933bc",
+        "news:b7648c29fe29a8d9271e2541",
         "news:e17be22e451e6584c5be8b26"
       ]
     },
@@ -9584,6 +9586,7 @@
         "news:7ffb2d6f761930d6760933bc",
         "news:9d919f3308c00d59cd351755",
         "news:a828c941f84db1c8a56bdc03",
+        "news:b7648c29fe29a8d9271e2541",
         "news:e9acc943740655961338eacb"
       ],
       "name": "Michael Mayer",
@@ -9593,7 +9596,8 @@
         "news:1c3e73c4718b35a41929bbe1",
         "news:253cfe541bb838400006109b",
         "news:265d321d0ea7bf96f5ea6372",
-        "news:57b91c3d51e3c058d6829be5"
+        "news:57b91c3d51e3c058d6829be5",
+        "news:b7648c29fe29a8d9271e2541"
       ],
       "related_event_ids": [
         "news:5a04300dd162cdb97d19a817",
@@ -10263,6 +10267,7 @@
         "news:9d919f3308c00d59cd351755",
         "news:9ef519f354c568791da191c9",
         "news:a55118587f3fe963c96df05e",
+        "news:b7648c29fe29a8d9271e2541",
         "news:bf4b5a3d243664b0ad3bd63e",
         "news:ca200e085972368c579ddd84",
         "news:d444611723fe6e6eaf4a7fa0",
@@ -10302,6 +10307,7 @@
         "news:1c3e73c4718b35a41929bbe1",
         "news:253cfe541bb838400006109b",
         "news:5a04300dd162cdb97d19a817",
+        "news:b7648c29fe29a8d9271e2541",
         "news:f16a56b714037bee16a38378"
       ]
     },
