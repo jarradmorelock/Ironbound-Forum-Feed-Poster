@@ -2715,6 +2715,7 @@
         "news:c29720a132ea8e6a9c65063e",
         "news:c34d52b40957b72e80914801",
         "news:de277db931bca0ec40c8f556",
+        "news:e3ce6c3dc4f71e3c72c79cea",
         "news:e69ef093852ca6acfbe8b358",
         "news:e74f3d83332ff25ffa366892",
         "news:ecb4c30419f497ca0de5b1e2",
@@ -2750,6 +2751,7 @@
         "news:c29720a132ea8e6a9c65063e",
         "news:c34d52b40957b72e80914801",
         "news:de277db931bca0ec40c8f556",
+        "news:e3ce6c3dc4f71e3c72c79cea",
         "news:e69ef093852ca6acfbe8b358",
         "news:e74f3d83332ff25ffa366892",
         "news:ecb4c30419f497ca0de5b1e2",
@@ -7139,6 +7141,7 @@
         "news:c0a239e118819ba647927f76",
         "news:d75397f62c472e45048defe9",
         "news:dba3a5186d9a80c93511ffdd",
+        "news:e3ce6c3dc4f71e3c72c79cea",
         "news:f03e74498d869f85e3951bf5",
         "news:f6c404682538b81e411c3191"
       ],
@@ -7163,6 +7166,7 @@
         "news:c0a239e118819ba647927f76",
         "news:d75397f62c472e45048defe9",
         "news:dba3a5186d9a80c93511ffdd",
+        "news:e3ce6c3dc4f71e3c72c79cea",
         "news:f03e74498d869f85e3951bf5",
         "news:f6c404682538b81e411c3191"
       ]
@@ -7816,6 +7820,7 @@
         "news:c34d52b40957b72e80914801",
         "news:d216a4f95c9ffb8eeb5291bc",
         "news:de277db931bca0ec40c8f556",
+        "news:e3ce6c3dc4f71e3c72c79cea",
         "news:e74f3d83332ff25ffa366892"
       ],
       "name": "Christian Watson",
@@ -7844,7 +7849,9 @@
         "news:de277db931bca0ec40c8f556",
         "news:e74f3d83332ff25ffa366892"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:e3ce6c3dc4f71e3c72c79cea"
+      ]
     },
     "00-0038128": {
       "event_ids": [
@@ -12930,6 +12937,18 @@
         "news:f9dc89c7747704f8e7c7ae42"
       ]
     },
+    "00-0040009": {
+      "event_ids": [
+        "news:e3ce6c3dc4f71e3c72c79cea"
+      ],
+      "name": "Savion Williams",
+      "nfl_team": "GB",
+      "nflverse_id": "00-0040009",
+      "primary_event_ids": [
+        "news:e3ce6c3dc4f71e3c72c79cea"
+      ],
+      "related_event_ids": []
+    },
     "00-0040014": {
       "event_ids": [
         "news:0ba36dd9db258b551007845e",
@@ -14642,6 +14661,7 @@
         "news:d75397f62c472e45048defe9",
         "news:da0dc4b77816bc74902290d9",
         "news:dba3a5186d9a80c93511ffdd",
+        "news:e3ce6c3dc4f71e3c72c79cea",
         "news:f03e74498d869f85e3951bf5",
         "news:f6c404682538b81e411c3191"
       ],
@@ -14669,7 +14689,8 @@
       ],
       "related_event_ids": [
         "news:1bf4dd10ebb37824b8ba49f5",
-        "news:9b9de5975b14a32001dc12d4"
+        "news:9b9de5975b14a32001dc12d4",
+        "news:e3ce6c3dc4f71e3c72c79cea"
       ]
     },
     "00-0040668": {
