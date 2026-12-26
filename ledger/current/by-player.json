@@ -3492,6 +3492,7 @@
     },
     "00-0035537": {
       "event_ids": [
+        "news:4464094a5fa6f231c4a3fd25",
         "news:828e3d49c915b104a7d7663d"
       ],
       "name": "Ty Johnson",
@@ -3499,6 +3500,7 @@
       "nflverse_id": "00-0035537",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:4464094a5fa6f231c4a3fd25",
         "news:828e3d49c915b104a7d7663d"
       ]
     },
@@ -6649,6 +6651,7 @@
     "00-0037261": {
       "event_ids": [
         "news:05782586edd8681d3f632655",
+        "news:4464094a5fa6f231c4a3fd25",
         "news:83207a6aa40194c3247d2854",
         "news:85ec43617cac0af0840f6e43",
         "news:9db10cf0a489f4f2a798d73c",
@@ -6661,6 +6664,7 @@
       "nfl_team": "BUF",
       "nflverse_id": "00-0037261",
       "primary_event_ids": [
+        "news:4464094a5fa6f231c4a3fd25",
         "news:83207a6aa40194c3247d2854",
         "news:85ec43617cac0af0840f6e43",
         "news:9db10cf0a489f4f2a798d73c",
@@ -9176,6 +9180,7 @@
         "news:05782586edd8681d3f632655",
         "news:2ff6ea6079574febf47082a4",
         "news:3fd16f43f4ed17bd56661e2d",
+        "news:4464094a5fa6f231c4a3fd25",
         "news:446cdd130aac71093b258bc0",
         "news:4e3ad93ad830c45fc7e38ce4",
         "news:64156fafd13c6cff0e495fde",
@@ -9218,7 +9223,8 @@
         "news:fe1df98940c691861f718c40"
       ],
       "related_event_ids": [
-        "news:05782586edd8681d3f632655"
+        "news:05782586edd8681d3f632655",
+        "news:4464094a5fa6f231c4a3fd25"
       ]
     },
     "00-0038935": {
@@ -11105,6 +11111,7 @@
         "news:35bf24f82c1649595a93f433",
         "news:39bdb17ee5f506bb97fb5406",
         "news:416590edb789dbfaaf242212",
+        "news:4464094a5fa6f231c4a3fd25",
         "news:5efc16620a439e6739de91b1",
         "news:682b00f0b607a733adeb4052",
         "news:6bf66e807671a8236252863d",
@@ -11135,6 +11142,7 @@
         "news:35bf24f82c1649595a93f433",
         "news:39bdb17ee5f506bb97fb5406",
         "news:416590edb789dbfaaf242212",
+        "news:4464094a5fa6f231c4a3fd25",
         "news:5efc16620a439e6739de91b1",
         "news:682b00f0b607a733adeb4052",
         "news:6bf66e807671a8236252863d",
