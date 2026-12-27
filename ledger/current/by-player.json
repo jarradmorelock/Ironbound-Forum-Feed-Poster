@@ -5831,6 +5831,7 @@
         "news:12bcc6dda921cf348152a193",
         "news:14806592fcdcd629e87eec35",
         "news:194bf92d88545cf1ae00fa8e",
+        "news:2372f9940d3a257398310f02",
         "news:41a8cc92b999d8b5a11d4d1a",
         "news:6bc6e4e9e9a8a5488eff5730",
         "news:7cc1b7fa7c50749d7d310b4a",
@@ -5852,6 +5853,7 @@
         "news:12bcc6dda921cf348152a193",
         "news:14806592fcdcd629e87eec35",
         "news:194bf92d88545cf1ae00fa8e",
+        "news:2372f9940d3a257398310f02",
         "news:41a8cc92b999d8b5a11d4d1a",
         "news:6bc6e4e9e9a8a5488eff5730",
         "news:7cc1b7fa7c50749d7d310b4a",
@@ -10567,6 +10569,7 @@
         "news:215a662b508f4ea648a92711",
         "news:22cf10b23740edde6974e2e4",
         "news:22fa6a88705064ecf7935aec",
+        "news:2372f9940d3a257398310f02",
         "news:2436b3bf19d7123405202ff1",
         "news:250cecf26099b54b0f8a4b83",
         "news:25cf6f8b080b1ffa1dbe8f43",
@@ -10697,6 +10700,7 @@
         "news:215a662b508f4ea648a92711",
         "news:22cf10b23740edde6974e2e4",
         "news:22fa6a88705064ecf7935aec",
+        "news:2372f9940d3a257398310f02",
         "news:2436b3bf19d7123405202ff1",
         "news:250cecf26099b54b0f8a4b83",
         "news:25cf6f8b080b1ffa1dbe8f43",
@@ -14855,6 +14859,7 @@
     "00-0040669": {
       "event_ids": [
         "news:12bcc6dda921cf348152a193",
+        "news:2372f9940d3a257398310f02",
         "news:73bd4ceef7bdf5ed4502994b"
       ],
       "name": "Isaac TeSlaa",
@@ -14864,7 +14869,8 @@
         "news:73bd4ceef7bdf5ed4502994b"
       ],
       "related_event_ids": [
-        "news:12bcc6dda921cf348152a193"
+        "news:12bcc6dda921cf348152a193",
+        "news:2372f9940d3a257398310f02"
       ]
     },
     "00-0040673": {
@@ -16162,6 +16168,7 @@
     },
     "00-0041042": {
       "event_ids": [
+        "news:2372f9940d3a257398310f02",
         "news:4bc8684eeb60bdcfe2a37890",
         "news:7ebd4f9d49516408b83820a9"
       ],
@@ -16172,6 +16179,7 @@
         "news:7ebd4f9d49516408b83820a9"
       ],
       "related_event_ids": [
+        "news:2372f9940d3a257398310f02",
         "news:4bc8684eeb60bdcfe2a37890"
       ]
     },
