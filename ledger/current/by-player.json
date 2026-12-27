@@ -1825,6 +1825,7 @@
         "news:7186bea20e2517d232e80364",
         "news:7d7cd19e596156437fa50ce9",
         "news:88bf5321e56da9f7e987f676",
+        "news:901ffe4ac693120872f2fcd5",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55",
         "news:b41e96a12017c8b29af9e56d",
@@ -1835,6 +1836,7 @@
       "nflverse_id": "00-0033526",
       "primary_event_ids": [
         "news:7186bea20e2517d232e80364",
+        "news:901ffe4ac693120872f2fcd5",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a951cbea35bc12bca594ac55"
       ],
@@ -5537,6 +5539,7 @@
         "news:7d7cd19e596156437fa50ce9",
         "news:88bf5321e56da9f7e987f676",
         "news:8ffe4f919fababb3ef77f819",
+        "news:901ffe4ac693120872f2fcd5",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
@@ -5566,6 +5569,7 @@
         "news:7d7cd19e596156437fa50ce9",
         "news:88bf5321e56da9f7e987f676",
         "news:8ffe4f919fababb3ef77f819",
+        "news:901ffe4ac693120872f2fcd5",
         "news:9325d6225538eea7d9fbdfa3",
         "news:a56559875d9edfa1cb8342ef",
         "news:a5d9739ec393c9c96799a3e7",
@@ -8646,6 +8650,7 @@
         "news:88bf5321e56da9f7e987f676",
         "news:8e549771df7d6e6fa580867b",
         "news:8ffe4f919fababb3ef77f819",
+        "news:901ffe4ac693120872f2fcd5",
         "news:9325d6225538eea7d9fbdfa3",
         "news:972e2bb1ade13ada0e79bcb5",
         "news:a135e7d577efa0f833d3450b",
@@ -8680,6 +8685,7 @@
         "news:e9f92bb976c914554ca83493"
       ],
       "related_event_ids": [
+        "news:901ffe4ac693120872f2fcd5",
         "news:9325d6225538eea7d9fbdfa3"
       ]
     },
@@ -10095,14 +10101,16 @@
     },
     "00-0039266": {
       "event_ids": [
-        "news:88bf5321e56da9f7e987f676"
+        "news:88bf5321e56da9f7e987f676",
+        "news:901ffe4ac693120872f2fcd5"
       ],
       "name": "Kendall Milton",
       "nfl_team": "CIN",
       "nflverse_id": "00-0039266",
       "primary_event_ids": [],
       "related_event_ids": [
-        "news:88bf5321e56da9f7e987f676"
+        "news:88bf5321e56da9f7e987f676",
+        "news:901ffe4ac693120872f2fcd5"
       ]
     },
     "00-0039267": {
@@ -11901,6 +11909,7 @@
         "news:8ce981d27a1c2bc44e6c0997",
         "news:8e1c21ea36a33d520d6416cb",
         "news:8fc4e1fe2686ae1c1742e2bf",
+        "news:901ffe4ac693120872f2fcd5",
         "news:922b346e775a3823a4de9c64",
         "news:929d30a508dff693393aec37",
         "news:937393f6a6cde6f381f264b0",
@@ -12200,6 +12209,7 @@
         "news:8ce981d27a1c2bc44e6c0997",
         "news:8e1c21ea36a33d520d6416cb",
         "news:8fc4e1fe2686ae1c1742e2bf",
+        "news:901ffe4ac693120872f2fcd5",
         "news:922b346e775a3823a4de9c64",
         "news:929d30a508dff693393aec37",
         "news:937393f6a6cde6f381f264b0",
@@ -13780,7 +13790,8 @@
     "00-0040208": {
       "event_ids": [
         "news:7d7cd19e596156437fa50ce9",
-        "news:88bf5321e56da9f7e987f676"
+        "news:88bf5321e56da9f7e987f676",
+        "news:901ffe4ac693120872f2fcd5"
       ],
       "name": "Tahj Brooks",
       "nfl_team": "CIN",
@@ -13788,7 +13799,8 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:7d7cd19e596156437fa50ce9",
-        "news:88bf5321e56da9f7e987f676"
+        "news:88bf5321e56da9f7e987f676",
+        "news:901ffe4ac693120872f2fcd5"
       ]
     },
     "00-0040215": {
