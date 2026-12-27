@@ -11316,6 +11316,7 @@
         "news:a6520892cfecde93ba0d4933",
         "news:a9b930422a86da7054ff4d0c",
         "news:aef0caed587ed7a10b6635f6",
+        "news:b88d4a30c2ab25a220fa4bea",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
         "news:e9acc943740655961338eacb",
@@ -11339,6 +11340,7 @@
         "news:a6520892cfecde93ba0d4933",
         "news:a9b930422a86da7054ff4d0c",
         "news:aef0caed587ed7a10b6635f6",
+        "news:b88d4a30c2ab25a220fa4bea",
         "news:d2c7a7201f8fff59113ebc3b",
         "news:e0d55bc3c67cfa976d72d9cd",
         "news:e9acc943740655961338eacb",
@@ -13054,6 +13056,7 @@
         "news:8c467bcd904f634d171326e0",
         "news:8fdc7480656de08d1291dc6e",
         "news:97f1d0f9e0ce3f01ef3d9a6e",
+        "news:b88d4a30c2ab25a220fa4bea",
         "news:d93dcb4d9cd506e048b47df8",
         "news:e528f25814b3c5542b10d122",
         "news:f28516b7018e19a46293acad",
@@ -13082,6 +13085,7 @@
         "news:86be6f2efe5bb94c768de1d6",
         "news:8c467bcd904f634d171326e0",
         "news:8fdc7480656de08d1291dc6e",
+        "news:b88d4a30c2ab25a220fa4bea",
         "news:e528f25814b3c5542b10d122",
         "news:f28516b7018e19a46293acad",
         "news:f9dc89c7747704f8e7c7ae42"
@@ -13859,6 +13863,7 @@
     "00-0040203": {
       "event_ids": [
         "news:86be6f2efe5bb94c768de1d6",
+        "news:b88d4a30c2ab25a220fa4bea",
         "news:f2e26ee7633cfbacf9cbd392"
       ],
       "name": "Will Howard",
@@ -13868,7 +13873,8 @@
         "news:f2e26ee7633cfbacf9cbd392"
       ],
       "related_event_ids": [
-        "news:86be6f2efe5bb94c768de1d6"
+        "news:86be6f2efe5bb94c768de1d6",
+        "news:b88d4a30c2ab25a220fa4bea"
       ]
     },
     "00-0040205": {
@@ -17628,6 +17634,18 @@
         "news:cba31ffa463bc2c8cff98815",
         "news:e9acc943740655961338eacb"
       ]
+    },
+    "00-0041565": {
+      "event_ids": [
+        "news:b88d4a30c2ab25a220fa4bea"
+      ],
+      "name": "Drew Allar",
+      "nfl_team": "PIT",
+      "nflverse_id": "00-0041565",
+      "primary_event_ids": [
+        "news:b88d4a30c2ab25a220fa4bea"
+      ],
+      "related_event_ids": []
     }
   },
   "schema_version": 2
