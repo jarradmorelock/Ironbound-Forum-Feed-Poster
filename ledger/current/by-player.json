@@ -3128,6 +3128,18 @@
         "news:fc1f1382c660ab08ade0b8c9"
       ]
     },
+    "00-0034973": {
+      "event_ids": [
+        "news:17ae2b7554aef04d5eaed514"
+      ],
+      "name": "Maxx Crosby",
+      "nfl_team": "LV",
+      "nflverse_id": "00-0034973",
+      "primary_event_ids": [
+        "news:17ae2b7554aef04d5eaed514"
+      ],
+      "related_event_ids": []
+    },
     "00-0034975": {
       "event_ids": [
         "news:14bb00900bad46b267ae9d2b",
@@ -14539,6 +14551,7 @@
     "00-0040584": {
       "event_ids": [
         "news:1207fa56ce4b506d58902055",
+        "news:17ae2b7554aef04d5eaed514",
         "news:5220b4941d60a500a7d625b9",
         "news:64da0ab7e1680e223f931d5b",
         "news:6f818678c225a065752692f8",
@@ -14552,6 +14565,7 @@
       ],
       "related_event_ids": [
         "news:1207fa56ce4b506d58902055",
+        "news:17ae2b7554aef04d5eaed514",
         "news:64da0ab7e1680e223f931d5b",
         "news:6f818678c225a065752692f8",
         "news:8e66f4cadb54cd62f5c42cd7"
