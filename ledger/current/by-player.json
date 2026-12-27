@@ -11110,6 +11110,7 @@
       "event_ids": [
         "news:09181c9974bd073bb8cd2f55",
         "news:09d092b3c3d4659c018607c3",
+        "news:10d2251356680469d9d992dc",
         "news:35bf24f82c1649595a93f433",
         "news:39bdb17ee5f506bb97fb5406",
         "news:416590edb789dbfaaf242212",
@@ -11142,6 +11143,7 @@
       "related_event_ids": [
         "news:09181c9974bd073bb8cd2f55",
         "news:09d092b3c3d4659c018607c3",
+        "news:10d2251356680469d9d992dc",
         "news:35bf24f82c1649595a93f433",
         "news:39bdb17ee5f506bb97fb5406",
         "news:416590edb789dbfaaf242212",
@@ -11390,6 +11392,7 @@
     "00-0039732": {
       "event_ids": [
         "news:0db346dba40a00f12d519a32",
+        "news:10d2251356680469d9d992dc",
         "news:278219c3b30fdc6850cd0273",
         "news:328e6807e1740fc2e13d034f",
         "news:41782d7325f748e454b23d19",
@@ -11416,6 +11419,7 @@
       "nflverse_id": "00-0039732",
       "primary_event_ids": [
         "news:0db346dba40a00f12d519a32",
+        "news:10d2251356680469d9d992dc",
         "news:328e6807e1740fc2e13d034f",
         "news:41782d7325f748e454b23d19",
         "news:4b267706ad0339056be91f7b",
