@@ -1821,6 +1821,7 @@
     },
     "00-0033526": {
       "event_ids": [
+        "news:17c93aae47d4163eef91fd73",
         "news:2acaa970e5d6343c97b7d7c8",
         "news:7186bea20e2517d232e80364",
         "news:7d7cd19e596156437fa50ce9",
@@ -1842,6 +1843,7 @@
         "news:a951cbea35bc12bca594ac55"
       ],
       "related_event_ids": [
+        "news:17c93aae47d4163eef91fd73",
         "news:2acaa970e5d6343c97b7d7c8",
         "news:7d7cd19e596156437fa50ce9",
         "news:854ff1fad1482bb429a42bf9",
@@ -4858,6 +4860,7 @@
         "news:0a7829e03e240e8ae146a339",
         "news:0b157f2d9e8fb2ed466401ea",
         "news:12d7d6102fcf7cd35ccc7b1f",
+        "news:17c93aae47d4163eef91fd73",
         "news:3219329299073c6b6d83c2c2",
         "news:36ffdac61cfa16847987926b",
         "news:4e60e154cb058f66604af186",
@@ -4885,6 +4888,7 @@
         "news:0a7829e03e240e8ae146a339",
         "news:0b157f2d9e8fb2ed466401ea",
         "news:12d7d6102fcf7cd35ccc7b1f",
+        "news:17c93aae47d4163eef91fd73",
         "news:3219329299073c6b6d83c2c2",
         "news:36ffdac61cfa16847987926b",
         "news:4e60e154cb058f66604af186",
@@ -5533,6 +5537,7 @@
     },
     "00-0036900": {
       "event_ids": [
+        "news:17c93aae47d4163eef91fd73",
         "news:2acaa970e5d6343c97b7d7c8",
         "news:34cc2f164043f6d1424895cc",
         "news:411ca996abe6682ace03470d",
@@ -5568,6 +5573,7 @@
         "news:fa1c6ec308dfd5d14580640c"
       ],
       "related_event_ids": [
+        "news:17c93aae47d4163eef91fd73",
         "news:2acaa970e5d6343c97b7d7c8",
         "news:65261ebb894254ff8454eed0",
         "news:7d7cd19e596156437fa50ce9",
@@ -11223,6 +11229,7 @@
     },
     "00-0039493": {
       "event_ids": [
+        "news:17c93aae47d4163eef91fd73",
         "news:4fd49c8d1f986e5e54a103be",
         "news:5491111aa68c56732ed5b199",
         "news:552dfda3571e33b4df2792e3",
@@ -11245,6 +11252,7 @@
       "nflverse_id": "00-0039493",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:17c93aae47d4163eef91fd73",
         "news:4fd49c8d1f986e5e54a103be",
         "news:5491111aa68c56732ed5b199",
         "news:552dfda3571e33b4df2792e3",
