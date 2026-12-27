@@ -1282,6 +1282,7 @@
         "news:e54c2dbb508b79240a754253",
         "news:e7292ebae4a604c14d09cd38",
         "news:e8b20af7ca1f9bd7dc0337f0",
+        "news:ebd58e7354457104bac4e1ca",
         "news:efc82d59d7a1a24b91311e9a",
         "news:f1d41083d5143d00c18f8953",
         "news:f651c53584710fbba6f51101"
@@ -1350,6 +1351,7 @@
         "news:e54c2dbb508b79240a754253",
         "news:e7292ebae4a604c14d09cd38",
         "news:e8b20af7ca1f9bd7dc0337f0",
+        "news:ebd58e7354457104bac4e1ca",
         "news:efc82d59d7a1a24b91311e9a",
         "news:f1d41083d5143d00c18f8953",
         "news:f651c53584710fbba6f51101"
@@ -5737,7 +5739,8 @@
         "news:98d3f79729d0f2c0c9d3be16",
         "news:c8c1ab82e4d9145e7bba2d07",
         "news:d9bca6721cec39309d067c41",
-        "news:e14211cc79107fe2eca035da"
+        "news:e14211cc79107fe2eca035da",
+        "news:ebd58e7354457104bac4e1ca"
       ],
       "name": "Kenny Gainwell",
       "nfl_team": "TB",
@@ -5755,7 +5758,8 @@
       "related_event_ids": [
         "news:1df33ec233bcf94eeb25ebd6",
         "news:4a2582646e258808bc23ed32",
-        "news:e14211cc79107fe2eca035da"
+        "news:e14211cc79107fe2eca035da",
+        "news:ebd58e7354457104bac4e1ca"
       ]
     },
     "00-0036924": {
@@ -9294,6 +9298,7 @@
         "news:7204c36d6fd900969d5ff61d",
         "news:aef0caed587ed7a10b6635f6",
         "news:e14211cc79107fe2eca035da",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:f1e01111c9007631e3828999"
       ],
@@ -9313,6 +9318,7 @@
         "news:54c5bb83b779f6e3600f6268",
         "news:69577aefeb1b8a08676bf79d",
         "news:7204c36d6fd900969d5ff61d",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:f1e01111c9007631e3828999"
       ]
@@ -10093,6 +10099,7 @@
         "news:8a04d508618a5eb5e4a0227d",
         "news:8d69c5547eb3adff08c43d61",
         "news:e2f8dba728d97e6cb30e0a73",
+        "news:ebd58e7354457104bac4e1ca",
         "news:f1e01111c9007631e3828999",
         "news:f50f5640f44606d2c091f163"
       ],
@@ -10119,6 +10126,7 @@
         "news:8a04d508618a5eb5e4a0227d",
         "news:8d69c5547eb3adff08c43d61",
         "news:e2f8dba728d97e6cb30e0a73",
+        "news:ebd58e7354457104bac4e1ca",
         "news:f1e01111c9007631e3828999",
         "news:f50f5640f44606d2c091f163"
       ]
@@ -10441,6 +10449,7 @@
         "news:dbd3f792a35056962795f1db",
         "news:e953be366c75b752a6fa60b1",
         "news:eb0465ec6865fb4e66321cd8",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:f1e01111c9007631e3828999",
         "news:ff19e19c13dc68b481541f68"
@@ -10465,6 +10474,7 @@
         "news:dbd3f792a35056962795f1db",
         "news:e953be366c75b752a6fa60b1",
         "news:eb0465ec6865fb4e66321cd8",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:f1e01111c9007631e3828999",
         "news:ff19e19c13dc68b481541f68"
@@ -12044,6 +12054,7 @@
         "news:e8b9c46b6f7c20665052ca43",
         "news:e914929871226c57f7f548db",
         "news:ebb465783605b9d9ecbd7663",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
@@ -12345,6 +12356,7 @@
         "news:e8b9c46b6f7c20665052ca43",
         "news:e914929871226c57f7f548db",
         "news:ebb465783605b9d9ecbd7663",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
@@ -16819,6 +16831,18 @@
         "news:b5f984664516b6f30a1781f7"
       ]
     },
+    "00-0041387": {
+      "event_ids": [
+        "news:ebd58e7354457104bac4e1ca"
+      ],
+      "name": "Isaiah World",
+      "nfl_team": "LAC",
+      "nflverse_id": "00-0041387",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:ebd58e7354457104bac4e1ca"
+      ]
+    },
     "00-0041395": {
       "event_ids": [
         "news:21518e626002568c747fc321",
@@ -16876,6 +16900,7 @@
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:dde000b970f57b9fb8499fb7",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ee828cd8a0e1b6638e777a2d",
         "news:f12a97657230b5e90fb4fe8a",
         "news:f66a646e85dfd5a2bb3a7887",
@@ -16906,6 +16931,7 @@
         "news:dd230fa4b16e330e88063a21",
         "news:ddd51601ddcc51ad148628d3",
         "news:dde000b970f57b9fb8499fb7",
+        "news:ebd58e7354457104bac4e1ca",
         "news:ee828cd8a0e1b6638e777a2d",
         "news:f12a97657230b5e90fb4fe8a",
         "news:f66a646e85dfd5a2bb3a7887",
