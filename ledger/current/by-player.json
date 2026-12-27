@@ -604,6 +604,7 @@
         "news:8ebf16f3ca569ebeb3caeabb",
         "news:977be6f57b550a0772c8ea70",
         "news:b8d68639fb046e0d6623bbd2",
+        "news:e44e2b3f3918197045600044",
         "news:edf34ad3ba8d192047cbb068",
         "news:f54202390cb74a9ddb030f1e",
         "news:ff4fc9558849696cf16bddd1"
@@ -627,7 +628,8 @@
         "news:ff4fc9558849696cf16bddd1"
       ],
       "related_event_ids": [
-        "news:56e6fa71161c6978c33e1153"
+        "news:56e6fa71161c6978c33e1153",
+        "news:e44e2b3f3918197045600044"
       ]
     },
     "00-0031040": {
@@ -16305,6 +16307,7 @@
     "00-0041056": {
       "event_ids": [
         "news:30f240c163e73d3890c45378",
+        "news:e44e2b3f3918197045600044",
         "news:f2627fb8619bb23a93e21f81",
         "news:f54202390cb74a9ddb030f1e"
       ],
@@ -16312,6 +16315,7 @@
       "nfl_team": "NYJ",
       "nflverse_id": "00-0041056",
       "primary_event_ids": [
+        "news:e44e2b3f3918197045600044",
         "news:f2627fb8619bb23a93e21f81"
       ],
       "related_event_ids": [
