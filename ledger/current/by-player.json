@@ -11495,6 +11495,7 @@
       "event_ids": [
         "news:01e65313c44320bbae12fd3a",
         "news:5a4df72198e643d6fd2b1395",
+        "news:73c6152f123dd1137478df83",
         "news:a257a6d95df19b4733af78b6",
         "news:aff2e09b99d36cd8c910ddcc",
         "news:b02145feb04e460dabeaca46",
@@ -11507,6 +11508,7 @@
       "nfl_team": "DAL",
       "nflverse_id": "00-0039530",
       "primary_event_ids": [
+        "news:73c6152f123dd1137478df83",
         "news:ebee13ef82a9561450554685"
       ],
       "related_event_ids": [
@@ -12088,6 +12090,7 @@
         "news:729c7878f0d986d81ed3cb2e",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
+        "news:73c6152f123dd1137478df83",
         "news:73e4fa74a09529c67062fe54",
         "news:752e82ec9f204a38e36b4db6",
         "news:757cd80a3e651e721f110b16",
@@ -12399,6 +12402,7 @@
         "news:729c7878f0d986d81ed3cb2e",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:73a24639ea16e271530f35a8",
+        "news:73c6152f123dd1137478df83",
         "news:73e4fa74a09529c67062fe54",
         "news:752e82ec9f204a38e36b4db6",
         "news:757cd80a3e651e721f110b16",
