@@ -11458,12 +11458,15 @@
         "news:b02145feb04e460dabeaca46",
         "news:b6f06797efaaa60e05315823",
         "news:d0e41825f8e1d00b191a7a42",
+        "news:ebee13ef82a9561450554685",
         "news:f616f9aac966fd4019b60eed"
       ],
       "name": "Brevyn Spann-Ford",
       "nfl_team": "DAL",
       "nflverse_id": "00-0039530",
-      "primary_event_ids": [],
+      "primary_event_ids": [
+        "news:ebee13ef82a9561450554685"
+      ],
       "related_event_ids": [
         "news:01e65313c44320bbae12fd3a",
         "news:5a4df72198e643d6fd2b1395",
@@ -12194,6 +12197,7 @@
         "news:e914929871226c57f7f548db",
         "news:ebb465783605b9d9ecbd7663",
         "news:ebd58e7354457104bac4e1ca",
+        "news:ebee13ef82a9561450554685",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
@@ -12502,6 +12506,7 @@
         "news:e914929871226c57f7f548db",
         "news:ebb465783605b9d9ecbd7663",
         "news:ebd58e7354457104bac4e1ca",
+        "news:ebee13ef82a9561450554685",
         "news:ec3fb719b4ca5131873e0e9e",
         "news:ec77923f7765aabc5e40d417",
         "news:ecb08d0e711193c7e3be8ba7",
