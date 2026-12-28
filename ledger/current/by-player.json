@@ -6475,6 +6475,7 @@
         "news:97dd9eb775c69fc468e31631",
         "news:b7cb0471ff3457d0f1867be8",
         "news:be7c2b26fd2b99b67a558435",
+        "news:d9868f796b3d99014acb1c63",
         "news:e2f8dba728d97e6cb30e0a73",
         "news:e5ee4ff4bc4f3f283ad1a29a"
       ],
@@ -6497,7 +6498,8 @@
       ],
       "related_event_ids": [
         "news:09d7b91c595a77da55ec5ef2",
-        "news:31ce11138b261d4058da93a6"
+        "news:31ce11138b261d4058da93a6",
+        "news:d9868f796b3d99014acb1c63"
       ]
     },
     "00-0037239": {
@@ -7119,14 +7121,16 @@
       "event_ids": [
         "news:09d7b91c595a77da55ec5ef2",
         "news:31ce11138b261d4058da93a6",
-        "news:8864a5a6c86cb4f920e18d74"
+        "news:8864a5a6c86cb4f920e18d74",
+        "news:d9868f796b3d99014acb1c63"
       ],
       "name": "Jahan Dotson",
       "nfl_team": "ATL",
       "nflverse_id": "00-0037741",
       "primary_event_ids": [
         "news:09d7b91c595a77da55ec5ef2",
-        "news:31ce11138b261d4058da93a6"
+        "news:31ce11138b261d4058da93a6",
+        "news:d9868f796b3d99014acb1c63"
       ],
       "related_event_ids": [
         "news:8864a5a6c86cb4f920e18d74"
