@@ -518,6 +518,7 @@
         "news:822540010d4645b8183f283c",
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:b5bf371b052f680ab47fa224",
         "news:c29720a132ea8e6a9c65063e",
         "news:d7fdc60df2636f73f3776487",
         "news:da5192497b1817e06e4ef92a"
@@ -537,6 +538,7 @@
         "news:822540010d4645b8183f283c",
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:b5bf371b052f680ab47fa224",
         "news:d7fdc60df2636f73f3776487",
         "news:da5192497b1817e06e4ef92a"
       ],
@@ -832,6 +834,7 @@
         "news:abd57d9c76957b7c47290f1c",
         "news:b1453e7c40fbf67e6ab1fbfb",
         "news:b590708c7d321edff5e01f58",
+        "news:b5bf371b052f680ab47fa224",
         "news:c29720a132ea8e6a9c65063e",
         "news:d9b3acd43d4e86e639c1ef7f",
         "news:df08fefc8032adbd841b5a15",
@@ -881,7 +884,8 @@
       "related_event_ids": [
         "news:07204332b6c889204f6fe0a6",
         "news:4cd696d9a3ce956126f3c2b8",
-        "news:98054b2e4f8d13b9c2096ff2"
+        "news:98054b2e4f8d13b9c2096ff2",
+        "news:b5bf371b052f680ab47fa224"
       ]
     },
     "00-0031503": {
@@ -4052,6 +4056,7 @@
         "news:94fa663aa3ef96665fdeb7d3",
         "news:98054b2e4f8d13b9c2096ff2",
         "news:a7b314612689a9ece24d9f6d",
+        "news:b5bf371b052f680ab47fa224",
         "news:ba2dee36b498ec46c9fad989",
         "news:bd3cfc876733c9a48be1141e",
         "news:c29720a132ea8e6a9c65063e",
@@ -4094,6 +4099,7 @@
         "news:8b2c79ca023c65073f8acdd4",
         "news:94fa663aa3ef96665fdeb7d3",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:b5bf371b052f680ab47fa224",
         "news:c29720a132ea8e6a9c65063e",
         "news:d9b3acd43d4e86e639c1ef7f",
         "news:ee2900c04bc3e5753192fe29"
@@ -17520,6 +17526,7 @@
         "news:822540010d4645b8183f283c",
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:b5bf371b052f680ab47fa224",
         "news:c29720a132ea8e6a9c65063e"
       ],
       "name": "Tim Keenan III",
@@ -17538,6 +17545,7 @@
         "news:822540010d4645b8183f283c",
         "news:8b44b9b9b3d2cce24af3c77a",
         "news:98054b2e4f8d13b9c2096ff2",
+        "news:b5bf371b052f680ab47fa224",
         "news:c29720a132ea8e6a9c65063e"
       ]
     },
