@@ -1,7 +1,7 @@
 {
-  "event_count": 2831,
-  "events_sha256": "b15ea41329802e5226afb0645d8a785596382971a14a6777daed4b45e8dc380e",
-  "generated_at": "2026-12-28T08:45:34.107879+00:00",
+  "event_count": 2832,
+  "events_sha256": "4a606e4b7ade6a7e6a699b3c0818bd7a20139cc155d6c605b7d5b935c56e23fa",
+  "generated_at": "2026-12-28T13:15:41.313244+00:00",
   "ledger_type": "weekly_news_inbox",
   "player_count": 605,
   "schema_version": 2,
