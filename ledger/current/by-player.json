@@ -549,6 +549,7 @@
     },
     "00-0030506": {
       "event_ids": [
+        "news:115a2505e815fbed72129b0d",
         "news:289eea629b788228aa1ae6b6",
         "news:38bcbb08756e066c60d00a0a",
         "news:608f3c2d7d0292db85a3d1c7",
@@ -565,6 +566,7 @@
       "nfl_team": "KC",
       "nflverse_id": "00-0030506",
       "primary_event_ids": [
+        "news:115a2505e815fbed72129b0d",
         "news:289eea629b788228aa1ae6b6",
         "news:38bcbb08756e066c60d00a0a",
         "news:608f3c2d7d0292db85a3d1c7",
@@ -2066,6 +2068,7 @@
       "event_ids": [
         "news:0bf2e6468c82cc4fbf9622ad",
         "news:0d07b00fbcc0b4fa55287889",
+        "news:115a2505e815fbed72129b0d",
         "news:21365f16b4e003b9ab47afca",
         "news:44284b0e1ed23c8351ea193b",
         "news:58ec4b86c43a17895652584e",
@@ -2106,7 +2109,9 @@
         "news:f08c7901a80d194966da7265",
         "news:f6838a0bc27d22fdad629da2"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:115a2505e815fbed72129b0d"
+      ]
     },
     "00-0033881": {
       "event_ids": [
