@@ -12590,6 +12590,18 @@
         "news:71456a74061018d702825f59"
       ]
     },
+    "00-0039826": {
+      "event_ids": [
+        "news:a4136060dc8d4921ab306a8f"
+      ],
+      "name": "Jeremiah Trotter Jr.",
+      "nfl_team": "PHI",
+      "nflverse_id": "00-0039826",
+      "primary_event_ids": [
+        "news:a4136060dc8d4921ab306a8f"
+      ],
+      "related_event_ids": []
+    },
     "00-0039841": {
       "event_ids": [
         "news:793b434a9f32abab1f8f25ed",
