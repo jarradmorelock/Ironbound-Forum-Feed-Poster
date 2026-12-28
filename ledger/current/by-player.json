@@ -10164,6 +10164,7 @@
     "00-0039165": {
       "event_ids": [
         "news:0e931cb92b103231188e94c2",
+        "news:1193034ef0d479ac066f1241",
         "news:1c447870c8cbc3dc21381426",
         "news:2436b3bf19d7123405202ff1",
         "news:26298e5a81daa725af5847c8",
@@ -10197,6 +10198,7 @@
       "nflverse_id": "00-0039165",
       "primary_event_ids": [
         "news:0e931cb92b103231188e94c2",
+        "news:1193034ef0d479ac066f1241",
         "news:26298e5a81daa725af5847c8",
         "news:27b1f998edfacbb7c8903c7d",
         "news:45fd1d42414d9527bbc36bf0",
