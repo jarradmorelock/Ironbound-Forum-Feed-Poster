@@ -8049,6 +8049,7 @@
         "news:2dda8488744fd53828da2425",
         "news:4246fb3b01c621901eb2f4d2",
         "news:4d3991d000eb595fbe2eff66",
+        "news:5beb3b98972cfb79b2e00324",
         "news:6d0f439f922b7540bf6cad60",
         "news:7880fd2153ccf478f572a17a",
         "news:91153837b1cb2ab8802814cb",
@@ -8072,6 +8073,7 @@
         "news:2dda8488744fd53828da2425",
         "news:4246fb3b01c621901eb2f4d2",
         "news:4d3991d000eb595fbe2eff66",
+        "news:5beb3b98972cfb79b2e00324",
         "news:6d0f439f922b7540bf6cad60",
         "news:7880fd2153ccf478f572a17a",
         "news:91153837b1cb2ab8802814cb",
@@ -10739,6 +10741,7 @@
         "news:553487d58c33c934c5a0316e",
         "news:55adeb6cff68e1f63539b47c",
         "news:5922f4673e0a05c7e72bcd6a",
+        "news:5beb3b98972cfb79b2e00324",
         "news:600fdc831126b0d7b4be559a",
         "news:602be39b2e760488ea053500",
         "news:605d9c10e23ba24f65d16e5a",
@@ -10870,6 +10873,7 @@
         "news:553487d58c33c934c5a0316e",
         "news:55adeb6cff68e1f63539b47c",
         "news:5922f4673e0a05c7e72bcd6a",
+        "news:5beb3b98972cfb79b2e00324",
         "news:600fdc831126b0d7b4be559a",
         "news:602be39b2e760488ea053500",
         "news:605d9c10e23ba24f65d16e5a",
@@ -17591,6 +17595,7 @@
     "00-0041527": {
       "event_ids": [
         "news:10b551c26736b61868aeaa06",
+        "news:5beb3b98972cfb79b2e00324",
         "news:925e97d632616a34277551c3"
       ],
       "name": "Kyle Louis",
@@ -17599,6 +17604,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:10b551c26736b61868aeaa06",
+        "news:5beb3b98972cfb79b2e00324",
         "news:925e97d632616a34277551c3"
       ]
     },
