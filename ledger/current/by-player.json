@@ -5947,7 +5947,8 @@
         "news:b401248cfe576b5096469f28",
         "news:b67826f59cbc296fbac3d5da",
         "news:d307a1b1b0372233bafbc380",
-        "news:d70d3a5f64e175b91247e153"
+        "news:d70d3a5f64e175b91247e153",
+        "news:fc2101b2910869e3cfe12790"
       ],
       "name": "Amon-Ra St. Brown",
       "nfl_team": "DET",
@@ -5972,7 +5973,8 @@
         "news:d70d3a5f64e175b91247e153"
       ],
       "related_event_ids": [
-        "news:8eef59dca729ea5c5092c935"
+        "news:8eef59dca729ea5c5092c935",
+        "news:fc2101b2910869e3cfe12790"
       ]
     },
     "00-0036970": {
@@ -6607,7 +6609,8 @@
         "news:8eef59dca729ea5c5092c935",
         "news:941f818b1116c0862617380a",
         "news:bfae92bc89f8e60134148080",
-        "news:de0439a52afc73bc558585b3"
+        "news:de0439a52afc73bc558585b3",
+        "news:fc2101b2910869e3cfe12790"
       ],
       "name": "Jameson Williams",
       "nfl_team": "DET",
@@ -6622,7 +6625,8 @@
         "news:8eef59dca729ea5c5092c935",
         "news:941f818b1116c0862617380a",
         "news:bfae92bc89f8e60134148080",
-        "news:de0439a52afc73bc558585b3"
+        "news:de0439a52afc73bc558585b3",
+        "news:fc2101b2910869e3cfe12790"
       ],
       "related_event_ids": [
         "news:12bcc6dda921cf348152a193"
@@ -12311,6 +12315,7 @@
         "news:fb5d63b84a43c6a9e2110ab0",
         "news:fbbf62b43d83fa2152a3bdc2",
         "news:fc1f1382c660ab08ade0b8c9",
+        "news:fc2101b2910869e3cfe12790",
         "news:fc501e4a7afb56f35f736d77"
       ],
       "name": "Erick All",
@@ -12623,6 +12628,7 @@
         "news:fb5d63b84a43c6a9e2110ab0",
         "news:fbbf62b43d83fa2152a3bdc2",
         "news:fc1f1382c660ab08ade0b8c9",
+        "news:fc2101b2910869e3cfe12790",
         "news:fc501e4a7afb56f35f736d77"
       ]
     },
