@@ -8833,6 +8833,7 @@
     },
     "00-0038597": {
       "event_ids": [
+        "news:1287b8530a014bcbc8083a33",
         "news:29ff6acd7588e038488472fc",
         "news:2acaa970e5d6343c97b7d7c8",
         "news:4111d97c2c9df4a251e8933b",
@@ -8858,6 +8859,7 @@
       "nfl_team": "CIN",
       "nflverse_id": "00-0038597",
       "primary_event_ids": [
+        "news:1287b8530a014bcbc8083a33",
         "news:29ff6acd7588e038488472fc",
         "news:2acaa970e5d6343c97b7d7c8",
         "news:4111d97c2c9df4a251e8933b",
