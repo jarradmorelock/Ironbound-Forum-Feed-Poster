@@ -13222,6 +13222,7 @@
     },
     "00-0039923": {
       "event_ids": [
+        "news:07883a0ab9770f2ede8ce390",
         "news:0be066d0322c1c4e569b2f60",
         "news:1dc67573a4a23d3f17adbc09",
         "news:1f2d812509bdb8c51e0b2a2e",
@@ -13248,6 +13249,7 @@
       "nfl_team": "NYG",
       "nflverse_id": "00-0039923",
       "primary_event_ids": [
+        "news:07883a0ab9770f2ede8ce390",
         "news:0be066d0322c1c4e569b2f60",
         "news:1dc67573a4a23d3f17adbc09",
         "news:243fce94c397fc149b3be48c",
