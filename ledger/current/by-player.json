@@ -904,6 +904,7 @@
       "event_ids": [
         "news:0be066d0322c1c4e569b2f60",
         "news:27e4b099e012785fc6d7a517",
+        "news:3438cd45cedc51be12c2f880",
         "news:37df5f5ac2d61d6130900c62",
         "news:3bc51ab6efac3d2572b86e63",
         "news:7500647429fe62ee92cd2bb7",
@@ -915,6 +916,7 @@
       "nflverse_id": "00-0031503",
       "primary_event_ids": [
         "news:27e4b099e012785fc6d7a517",
+        "news:3438cd45cedc51be12c2f880",
         "news:d573fd29419a4595a79fe5b4",
         "news:f28516b7018e19a46293acad"
       ],
