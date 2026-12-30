@@ -10673,6 +10673,7 @@
         "news:2124b32b66def3d15356b258",
         "news:283eb726319c208d13bc18f3",
         "news:2a11b3acf9923cc7e9416b2e",
+        "news:2af7911de952853c028b2654",
         "news:31b063ee7f49bc118af07f96",
         "news:4310348df99c73936b308aae",
         "news:475c5bba8f8720011bb146ac",
@@ -10703,6 +10704,7 @@
         "news:1f46676631e1adc7c55bc6ea",
         "news:2124b32b66def3d15356b258",
         "news:283eb726319c208d13bc18f3",
+        "news:2af7911de952853c028b2654",
         "news:31b063ee7f49bc118af07f96",
         "news:475c5bba8f8720011bb146ac",
         "news:4a2582646e258808bc23ed32",
@@ -17432,6 +17434,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:0fd3c20b3a49e45fef9fdc1f"
+      ]
+    },
+    "00-0041473": {
+      "event_ids": [
+        "news:2af7911de952853c028b2654"
+      ],
+      "name": "Stephen Dix Jr",
+      "nfl_team": "MIA",
+      "nflverse_id": "00-0041473",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:2af7911de952853c028b2654"
       ]
     },
     "00-0041483": {
