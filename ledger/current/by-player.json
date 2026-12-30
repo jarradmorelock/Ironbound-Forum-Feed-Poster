@@ -688,6 +688,7 @@
     },
     "00-0031177": {
       "event_ids": [
+        "news:0b5a91ed34785158610a1f21",
         "news:300b75527cd31896998252fc",
         "news:507b0882018e176dc1e4d711",
         "news:8e627b44eb01c5ef55fe95cf",
@@ -699,6 +700,7 @@
       "nflverse_id": "00-0031177",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:0b5a91ed34785158610a1f21",
         "news:300b75527cd31896998252fc",
         "news:507b0882018e176dc1e4d711",
         "news:8e627b44eb01c5ef55fe95cf",
@@ -7244,6 +7246,7 @@
     "00-0037744": {
       "event_ids": [
         "news:000f41396785370e8e910be3",
+        "news:0b5a91ed34785158610a1f21",
         "news:15872ce67a491edcdb038a7d",
         "news:24e78d9feab29f2079f7fda4",
         "news:26abdde5171014dfc5159e07",
@@ -7267,6 +7270,7 @@
       "nfl_team": "ARI",
       "nflverse_id": "00-0037744",
       "primary_event_ids": [
+        "news:0b5a91ed34785158610a1f21",
         "news:15872ce67a491edcdb038a7d",
         "news:24e78d9feab29f2079f7fda4",
         "news:3d488b36598defbc67d59020",
