@@ -12680,7 +12680,8 @@
     },
     "00-0039826": {
       "event_ids": [
-        "news:a4136060dc8d4921ab306a8f"
+        "news:a4136060dc8d4921ab306a8f",
+        "news:dc8c184764da818187f36d5f"
       ],
       "name": "Jeremiah Trotter Jr.",
       "nfl_team": "PHI",
@@ -12688,7 +12689,9 @@
       "primary_event_ids": [
         "news:a4136060dc8d4921ab306a8f"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:dc8c184764da818187f36d5f"
+      ]
     },
     "00-0039841": {
       "event_ids": [
@@ -17512,12 +17515,14 @@
     },
     "00-0041502": {
       "event_ids": [
+        "news:dc8c184764da818187f36d5f",
         "news:e7292ebae4a604c14d09cd38"
       ],
       "name": "Josiah Trotter",
       "nfl_team": "TB",
       "nflverse_id": "00-0041502",
       "primary_event_ids": [
+        "news:dc8c184764da818187f36d5f",
         "news:e7292ebae4a604c14d09cd38"
       ],
       "related_event_ids": []
