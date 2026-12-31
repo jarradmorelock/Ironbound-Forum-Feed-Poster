@@ -1654,6 +1654,7 @@
         "news:b13f530204709a1be86aa5ea",
         "news:ba740bd3a95cb84d54674576",
         "news:c29720a132ea8e6a9c65063e",
+        "news:dd72e14305fe9f9a2da89447",
         "news:e69ef093852ca6acfbe8b358",
         "news:ea0fc7db91ae55e702ae28c3",
         "news:ecb4c30419f497ca0de5b1e2"
@@ -1680,6 +1681,7 @@
       "related_event_ids": [
         "news:1bcb74f69b95906591a80360",
         "news:c29720a132ea8e6a9c65063e",
+        "news:dd72e14305fe9f9a2da89447",
         "news:e69ef093852ca6acfbe8b358"
       ]
     },
@@ -2808,6 +2810,7 @@
         "news:c12aa2f13f47cf52a0faca6f",
         "news:c29720a132ea8e6a9c65063e",
         "news:c34d52b40957b72e80914801",
+        "news:dd72e14305fe9f9a2da89447",
         "news:de277db931bca0ec40c8f556",
         "news:e3ce6c3dc4f71e3c72c79cea",
         "news:e69ef093852ca6acfbe8b358",
@@ -2845,6 +2848,7 @@
         "news:c12aa2f13f47cf52a0faca6f",
         "news:c29720a132ea8e6a9c65063e",
         "news:c34d52b40957b72e80914801",
+        "news:dd72e14305fe9f9a2da89447",
         "news:de277db931bca0ec40c8f556",
         "news:e3ce6c3dc4f71e3c72c79cea",
         "news:e69ef093852ca6acfbe8b358",
@@ -16631,12 +16635,14 @@
         "news:278e6b2e26a4c0d99ae0a009",
         "news:3b782e22b24ad34195550d37",
         "news:a7b1b55a415e283360ad2b5f",
+        "news:dd72e14305fe9f9a2da89447",
         "news:e69ef093852ca6acfbe8b358"
       ],
       "name": "Kaelon Black",
       "nfl_team": "SF",
       "nflverse_id": "00-0041052",
       "primary_event_ids": [
+        "news:dd72e14305fe9f9a2da89447",
         "news:e69ef093852ca6acfbe8b358"
       ],
       "related_event_ids": [
