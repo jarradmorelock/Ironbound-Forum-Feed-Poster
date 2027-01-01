@@ -3939,6 +3939,7 @@
         "news:55f0ddd3bcf55475132e328a",
         "news:5f05e273559c9f87b7d81612",
         "news:6025ccd3516ed8230d8e4967",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:8e36d884882d4963eaaabe8a",
         "news:98901a4417050a348bfb0d25",
         "news:9c3dd26c50c79d5f3162b12c",
@@ -3973,6 +3974,7 @@
         "news:55f0ddd3bcf55475132e328a",
         "news:5f05e273559c9f87b7d81612",
         "news:6025ccd3516ed8230d8e4967",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:8e36d884882d4963eaaabe8a",
         "news:9c3dd26c50c79d5f3162b12c",
         "news:a069564f07cfa403360f2ffe",
@@ -9200,6 +9202,7 @@
       "event_ids": [
         "news:52348d293ed1eaf305235013",
         "news:5f05e273559c9f87b7d81612",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:92a3526575adb4427a9a156d",
         "news:a2dd3a54d75f9e8d80d543b2",
         "news:e40110b140d8064bb84a2fbd"
@@ -9213,6 +9216,7 @@
       ],
       "related_event_ids": [
         "news:5f05e273559c9f87b7d81612",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:a2dd3a54d75f9e8d80d543b2",
         "news:e40110b140d8064bb84a2fbd"
       ]
@@ -12086,6 +12090,7 @@
         "news:52348d293ed1eaf305235013",
         "news:55f0ddd3bcf55475132e328a",
         "news:5f05e273559c9f87b7d81612",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:92a3526575adb4427a9a156d",
         "news:98901a4417050a348bfb0d25",
         "news:9c3dd26c50c79d5f3162b12c",
@@ -12109,6 +12114,7 @@
         "news:52348d293ed1eaf305235013",
         "news:55f0ddd3bcf55475132e328a",
         "news:5f05e273559c9f87b7d81612",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:92a3526575adb4427a9a156d",
         "news:98901a4417050a348bfb0d25",
         "news:9c3dd26c50c79d5f3162b12c",
@@ -13952,6 +13958,7 @@
         "news:3760cacab4bf83c22f7fcc22",
         "news:52348d293ed1eaf305235013",
         "news:5f05e273559c9f87b7d81612",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:8a04d508618a5eb5e4a0227d",
         "news:92a3526575adb4427a9a156d",
         "news:98901a4417050a348bfb0d25",
@@ -13971,6 +13978,7 @@
         "news:3760cacab4bf83c22f7fcc22",
         "news:52348d293ed1eaf305235013",
         "news:5f05e273559c9f87b7d81612",
+        "news:83c9f7e2399eda7ab16f5efe",
         "news:92a3526575adb4427a9a156d",
         "news:a2dd3a54d75f9e8d80d543b2",
         "news:e40110b140d8064bb84a2fbd",
@@ -14688,6 +14696,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:601ab7c107ea636b1c972f56"
+      ]
+    },
+    "00-0040500": {
+      "event_ids": [
+        "news:83c9f7e2399eda7ab16f5efe"
+      ],
+      "name": "Joe Huber",
+      "nfl_team": "MIN",
+      "nflverse_id": "00-0040500",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:83c9f7e2399eda7ab16f5efe"
       ]
     },
     "00-0040506": {
