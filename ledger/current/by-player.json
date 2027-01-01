@@ -1053,6 +1053,7 @@
         "news:13192a85a92da62e93c3df5a",
         "news:132fd51d533ca0537d758b75",
         "news:169a17bb9a2fb0774de2f48d",
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:246a5a786e5fa4904c89da16",
         "news:45534b8591ba8dd7d6b4f9ca",
         "news:5901efaf2aa39c4da015df1b",
@@ -1082,6 +1083,7 @@
         "news:13192a85a92da62e93c3df5a",
         "news:132fd51d533ca0537d758b75",
         "news:169a17bb9a2fb0774de2f48d",
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:246a5a786e5fa4904c89da16",
         "news:45534b8591ba8dd7d6b4f9ca",
         "news:5901efaf2aa39c4da015df1b",
@@ -1651,6 +1653,7 @@
         "news:107ba3ffb6d75c6a9cda1c93",
         "news:175d56f1df43b9b9f631f9e5",
         "news:1bcb74f69b95906591a80360",
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:278e6b2e26a4c0d99ae0a009",
         "news:3b782e22b24ad34195550d37",
         "news:7fb1aa0f28a38219c472c28a",
@@ -1673,6 +1676,7 @@
         "news:0c2757704a3c3070f7fe9fb0",
         "news:107ba3ffb6d75c6a9cda1c93",
         "news:175d56f1df43b9b9f631f9e5",
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:278e6b2e26a4c0d99ae0a009",
         "news:3b782e22b24ad34195550d37",
         "news:7fb1aa0f28a38219c472c28a",
@@ -2795,6 +2799,7 @@
         "news:175d56f1df43b9b9f631f9e5",
         "news:1bcb74f69b95906591a80360",
         "news:1bf4dd10ebb37824b8ba49f5",
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:1d1218d36b5a2c564d53cda8",
         "news:278e6b2e26a4c0d99ae0a009",
         "news:28b7361c13bd494daded084d",
@@ -2833,6 +2838,7 @@
         "news:175d56f1df43b9b9f631f9e5",
         "news:1bcb74f69b95906591a80360",
         "news:1bf4dd10ebb37824b8ba49f5",
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:1d1218d36b5a2c564d53cda8",
         "news:278e6b2e26a4c0d99ae0a009",
         "news:28b7361c13bd494daded084d",
@@ -8941,6 +8947,7 @@
     },
     "00-0038590": {
       "event_ids": [
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:215a662b508f4ea648a92711"
       ],
       "name": "Justin Shorter",
@@ -8948,6 +8955,7 @@
       "nflverse_id": "00-0038590",
       "primary_event_ids": [],
       "related_event_ids": [
+        "news:1c2e3d3e05f6698b8a54e1bd",
         "news:215a662b508f4ea648a92711"
       ]
     },
