@@ -128,6 +128,7 @@
     "00-0027973": {
       "event_ids": [
         "news:2e9631530a410c919f8e9f8b",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:4bba91737512b377b68113cb",
         "news:68cec001407e6806d36d1e8e",
         "news:6eadb5216bb5803826cd4e81",
@@ -146,6 +147,7 @@
         "news:f51c35d0ecb6d27ea6d10dba"
       ],
       "related_event_ids": [
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:6eadb5216bb5803826cd4e81",
         "news:a468658e7ffff9dc9359d8d5",
         "news:ad0663afbb4200ec7f6cc4a0",
@@ -3912,6 +3914,7 @@
     "00-0035689": {
       "event_ids": [
         "news:2ff6ea6079574febf47082a4",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:ab6df1f6093f58a6e20885b0",
         "news:fe1df98940c691861f718c40"
       ],
@@ -3921,6 +3924,7 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:2ff6ea6079574febf47082a4",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:ab6df1f6093f58a6e20885b0",
         "news:fe1df98940c691861f718c40"
       ]
@@ -4006,6 +4010,7 @@
         "news:0e229213bea7ef0ae56120f6",
         "news:14bb00900bad46b267ae9d2b",
         "news:278e6b2e26a4c0d99ae0a009",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:3c15ffccc35e0638065c1ef2",
         "news:64b0b8be152ab1fea5afb0a2",
         "news:6d0c5bc89f64a6e5946e9376",
@@ -4039,6 +4044,7 @@
         "news:0e229213bea7ef0ae56120f6",
         "news:14bb00900bad46b267ae9d2b",
         "news:278e6b2e26a4c0d99ae0a009",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:3c15ffccc35e0638065c1ef2",
         "news:64b0b8be152ab1fea5afb0a2",
         "news:79b8d372d2edc792249379f7",
@@ -9504,6 +9510,7 @@
         "news:05782586edd8681d3f632655",
         "news:2f0b277e6364b2fd2ec4fc9c",
         "news:2ff6ea6079574febf47082a4",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:3fd16f43f4ed17bd56661e2d",
         "news:4464094a5fa6f231c4a3fd25",
         "news:446cdd130aac71093b258bc0",
@@ -9531,6 +9538,7 @@
       "primary_event_ids": [
         "news:0020f103421756f4cce41adf",
         "news:2ff6ea6079574febf47082a4",
+        "news:31cc91f9ca795dbb9315a0cb",
         "news:3fd16f43f4ed17bd56661e2d",
         "news:446cdd130aac71093b258bc0",
         "news:4e3ad93ad830c45fc7e38ce4",
@@ -14586,6 +14594,18 @@
       "primary_event_ids": [],
       "related_event_ids": [
         "news:39429ed7142b5384d324f3e6"
+      ]
+    },
+    "00-0040363": {
+      "event_ids": [
+        "news:31cc91f9ca795dbb9315a0cb"
+      ],
+      "name": "Keleki Latu",
+      "nfl_team": "BUF",
+      "nflverse_id": "00-0040363",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:31cc91f9ca795dbb9315a0cb"
       ]
     },
     "00-0040371": {
