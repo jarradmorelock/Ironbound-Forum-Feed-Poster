@@ -16535,6 +16535,7 @@
     },
     "00-0041035": {
       "event_ids": [
+        "news:0f9aad62c0add18f1a8551c5",
         "news:1b05333d739696b7dddd1546",
         "news:2a3c1bc619e9afedd3240d99",
         "news:50b340c1ec1766159c412092",
@@ -16546,6 +16547,7 @@
       "nfl_team": "SF",
       "nflverse_id": "00-0041035",
       "primary_event_ids": [
+        "news:0f9aad62c0add18f1a8551c5",
         "news:2a3c1bc619e9afedd3240d99",
         "news:50b340c1ec1766159c412092",
         "news:ba56e2a518a4a9eb3a833687",
