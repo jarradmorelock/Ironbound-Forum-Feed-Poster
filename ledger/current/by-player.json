@@ -9596,6 +9596,7 @@
     },
     "00-0038951": {
       "event_ids": [
+        "news:07873eb64905be521c145e88",
         "news:283eb726319c208d13bc18f3",
         "news:2a11b3acf9923cc7e9416b2e",
         "news:4310348df99c73936b308aae",
@@ -9622,6 +9623,7 @@
         "news:e14211cc79107fe2eca035da"
       ],
       "related_event_ids": [
+        "news:07873eb64905be521c145e88",
         "news:283eb726319c208d13bc18f3",
         "news:54c5bb83b779f6e3600f6268",
         "news:69577aefeb1b8a08676bf79d",
@@ -10766,6 +10768,7 @@
     },
     "00-0039361": {
       "event_ids": [
+        "news:07873eb64905be521c145e88",
         "news:15145df84316b7f68b4c2cd2",
         "news:1df33ec233bcf94eeb25ebd6",
         "news:1f46676631e1adc7c55bc6ea",
@@ -10799,6 +10802,7 @@
       "nfl_team": "TB",
       "nflverse_id": "00-0039361",
       "primary_event_ids": [
+        "news:07873eb64905be521c145e88",
         "news:1df33ec233bcf94eeb25ebd6",
         "news:1f46676631e1adc7c55bc6ea",
         "news:2124b32b66def3d15356b258",
