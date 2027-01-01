@@ -9219,7 +9219,8 @@
     },
     "00-0038705": {
       "event_ids": [
-        "news:153502aa6a30e3a9dc93b8a5"
+        "news:153502aa6a30e3a9dc93b8a5",
+        "news:55387adac8f8fe9104806493"
       ],
       "name": "Emari Demercado",
       "nfl_team": "DAL",
@@ -9227,7 +9228,9 @@
       "primary_event_ids": [
         "news:153502aa6a30e3a9dc93b8a5"
       ],
-      "related_event_ids": []
+      "related_event_ids": [
+        "news:55387adac8f8fe9104806493"
+      ]
     },
     "00-0038710": {
       "event_ids": [
@@ -10885,6 +10888,7 @@
         "news:52348d293ed1eaf305235013",
         "news:536395cc5c2f30b9af7087fd",
         "news:553487d58c33c934c5a0316e",
+        "news:55387adac8f8fe9104806493",
         "news:55adeb6cff68e1f63539b47c",
         "news:5922f4673e0a05c7e72bcd6a",
         "news:5beb3b98972cfb79b2e00324",
@@ -11018,6 +11022,7 @@
         "news:52348d293ed1eaf305235013",
         "news:536395cc5c2f30b9af7087fd",
         "news:553487d58c33c934c5a0316e",
+        "news:55387adac8f8fe9104806493",
         "news:55adeb6cff68e1f63539b47c",
         "news:5922f4673e0a05c7e72bcd6a",
         "news:5beb3b98972cfb79b2e00324",
@@ -11371,6 +11376,7 @@
     "00-0039405": {
       "event_ids": [
         "news:32a290545f5b14bb06086c2b",
+        "news:55387adac8f8fe9104806493",
         "news:b1e8a38de049a328620a52be",
         "news:f155a70f6a8be534de3d5cb6"
       ],
@@ -11382,6 +11388,7 @@
       ],
       "related_event_ids": [
         "news:32a290545f5b14bb06086c2b",
+        "news:55387adac8f8fe9104806493",
         "news:f155a70f6a8be534de3d5cb6"
       ]
     },
@@ -14844,6 +14851,7 @@
         "news:49f0f728239819d82ab34781",
         "news:4be2a9886e11f03368698c51",
         "news:4ef5c77f9830f2656c79cc32",
+        "news:55387adac8f8fe9104806493",
         "news:68df10ab592ce47228adb783",
         "news:7337b3ae6e3fd0c4d6a6aff8",
         "news:890e49bea9ab995a373bd894",
@@ -14874,6 +14882,7 @@
       "primary_event_ids": [
         "news:1275ef73fab4528656f961b6",
         "news:32a290545f5b14bb06086c2b",
+        "news:55387adac8f8fe9104806493",
         "news:68df10ab592ce47228adb783",
         "news:890e49bea9ab995a373bd894",
         "news:89cdc9dd54fb98692f66730a",
@@ -17245,6 +17254,18 @@
         "news:9c1cf8e782ae51475c047c20",
         "news:b0ad59b6a8ac0734e4de2e51",
         "news:c46f5ab42724e698dcba216e"
+      ]
+    },
+    "00-0041307": {
+      "event_ids": [
+        "news:55387adac8f8fe9104806493"
+      ],
+      "name": "Joshua Pitsenberger",
+      "nfl_team": "HOU",
+      "nflverse_id": "00-0041307",
+      "primary_event_ids": [],
+      "related_event_ids": [
+        "news:55387adac8f8fe9104806493"
       ]
     },
     "00-0041326": {
